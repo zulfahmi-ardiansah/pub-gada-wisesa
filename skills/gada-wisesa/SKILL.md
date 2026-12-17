@@ -24,7 +24,13 @@ Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola is
 5. **Delegasikan aset visual khusus bila dibutuhkan.**
    * Panggil skill **`gada-viz-diagram`** apabila dokumen membutuhkan BPMN 2.0, UML *use case*, dokumen ekspor cetak, atau diagram tervalidasi berformat `image.svg`.
    * Panggil skill **`gada-viz-annotate`** apabila dokumen membutuhkan *screenshot* dengan kotak sorotan dan *badge* kode bernomor berformat SVG.
-6. **Periksa hasil akhir.** Dokumen dinyatakan siap apabila seluruh daftar periksa pada Bagian 7 terpenuhi.
+6. **Tinjau kritis sebagai pembaca dan revisi.** Sebelum menyatakan selesai, baca ulang seluruh draf dari awal hingga akhir dengan kacamata target audiens. Kritisi secara jujur lalu perbaiki langsung lima hal berikut:
+   * Sambungan dan aliran antarkalimat agar tidak terasa patah-patah atau terpisah.
+   * Jembatan logis antarbagian (`##`) agar dokumen mengalir sebagai satu kesatuan utuh.
+   * Keringkasan judul heading (idealnya 2 hingga 6 kata, mudah dipindai).
+   * Ketepatan pilihan paragraf vs daftar poin, serta kedalaman tiap poin agar tidak dangkal.
+   * Kemudahan istilah agar tidak ada jargon asing yang memusingkan target audiens.
+7. **Verifikasi akhir.** Dokumen dinyatakan selesai hanya setelah tahap revisi editorial di atas lulus bersama seluruh daftar periksa pada Bagian 7.
 
 ---
 
@@ -67,13 +73,14 @@ Gunakan skill `gada-doc-*` **hanya** apabila pengguna secara eksplisit meminta p
 
 ## 4. Kaidah Bahasa, Kalimat, dan Tata Kelola Istilah
 
-### 4.1 Gaya Bahasa dan Kalimat Mengalir (EYD/PUEBI)
+### 4.1 Gaya Bahasa, Aliran Kalimat, dan Struktur Bagian (EYD/PUEBI)
 
-1. **Ragam formal, objektif, dan langsung ke inti.** Tulis secara lugas, deskriptif, dan komunikatif. Jangan membuka paragraf atau bagian dengan frasa meta yang bertele-tele seperti *"Dokumen ini membahas..."* atau *"Pada bagian ini akan dijelaskan secara rinci mengenai..."*.
-2. **Kalimat pendek dan alami.** Utamakan satu ide per kalimat (idealnya sekitar 10 hingga 18 kata) dengan alur kalimat tunggal atau majemuk setara. Pecah kalimat majemuk bertingkat yang terlalu panjang, dan hindari pleonasme seperti *"riwayat historis"* atau *"tujuan sasaran"*.
-3. **Penebalan (**bold**) secara hemat.** Gunakan huruf tebal hanya untuk penekanan istilah kunci, aksi atau navigasi penting, atau pembeda peran/entitas. Hindari menebalkan seluruh kalimat atau seluruh isi sel tabel.
-4. **Hemat penggunaan *backtick* (`` `...` ``).** Simpan *backtick* khusus untuk pengenal teknis nyata seperti nama *file*, perintah CLI, kode program, parameter, atau jalur direktori. Untuk nama peran, contoh *input* di dalam kalimat (pakai tanda petik ganda `"..."`), atau isi sel tabel biasa, gunakan teks biasa atau **bold** seperlunya.
-5. **Kejujuran data dan asumsi.** Cantumkan angka, batas validasi, atau pernyataan sistem hanya dari sumber nyata (dokumen acuan, kode, hasil pengujian, *screenshot*, atau konfirmasi pengguna). Jika suatu angka merupakan estimasi awal atau asumsi perencanaan, nyatakan secara terbuka basis asumsinya dan beri ruang aman (*buffer*) bila relevan.
+1. **Ragam formal, objektif, dan langsung ke inti.** Tulis secara lugas, deskriptif, dan komunikatif. Jangan membuka dokumen atau bagian dengan frasa meta yang hampa seperti *"Dokumen ini membahas..."* atau *"Pada bagian ini akan dijelaskan secara rinci mengenai..."*.
+2. **Kalimat jernih yang saling menyambung (tidak patah-patah).** Hindari kalimat majemuk bertingkat yang berbelit dan pleonasme (seperti *"riwayat historis"*), tetapi **jangan pula menulis deretan kalimat pendek yang terputus-putus tanpa sambungan**. Variasikan ritme kalimat secara alami dan hubungkan satu kalimat dengan kalimat berikutnya lewat hubungan sebab-akibat, perbandingan, kontras, atau rujukan gagasan sebelumnya agar bacaan benar-benar mengalir.
+3. **Judul heading ringkas dan jembatan antarbagian.** Jaga judul `##` dan `###` tetap ringkas (idealnya 2 hingga 6 kata) agar cepat dipindai; letakkan kesimpulan atau temuan utama pada kalimat pertama di bawah heading, bukan memanjangkan judul menjadi satu kalimat penuh. Saat berpindah ke bagian `##` baru, buka dengan kalimat transisi substansial yang menyambungkan konteks bagian sebelumnya ke pembahasan berikutnya.
+4. **Penebalan (**bold**) secara hemat.** Gunakan huruf tebal hanya untuk penekanan istilah kunci, aksi atau navigasi penting, atau pembeda peran/entitas. Hindari menebalkan seluruh kalimat atau seluruh isi sel tabel.
+5. **Hemat penggunaan *backtick* (`` `...` ``).** Simpan *backtick* khusus untuk pengenal teknis nyata seperti nama *file*, perintah CLI, kode program, parameter, atau jalur direktori. Untuk nama peran, contoh *input* di dalam kalimat (pakai tanda petik ganda `"..."`), atau isi sel tabel biasa, gunakan teks biasa atau **bold** seperlunya.
+6. **Kejujuran data dan asumsi.** Cantumkan angka, batas validasi, atau pernyataan sistem hanya dari sumber nyata (dokumen acuan, kode, hasil pengujian, *screenshot*, atau konfirmasi pengguna). Jika suatu angka merupakan estimasi awal atau asumsi perencanaan, nyatakan secara terbuka basis asumsinya dan beri ruang aman (*buffer*) bila relevan.
 
 ### 4.2 Tata Kelola Istilah 3-Lapis dan Anti-Terjemah Kaku
 
@@ -81,9 +88,10 @@ Gunakan skill `gada-doc-*` **hanya** apabila pengguna secara eksplisit meminta p
    * Gunakan **huruf tebal** untuk label operasional atau antarmuka riil seperti nama menu, tombol, *field*, status resmi, atau nama formulir (**Simpan**, **Daftar Tenant**, **Status Disetujui**).
    * Gunakan teks literal tegak untuk nama badan hukum, nomor peraturan atau pasal, serta nama produk resmi (Pasal 12 ayat (3) UU No. 27 Tahun 2022, ISO/IEC 27001, PT Nusantara Logistik).
    * Gunakan *inline code* hanya untuk pengenal teknis atau jalur *file* (`render.js`, `POST /v1/orders`, `01-Open-Questions.md`).
-2. **Lapis 2 (Istilah Asing Lazim vs Kata Serapan Baku).**
+2. **Lapis 2 (Kendali Jargon, Istilah Asing Lazim, dan Kata Serapan Baku).**
    * Kata serapan yang sudah baku di KBBI ditulis tegak (analisis, validasi, risiko, konfigurasi, efisiensi, otomasi, strategi, kualitas, standar, hierarki).
-   * Istilah asing yang sudah sangat umum dipakai sehari-hari tetap dipertahankan dalam *huruf miring* (*file*, *upload*, *screenshot*, *preview*, *scroll*, *refresh*, *inbox*, *filter*, *link*, *feedback*, *input*, *field*, *dropdown*, *workflow*, *fallback*, *audit trail*, *soft-launch*, *assessment*, *buffer*).
+   * **Utamakan kata Indonesia yang sudah alami sebelum meminjam istilah asing.** Jangan menumpuk jargon asing atau teknis yang membebani pembaca apabila padanan Indonesianya sudah wajar dipakai sehari-hari (misalnya gunakan *penataan ruang* alih-alih *fit-out*, *pengunduran diri* alih-alih *turnover*, *pemesanan meja* alih-alih *booking*, *biaya perawatan* alih-alih *service charge*).
+   * Pertahankan istilah asing dalam *huruf miring* hanya ketika memang jauh lebih lazim daripada padanannya (*file*, *upload*, *screenshot*, *preview*, *scroll*, *refresh*, *inbox*, *filter*, *link*, *feedback*, *input*, *field*, *dropdown*, *workflow*, *fallback*, *audit trail*, *buffer*). Apabila sebuah istilah asing berpotensi asing bagi audiens, jelaskan maknanya secara ringan saat pertama kali disebut.
    * **Hindari padanan Indonesia yang terasa kaku atau tidak lazim** dalam pemakaian sehari-hari, seperti *unggah*, *berkas* (untuk *file* digital), *tangkapan layar*, *pratinjau*, *gulir*, *muat ulang*, *kotak masuk*, *penyaringan*, *umpan balik*, *denyut sistem*, atau *pelestarian data*.
    * Pengecualian keterbacaan: pada panduan pengguna atau spesifikasi proyek yang sangat padat istilah sistem berulang, istilah domain mapan boleh ditulis tegak secara konsisten apabila glosarium atau aturan proyek menghendakinya.
 3. **Lapis 3 (Prosa Formal Bahasa Indonesia).** Susun seluruh penjelasan konsep, perbandingan, argumentasi, dan langkah kerja dalam Bahasa Indonesia baku yang jernih dan aktif.
@@ -118,9 +126,12 @@ Dilarang menulis daftar berbutir berpola definisi bertitik dua kaku (`* **Nama**
 2. **Perataan dan kerapian sel.** Gunakan rata tengah (`:---:`) untuk nomor, kode singkat, atau angka tahun, rata kanan (`---:`) untuk nilai nominal uang/biaya bila perlu, dan rata kiri (`:---`) untuk teks deskriptif.
 3. **Jeda baris `<br/>` dan kebersihan daftar di dalam sel.** Bila perlu pindah baris manual di dalam sel tabel atau label diagram, gunakan tag *self-closing* `<br/>` (bukan `<br>`). Dilarang memakai emoji *bullet* (`•`, `⚪`, `⚫`, `🔴`, atau `<br/>•`). Usahakan isi sel ringkas; bila daftar multi-butir dalam satu sel tetap diperlukan, gunakan `<ul><li>...</li></ul>` pada target web/MDX/GitHub dan frasa terpisah koma pada target cetak/Word/PDF.
 
-### 6.2 Daftar Berurut dan Tidak Berurut
+### 6.2 Pilihan Paragraf vs Daftar Poin yang Substantif
 
-Gunakan daftar bernomor (`1.`, `2.`, `3.`) untuk tahapan proses, urutan kronologis, atau tingkatan hierarki. Gunakan daftar tidak bernomor (`*` atau `-`) untuk butir setara tanpa urutan wajib, dengan setiap butir ditulis sebagai kalimat atau frasa alami.
+* **Gunakan paragraf naratif** ketika gagasan saling terkait erat dalam alur sebab-akibat atau rangkaian cerita utuh (termasuk pada Ringkasan Eksekutif apabila 2 hingga 3 paragraf mengalir lebih menyatu dibanding daftar poin).
+* **Gunakan daftar poin** ketika memaparkan tiga atau lebih aspek sejajar (seperti keunggulan, keterbatasan, prasyarat, atau langkah) yang terasa padat dan sulit dipindai bila ditumpuk di dalam satu paragraf panjang.
+* **Gunakan daftar bernomor (`1.`, `2.`, `3.`)** untuk tahapan, urutan kronologis, atau prioritas, serta **daftar tidak bernomor (`*` atau `-`)** untuk butir setara tanpa urutan wajib.
+* **Pastikan setiap poin substantif dan menyambung.** Jangan menulis poin dangkal yang hanya berupa label singkat tanpa menjelaskan maksud, konteks, atau dampaknya bagi pembaca. Tulis tiap poin sebagai satu hingga dua kalimat utuh yang benar-benar menjelaskan isi gagasan dan tersusun dalam urutan logis dari awal hingga akhir.
 
 ### 6.3 Diagram (*Dual-Mode* Adaptif)
 
@@ -165,9 +176,11 @@ Peninjau memeriksa kelengkapan substansi dan kesesuaian rancangan terhadap stand
 
 ### Daftar Periksa Penyelesaian
 
-- [ ] Mode audiens, aturan proyek (jika ada), dan glosarium diterapkan secara konsisten.
-- [ ] Nol *em-dash* (`—` atau `--`) di seluruh prosa dokumen.
-- [ ] Nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).
-- [ ] Kalimat pendek mengalir, bebas pembuka meta (*"Dokumen ini..."*), dan bebas padanan Indonesia yang kaku atau tidak lazim.
-- [ ] Tabel rapi tanpa emoji *bullet*, memakai `<br/>` *self-closing* bila perlu, dan hemat penggunaan **bold** maupun *backtick*.
+- [ ] Draf telah dibaca ulang secara kritis dari sudut pandang target audiens dan direvisi hingga terasa mudah dipahami.
+- [ ] Kalimat satu menyambung alami ke kalimat berikutnya, dan perpindahan antarbagian (`##`) memiliki jembatan konteks yang mengalir.
+- [ ] Seluruh judul heading ringkas (2 hingga 6 kata) dan mudah dipindai.
+- [ ] Pilihan paragraf vs poin tepat sasaran, dan setiap poin benar-benar menjelaskan makna serta dampaknya (tidak dangkal).
+- [ ] Istilah bersih dari jargon asing yang memusingkan maupun padanan Indonesia yang kaku; glosarium dan mode audiens konsisten.
+- [ ] Nol *em-dash* (`—` atau `--`) dan nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).
+- [ ] Tabel rapi tanpa emoji *bullet*, memakai `<br/>` *self-closing* bila perlu, serta hemat **bold** dan *backtick*.
 - [ ] Tidak ada angka, batas validasi, atau klaim faktual yang dikarang; asumsi perencanaan dinyatakan secara terbuka.

@@ -17,8 +17,9 @@ Pendekatan ini mengadopsi **Piramida Minto** dan prinsip ***Bottom Line Up Front
 
 ## 2. Prinsip yang Dijaga dan Hal yang Dihindari
 
-* **Gunakan judul subbab yang membawa temuan (*insight-led heading*)** saat menyajikan hasil analisis (contoh: `## Pemisahan Jadwal Distribusi Menurunkan Keterlambatan 18%`), bukan label generik seperti `## Hasil Analisis`.
-* **Hindari bias sebelum data dipaparkan.** Jelaskan kelebihan sekaligus keterbatasan setiap opsi, termasuk opsi yang akhirnya direkomendasikan.
+* **Bangun Ringkasan Eksekutif sebagai satu alur utuh.** Jangan melempar potongan angka yang berdiri sendiri pada tiap poin. Rangkai Ringkasan Eksekutif dalam alur yang menyambung (kondisi pemicu → pilihan yang direkomendasikan dan dampaknya → mengapa alternatif lain kurang tepat → keputusan atau langkah lanjut yang diminta), baik dalam dua hingga tiga paragraf mengalir maupun daftar poin yang saling bertautan.
+* **Jaga judul subbab tetap ringkas, letakkan temuan utama di kalimat pembuka.** Tulis heading `##` secara ringkas (2 hingga 6 kata, misalnya `## Evaluasi Tiga Opsi` atau `## Simulasi Biaya Tahunan`), lalu langsung nyatakan kesimpulan atau temuan pokok bagian tersebut pada kalimat pertama di bawah heading.
+* **Hindari bias sebelum data dipaparkan.** Jelaskan kelebihan sekaligus keterbatasan setiap opsi secara konkret (gunakan poin substantif bila tiap opsi memiliki beberapa keunggulan dan keterbatasan sejajar agar mudah dipindai), termasuk opsi yang akhirnya direkomendasikan.
 * **Arahkan risiko pada kendali nyata.** Saat memetakan risiko dan mitigasi, fokus pada langkah pengendalian yang benar-benar berada dalam wewenang tim atau organisasi.
 * **Pilih media penyajian data yang tepat.** Gunakan tabel untuk perbandingan multi-parameter yang presisi; gunakan diagram (`quadrantChart`, `xychart-beta`, `pie`, `flowchart` via Mermaid *inline* atau `gada-viz-diagram`) hanya ketika visual memperjelas pola lebih cepat daripada tabel.
 
@@ -60,11 +61,13 @@ Cocok untuk laporan eksperimen, evaluasi program, kajian insiden, atau analisis 
 ```markdown
 ## Ringkasan Eksekutif
 
-* Pemindahan jadwal pelatihan pegawai baru dari sesi kelas penuh menjadi format campuran (*blended learning*) memangkas biaya penyelenggaraan sebesar 28% berdasarkan data 12 angkatan pelatihan tahun 2025.
-* Tingkat kelulusan evaluasi akhir tetap stabil pada angka 91%, menunjukkan efisiensi biaya tidak menurunkan mutu pemahaman peserta.
-* Format campuran direkomendasikan sebagai standar mulai semester depan dengan masa uji coba dua angkatan pada unit operasional lapangan.
+Berdasarkan evaluasi 12 angkatan pelatihan pegawai baru sepanjang 2025, peralihan dari kelas tatap muka penuh ke format campuran (*blended learning*) direkomendasikan sebagai standar mulai semester depan. Format ini memangkas biaya penyelenggaraan sebesar 28% per peserta sambil menjaga tingkat kelulusan tetap stabil pada angka 91%.
+
+Opsi kelas daring penuh memang menawarkan biaya paling rendah, tetapi tingkat kelulusannya turun ke 78% karena minimnya praktik lapangan. Oleh karena itu, manajemen disarankan menyetujui uji coba format campuran pada dua angkatan awal di unit operasional sebelum diterapkan menyeluruh.
 
 ## Perbandingan Tiga Format Pelatihan
+
+Format campuran memberikan keseimbangan terbaik antara efisiensi anggaran dan daya serap materi dibandingkan dua pilihan lainnya.
 
 | Aspek Evaluasi | Kelas Tatap Muka Penuh | Daring Penuh | Format Campuran |
 | :--- | :--- | :--- | :--- |
@@ -73,7 +76,7 @@ Cocok untuk laporan eksperimen, evaluasi program, kajian insiden, atau analisis 
 | Kebutuhan ruang dan logistik | Tinggi | Nihil | Sedang |
 | Keterbatasan utama | Sulit menjangkau cabang daerah | Interaksi praktik lapangan rendah | Memerlukan penjadwalan dua sesi |
 
-Estimasi biaya di atas menggunakan tarif operasional tahun 2025 dengan ukuran kelas 25 peserta. Untuk perencanaan anggaran tahun berikutnya, disarankan menambahkan *buffer* 15% guna mengantisipasi penyesuaian biaya transportasi narasumber.
+Estimasi biaya di atas memakai tarif operasional 2025 dengan ukuran kelas 25 peserta. Untuk perencanaan anggaran tahun berikutnya, disarankan menambahkan cadangan anggaran (*buffer*) 15% guna mengantisipasi penyesuaian biaya transportasi narasumber.
 ```
 
 ---
