@@ -13,6 +13,8 @@
 
 ## Konteks dan Parameter Evaluasi
 
+### Profil Kantor dan Komposisi Pegawai
+
 PT Samudra Cipta saat ini menempati kantor pusat seluas 2.400 m² di Jakarta Selatan bersama 240 pegawai tetap. Kontrak sewa gedung tersebut berakhir pada 31 Maret 2027, dengan batas pemberitahuan perubahan luasan paling lambat 30 September 2026. Menjelang tenggat itu, manajemen meninjau ulang skema kerja karena pola kehadiran pegawai tidak lagi menuntut seluruh meja terisi setiap hari. Untuk memetakan kebutuhan ruang secara tepat, populasi pegawai dikelompokkan berdasarkan tuntutan kehadiran fisik tiap fungsi.
 
 | Kelompok Fungsi | Jumlah Pegawai | Proporsi | Karakteristik Kehadiran Fisik |
@@ -21,6 +23,8 @@ PT Samudra Cipta saat ini menempati kantor pusat seluas 2.400 m² di Jakarta Sel
 | Komersial, Keuangan, Sumber Daya Manusia (SDM), dan Perencanaan | 145 | 60,4% | Menjalankan pekerjaan analitis serta administratif yang dapat berlangsung secara hibrida |
 | Manajemen dan Layanan Klien Korporat | 40 | 16,7% | Membutuhkan ruang rapat representatif untuk negosiasi kontrak dan tinjauan layanan berkala |
 
+### Okupansi Ruang dan Survei Pegawai
+
 Ketidakselarasan antara luas kantor saat ini dan kebutuhan kerja harian tampak jelas pada data simulasi akses kartu gedung selama Januari hingga Juni 2026. Sepanjang periode tersebut, rata-rata okupansi harian hanya mencapai 76% atau 182 pegawai karena sebagian staf menjalankan dinas luar, kunjungan klien, cuti tahunan, maupun izin sakit. Akibatnya, 24% kapasitas ruang kerja dibiarkan kosong setiap hari.
 
 Rendahnya pemanfaatan ruang itu beriringan dengan kejenuhan perjalanan harian pegawai. Survei internal simulasi pada Mei 2026 terhadap 216 responden (90% populasi pegawai) mencatat tiga temuan utama.
@@ -28,6 +32,8 @@ Rendahnya pemanfaatan ruang itu beriringan dengan kejenuhan perjalanan harian pe
 * Rata-rata waktu tempuh pulang pergi pegawai mencapai 2,2 jam per hari.
 * Sebanyak 64% responden memilih skema hibrida, 21% memilih kerja jarak jauh penuh, dan hanya 15% yang menginginkan kantor penuh lima hari.
 * Sebanyak 34% responden menyatakan siap mencari pekerjaan lain dalam 12 bulan ke depan apabila kebijakan hadir penuh di kantor tetap dipertahankan.
+
+### Lima Parameter Evaluasi
 
 Berangkat dari data ruang kosong dan hasil survei tersebut, manajemen membandingkan tiga pilihan skema kerja. Ketiganya meliputi **kantor penuh lima hari**, **skema hibrida 3:2**, dan **kerja jarak jauh penuh**. Agar penilaiannya objektif tanpa bias biaya semata, seluruh pilihan diuji memakai lima parameter yang setara.
 
@@ -45,13 +51,19 @@ Bertolak dari lima parameter tersebut, penilaian objektif atas ketiga alternatif
 
 ### Opsi 1: Kantor Penuh Lima Hari
 
-Opsi 1 mempertahankan seluruh luasan kantor sebesar 2.400 m² dengan rasio 1,0 meja tetap per pegawai serta mewajibkan kehadiran lima hari kerja per minggu. Di sisi keunggulan, mempertahankan pola lama memberikan kepastian operasional tertinggi bagi organisasi.
+Opsi 1 mempertahankan seluruh luasan kantor sebesar 2.400 m² dengan rasio 1,0 meja tetap per pegawai serta mewajibkan kehadiran lima hari kerja per minggu.
+
+#### Kelebihan
+
+Mempertahankan pola lama memberikan kepastian operasional tertinggi bagi organisasi.
 
 * Koordinasi lintas divisi dan penanganan kendala pengiriman mendesak berlangsung cepat karena seluruh pegawai berada di satu lokasi fisik tanpa jeda komunikasi daring.
 * Perusahaan terhindar dari kebutuhan investasi besar untuk penataan ulang ruang kerja maupun kerumitan sosialisasi perubahan budaya kerja.
 * Pengawasan harian dan pembekalan pegawai baru tetap berjalan mulus mengikuti kebiasaan yang sudah mapan di setiap unit.
 
-Namun, stabilitas tersebut menuntut pengorbanan yang kian berat dari sisi anggaran fasilitas dan daya tahan talenta.
+#### Kekurangan
+
+Stabilitas tersebut menuntut pengorbanan yang kian berat dari sisi anggaran fasilitas dan daya tahan talenta.
 
 * Perusahaan terus membayar biaya basis sebesar Rp11,60 miliar per tahun untuk mempertahankan kapasitas penuh meskipun 24% ruang kerja rata-rata kosong setiap hari.
 * Ketidakpuasan 34% pegawai yang menginginkan keluwesan kerja dan pengurangan waktu tempuh harian berisiko memicu peningkatan pengunduran diri pegawai serta biaya rekrutmen pengganti sepanjang 2027.
@@ -60,11 +72,15 @@ Namun, stabilitas tersebut menuntut pengorbanan yang kian berat dari sisi anggar
 
 Opsi 2 menerapkan pola kerja tiga hari di kantor dan dua hari kerja jarak jauh bagi 185 pegawai pada fungsi pendukung serta layanan klien. Sementara itu, 55 pegawai operasional inti tetap hadir empat hari per minggu secara bergilir agar pengelolaan dokumen kepabeanan dan koordinasi pelabuhan tetap terjaga. Untuk menampung pola hadir bergantian tersebut, ruang kantor menggunakan sistem meja berbagi (*hot-desking*, yakni meja kerja tanpa kepemilikan tetap yang dipesan sesuai jadwal hadir).
 
+#### Perhitungan Kapasitas Ruang
+
 Berdasarkan pembagian jadwal tersebut, perhitungan kapasitas ruang menghasilkan tiga angka perencanaan utama.
 
 * Rata-rata beban kehadiran terencana mencapai 155 pegawai per hari. Setelah dikurangi ketidakhadiran alamiah sebesar 10% akibat cuti, sakit, dan dinas luar, kehadiran aktual harian diperkirakan berada di kisaran 140 pegawai.
 * Dengan pola kehadiran itu, luasan kantor dapat disusutkan sebesar 37,5% dari 2.400 m² menjadi 1.500 m² berkapasitas 165 meja berbagi.
 * Kapasitas tersebut membentuk rasio 1,45 pegawai per meja sekaligus tetap menyediakan cadangan 10 meja di atas beban jadwal harian.
+
+#### Kelebihan
 
 Berbekal kapasitas ruang yang lebih ringkas itu, pola hibrida menghadirkan tiga manfaat strategis yang saling memperkuat bagi keuangan dan organisasi perusahaan.
 
@@ -72,7 +88,9 @@ Berbekal kapasitas ruang yang lebih ringkas itu, pola hibrida menghadirkan tiga 
 * Skema ini memenuhi aspirasi 64% pegawai dalam survei internal sekaligus memangkas perjalanan pulang pergi 2,2 jam selama dua hari kerja tiap minggu. Pengurangan beban perjalanan tersebut secara langsung memperkuat retensi talenta.
 * Kehadiran terjadwal bagi 55 staf operasional inti dan ketersediaan ruang rapat di kantor pusat menjaga mutu penanganan dokumen kepabeanan serta wibawa perusahaan di hadapan klien korporat.
 
-Di sisi lain, keberhasilan Opsi 2 tetap bergantung pada kesiapan investasi awal dan kedisiplinan tata kelola harian.
+#### Kekurangan
+
+Keberhasilan Opsi 2 tetap bergantung pada kesiapan investasi awal dan kedisiplinan tata kelola harian.
 
 * Perusahaan perlu menyiapkan investasi awal sebesar Rp1,20 miliar untuk penataan ruang, loker pribadi, dan perangkat rapat hibrida. Investasi ini memastikan perpindahan antara kerja di kantor dan jarak jauh berjalan mulus.
 * Manajemen wajib membagi gelombang hadir antarunit dan menetapkan **hari inti** (hari masuk serentak bagi unit yang saling bergantung untuk rapat tatap muka). Aturan ini mencegah penumpukan kedatangan pegawai pada Selasa hingga Kamis.
@@ -82,12 +100,16 @@ Di sisi lain, keberhasilan Opsi 2 tetap bergantung pada kesiapan investasi awal 
 
 Opsi 3 mengalihkan hampir seluruh kegiatan harian ke lokasi masing-masing pegawai. Untuk rapat tim maupun pertemuan klien, perusahaan menyewa ruang pertemuan sesuai kebutuhan di pusat bisnis atau ruang kerja bersama. Sebagai pusat administrasi, perusahaan hanya mempertahankan kantor mikro seluas 250 m² untuk alamat domisili resmi serta penyimpanan arsip dokumen kepabeanan.
 
+#### Kelebihan
+
 Daya tarik utama Opsi 3 terletak pada efisiensi anggaran yang paling agresif dan keleluasaan kerja maksimal bagi individu.
 
 * Penyusutan ruang hingga 89,6% menurunkan biaya basis tahunan sebesar 59,5% atau Rp6,90 miliar per tahun dibandingkan mempertahankan kantor penuh.
 * Penghapusan kewajiban hadir harian meniadakan waktu tempuh rata-rata 2,2 jam per hari bagi pegawai, sehingga membuka peluang fleksibilitas kerja penuh bagi fungsi administratif.
 
-Akan tetapi, penghematan besar tersebut membawa risiko operasional dan komersial yang terlalu tinggi bagi karakter usaha maritim PT Samudra Cipta.
+#### Kekurangan
+
+Penghematan besar tersebut membawa risiko operasional dan komersial yang terlalu tinggi bagi karakter usaha maritim PT Samudra Cipta.
 
 * Sebanyak 55 pegawai operasional inti akan kesulitan mengelola dokumen kepabeanan fisik dan merespons krisis pelabuhan secara serentak tanpa pusat kendali bersama yang memadai.
 * Ketiadaan kantor pusat yang representatif berpotensi menggerus kepercayaan klien korporat saat menegosiasikan kontrak logistik bernilai besar.
@@ -116,7 +138,11 @@ Rangkuman perbandingan ketiga opsi pada tabel berikut memperlihatkan bahwa **Ops
 
 ## Simulasi Biaya Tahunan
 
-Setelah kelayakan operasional mengerucut pada Opsi 2, simulasi anggaran 2027 memastikan bahwa skema hibrida menghasilkan penghematan kas langsung sebesar **Rp3,10 miliar per tahun** dibandingkan mempertahankan kantor penuh. Proyeksi pada tabel berikut disajikan dalam satuan juta rupiah per tahun dan memisahkan biaya fasilitas langsung dari dampak biaya tidak langsung agar perbandingan arus kas terlihat jernih.
+Setelah kelayakan operasional mengerucut pada Opsi 2, simulasi anggaran 2027 memastikan bahwa skema hibrida menghasilkan penghematan kas langsung sebesar **Rp3,10 miliar per tahun** dibandingkan mempertahankan kantor penuh.
+
+### Proyeksi Komponen Biaya
+
+Proyeksi pada tabel berikut disajikan dalam satuan juta rupiah per tahun dan memisahkan biaya fasilitas langsung dari dampak biaya tidak langsung agar perbandingan arus kas terlihat jernih.
 
 | Komponen Biaya Tahunan (Rp Juta) | Opsi 1: Kantor Penuh | Opsi 2: Hibrida 3:2 | Opsi 3: Jarak Jauh Penuh |
 | :--- | ---: | ---: | ---: |
@@ -131,6 +157,8 @@ Setelah kelayakan operasional mengerucut pada Opsi 2, simulasi anggaran 2027 mem
 | **Penghematan Basis terhadap Opsi 1** | 0 | **3.100** | 6.900 |
 | Biaya basis per pegawai per tahun | 48,3 | 35,4 | 19,6 |
 
+### Basis Asumsi Perhitungan
+
 Perhitungan pada tabel tersebut bertumpu pada lima basis asumsi yang dinyatakan secara terbuka agar Direksi dapat meninjau ulang sensitivitasnya apabila tarif pasar bergerak.
 
 1. Tarif sewa ruang dan biaya perawatan gedung pada 2027 ditetapkan sebesar Rp350.000 per m² per bulan, atau setara Rp4,20 juta per m² per tahun.
@@ -138,6 +166,8 @@ Perhitungan pada tabel tersebut bertumpu pada lima basis asumsi yang dinyatakan 
 3. Tunjangan internet dan listrik kerja di rumah diberikan sebesar Rp250.000 per pegawai per bulan pada Opsi 2 dan Rp500.000 per pegawai per bulan pada Opsi 3.
 4. Investasi awal diamortisasi merata sepanjang masa kontrak tiga tahun (2027 hingga 2029). Opsi 1 hanya menanggung Rp240 juta untuk penyegaran ruang kantor. Opsi 2 memerlukan Rp1,20 miliar untuk penataan ruang hibrida beserta perangkat rapat, ditambah lisensi sistem pemesanan meja Rp100 juta per tahun. Sementara itu, Opsi 3 membutuhkan Rp1,80 miliar untuk perangkat kerja rumah dan keamanan jaringan terenkripsi (VPN), ditambah dukungan teknologi informasi Rp260 juta per tahun.
 5. Anggaran ruang pertemuan sewa sesuai kebutuhan pada Opsi 2 mencakup empat pertemuan seluruh pegawai per tahun senilai Rp20 juta per sesi. Pada Opsi 3, pos yang sama ditetapkan sebesar Rp100 juta per bulan guna menampung rapat divisi, pertemuan klien, dan sesi pembekalan pegawai baru.
+
+### Catatan Ketahanan Anggaran
 
 Selain lima asumsi dasar tersebut, ada tiga catatan penting mengenai ketahanan anggaran pada setiap skenario.
 
@@ -163,13 +193,19 @@ Meskipun unggul dari sisi biaya dan operasional, peralihan ke Opsi 2 tetap memba
 
 ## Rencana Uji Coba 90 Hari
 
-Kelima langkah mitigasi tersebut perlu dibuktikan terlebih dahulu di lapangan sebelum perusahaan terikat kontrak sewa tiga tahun. Oleh karena itu, Direksi disarankan menyetujui **Opsi 2 (Skema Hibrida 3:2 dengan meja berbagi)** secara bersyarat melalui uji coba 90 hari pada 1 Juli hingga 28 September 2026. Uji coba ini belum membutuhkan biaya penataan ruang permanen. Manajemen cukup menutup sementara sebagian lantai kantor saat ini sehingga zona kerja aktif tepat seluas 1.500 m² dengan 165 meja. Rangkaian uji coba dibagi ke dalam tiga tahap agar setiap kendala terdeteksi lebih dini.
+Kelima langkah mitigasi tersebut perlu dibuktikan terlebih dahulu di lapangan sebelum perusahaan terikat kontrak sewa tiga tahun. Oleh karena itu, Direksi disarankan menyetujui **Opsi 2 (Skema Hibrida 3:2 dengan meja berbagi)** secara bersyarat melalui uji coba 90 hari pada 1 Juli hingga 28 September 2026. Uji coba ini belum membutuhkan biaya penataan ruang permanen karena manajemen cukup menutup sementara sebagian lantai kantor saat ini sehingga zona kerja aktif tepat seluas 1.500 m² dengan 165 meja.
+
+### Tahapan Uji Coba
+
+Rangkaian uji coba dibagi ke dalam tiga tahap agar setiap kendala terdeteksi lebih dini.
 
 | Tahap | Periode | Fokus Pelaksanaan | Luaran Utama |
 | :--- | :---: | :--- | :--- |
 | **Tahap 1** (Persiapan) | Hari 1 hingga 30 | Menyusun aturan hari inti, menyiapkan sistem pemesanan meja, membatasi zona aktif 1.500 m², dan melaksanakan sosialisasi pegawai | Pedoman kerja hibrida dan kesiapan zona uji coba |
 | **Tahap 2** (Pelaksanaan Penuh) | Hari 31 hingga 75 | Menerapkan jadwal hibrida 3:2 pada seluruh divisi, memantau okupansi harian, serta menjalankan survei berkala kepuasan | Data okupansi puncak harian dan catatan kendala operasional |
 | **Tahap 3** (Evaluasi dan Keputusan) | Hari 76 hingga 90 | Mengaudit empat indikator keberhasilan, menyesuaikan rasio meja bila perlu, dan menyampaikan laporan akhir kepada Direksi | Keputusan resmi luas sewa dan surat pemberitahuan gedung |
+
+### Indikator Kelulusan
 
 Keputusan pengurangan luasan harus bertumpu pada bukti lapangan, bukan sekadar simulasi. Oleh karena itu, persetujuan penandatanganan adendum sewa 1.500 m² diberikan apabila keempat indikator kelulusan berikut terpenuhi pada akhir Hari ke-75.
 
@@ -179,6 +215,8 @@ Keputusan pengurangan luasan harus bertumpu pada bukti lapangan, bukan sekadar s
 | Kinerja layanan operasional inti | Ketepatan waktu pemrosesan dokumen pengiriman terjaga minimal 98% | Laporan kinerja bulanan Divisi Operasional |
 | Kepuasan pegawai dan pimpinan unit | Minimal 80% responden menilai skema hibrida mendukung produktivitas kerja | Hasil survei berkala anonim pada akhir bulan kedua |
 | Kepatuhan keamanan informasi | Nol insiden kebocoran dokumen atau pelanggaran akses jaringan jarak jauh | Laporan audit keamanan bulanan Unit Teknologi Informasi |
+
+### Tindak Lanjut dan Alur Keputusan
 
 Hasil evaluasi keempat indikator tersebut menentukan tindak lanjut perusahaan sebelum tenggat 30 September 2026.
 

@@ -13,9 +13,13 @@
 
 ## Latar Belakang dan Urgensi
 
+### Kondisi Operasional Dua Pabrik
+
 Permintaan komponen presisi dari pelanggan otomotif dan alat berat tumbuh rata-rata 14% per tahun dalam dua tahun terakhir. Untuk melayani pertumbuhan tersebut, PT Karsa Manufaktur Nusantara mengoperasikan 340 tenaga produksi aktif di **Pabrik Cikarang** (lini mesin produksi CNC (*Computer Numerical Control*) dan perakitan) serta **Pabrik Karawang** (lini pengepresan logam dan pengendalian mutu). Tambahan pesanan dan pergantian karyawan mendorong kebutuhan rekrutmen rata-rata 36 operator baru setiap tahun.
 
-Akan tetapi, rekrutmen terbuka belum mampu memasok operator siap pakai secara cepat dan seragam. Tanpa kurikulum baku, pendampingan informal menyita sekitar 20% jam kerja kepala regu setiap hari. Selain itu, tingkat produk cacat operator baru melonjak jauh di atas standar pabrik (**1,5%**), sementara tingginya pengunduran diri tahun pertama membuat hanya **26 dari 36 rekrutan** yang bertahan. Rincian kinerja rekrutmen terbuka per pabrik dirangkum pada tabel berikut.
+### Kendala Rekrutmen dan Beban Tersembunyi
+
+Rekrutmen terbuka belum mampu memasok operator siap pakai secara cepat dan seragam. Tanpa kurikulum baku, pendampingan informal menyita sekitar 20% jam kerja kepala regu setiap hari. Selain itu, tingkat produk cacat operator baru melonjak jauh di atas standar pabrik (**1,5%**), sementara tingginya pengunduran diri tahun pertama membuat hanya **26 dari 36 rekrutan** yang bertahan. Rincian kinerja rekrutmen terbuka per pabrik dirangkum pada tabel berikut.
 
 | Indikator Kondisi Berjalan | Pabrik Cikarang | Pabrik Karawang | Gabungan |
 | :--- | :---: | :---: | :---: |
@@ -28,11 +32,15 @@ Akan tetapi, rekrutmen terbuka belum mampu memasok operator siap pakai secara ce
 
 Hambatan operasional tersebut menimbulkan beban tersembunyi rata-rata **Rp45,00 juta per rekrutan**, yang mencakup seleksi, kesenjangan produktivitas, pemborosan material cacat, dan waktu supervisi kepala regu. Untuk 36 rekrutan per tahun, total bebannya mencapai **Rp1,62 miliar** atau **Rp62,31 juta per operator bertahan**. Kondisi ini memunculkan satu pertanyaan inti bagi manajemen: bagaimana menyiapkan operator sesuai standar kedua pabrik untuk memangkas masa adaptasi dan pengunduran diri tanpa mengganggu target produksi harian?
 
-Sebagai jawaban, Departemen SDM bersama kedua kepala pabrik mengusulkan **Program Magang Terstruktur 6 Bulan** pada semester kedua 2026. Angkatan percontohan ini menampung **24 peserta** lulusan baru SMK teknik mesin dan politeknik manufaktur, terdiri atas **15 peserta di Cikarang** dan **9 peserta di Karawang**. Seluruh peserta menjalani pembinaan bertahap sebelum dinilai kelayakannya untuk diangkat pada Januari 2027.
+### Solusi yang Diusulkan
+
+Sebagai jawaban atas tantangan tersebut, Departemen SDM bersama kedua kepala pabrik mengusulkan **Program Magang Terstruktur 6 Bulan** pada semester kedua 2026. Angkatan percontohan ini menampung **24 peserta** lulusan baru SMK teknik mesin dan politeknik manufaktur, terdiri atas **15 peserta di Cikarang** dan **9 peserta di Karawang**. Seluruh peserta menjalani pembinaan bertahap sebelum dinilai kelayakannya untuk diangkat pada Januari 2027.
 
 ---
 
 ## Ruang Lingkup dan Batasan
+
+### Cakupan dan Pengecualian
 
 Agar pembinaan 24 peserta berjalan fokus tanpa mengganggu produksi harian, cakupan dan pengecualian selama masa uji coba 2026 ditetapkan tegas sejak awal.
 
@@ -44,7 +52,11 @@ Agar pembinaan 24 peserta berjalan fokus tanpa mengganggu produksi harian, cakup
 | Uang saku, jaminan sosial ketenagakerjaan, pemeriksaan kesehatan awal, dan paket Alat Pelindung Diri (APD) | Asrama, transportasi antarjemput khusus, atau jaminan pengangkatan otomatis |
 | Uji kompetensi akhir dan rekomendasi kandidat siap angkat pada Desember 2026 | Komitmen angkatan kedua sebelum evaluasi percontohan selesai pada kuartal pertama 2027 |
 
-Batas tersebut menegaskan dua prinsip tata kelola: peserta magang tidak menggantikan kuota operator tetap, dan pengangkatan ditentukan penuh oleh kelulusan uji kompetensi serta disiplin K3. Untuk menjalankan lingkup tersebut, empat unit internal berbagi tanggung jawab berikut.
+Batas tersebut menegaskan dua prinsip tata kelola: peserta magang tidak menggantikan kuota operator tetap, dan pengangkatan ditentukan penuh oleh kelulusan uji kompetensi serta disiplin K3.
+
+### Pembagian Tanggung Jawab Unit
+
+Untuk menjalankan lingkup tersebut secara selaras, empat unit internal berbagi tanggung jawab berikut.
 
 * **Departemen SDM** memimpin kemitraan dengan enam sekolah, mengelola seleksi dasar, dan menyiapkan perjanjian pemagangan sesuai ketentuan berlaku.
 * **Kepala Pabrik Cikarang dan Karawang** menetapkan stasiun praktik yang aman, mengatur rotasi peserta, dan menyesuaikan jam bimbingan agar target harian terjaga.
@@ -55,7 +67,11 @@ Batas tersebut menegaskan dua prinsip tata kelola: peserta magang tidak menggant
 
 ## Rencana Pelaksanaan dan Tahapan
 
-Berbekal pembagian peran lintas unit tersebut, program dijalankan selama enam bulan pembinaan setelah satu bulan persiapan awal. Alur seleksi menuju pengangkatan bertumpu pada **dua gerbang evaluasi kelulusan** agar hanya peserta yang disiplin K3 dan kompeten yang lanjut ke tahap berikutnya.
+Berbekal pembagian peran lintas unit tersebut, program dijalankan selama enam bulan pembinaan setelah satu bulan persiapan awal.
+
+### Alur Evaluasi dan Tahapan
+
+Alur seleksi menuju pengangkatan bertumpu pada **dua gerbang evaluasi kelulusan** agar hanya peserta yang disiplin K3 dan kompeten yang lanjut ke tahap berikutnya.
 
 ```mermaid
 ---
@@ -98,7 +114,11 @@ Keberhasilan angkatan percontohan diukur melalui empat indikator yang menggabung
 
 ## Kebutuhan Anggaran dan Sumber Daya
 
-Mencapai keempat indikator tersebut memerlukan anggaran terukur dan dukungan pembimbing lapangan di kedua pabrik. Rincian biaya 24 peserta selama enam bulan dipisahkan secara terbuka antara komponen acuan tetap dan taksiran awal.
+Mencapai keempat indikator tersebut memerlukan anggaran terukur dan dukungan pembimbing lapangan di kedua pabrik.
+
+### Rincian Anggaran Program
+
+Rincian biaya 24 peserta selama enam bulan dipisahkan secara terbuka antara komponen acuan tetap dan taksiran awal.
 
 | Komponen Biaya | Sifat Estimasi | Basis Perhitungan Simulasi | Estimasi Biaya (Rp) |
 | :--- | :---: | :--- | ---: |
@@ -155,11 +175,15 @@ Kelima risiko tersebut ditinjau setiap bulan dalam rapat operasional pabrik. Jik
 
 ## Keputusan dan Tindak Lanjut
 
+### Keputusan yang Dimohon
+
 Dengan rancangan tahapan, anggaran, dan mitigasi tersebut, Direksi dimohon menyetujui tiga keputusan pokok berikut paling lambat **29 Mei 2026** agar program mulai tepat waktu pada 1 Juli 2026.
 
 * Menyetujui penyelenggaraan angkatan percontohan **Program Magang Terstruktur 6 Bulan** bagi 24 peserta (15 di Cikarang dan 9 di Karawang) pada Juli hingga Desember 2026.
 * Menyetujui pagu anggaran maksimal **Rp745,80 juta** (termasuk cadangan 10% sebesar Rp67,80 juta) dengan pencairan bertahap sesuai realisasi bulanan dan verifikasi Bagian Keuangan.
 * Menetapkan tim pelaksana lintas unit yang dipimpin Departemen SDM bersama kedua kepala pabrik, termasuk penugasan delapan pembimbing lapangan beserta penyesuaian jam kerjanya.
+
+### Langkah Persiapan Awal
 
 Segera setelah persetujuan diterima, tim pelaksana menuntaskan empat langkah persiapan berurutan sepanjang Juni 2026.
 

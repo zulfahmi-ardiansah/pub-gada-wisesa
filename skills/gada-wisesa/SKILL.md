@@ -20,7 +20,7 @@ Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola is
 1. **Pahami tujuan, audiens, dan media dokumen.** Tentukan mode target pembaca (bawaan `semua`), bentuk dokumen yang dibutuhkan, serta media tujuan (web/MDX/GitHub atau dokumen cetak/Word/PDF).
 2. **Periksa aturan dan glosarium sumber.** Cari pedoman penulisan, glosarium (`GLOSSARY.md`, `glossary.md`, `Taxonomy.md`), atau dokumen acuan yang sudah ada di proyek. Jika proyek punya aturan struktur dan istilah sendiri, utamakan acuan proyek tersebut.
 3. **Buka panduan jenis dokumen bila perlu.** Apabila dokumen belum punya kerangka baku dan cocok dengan salah satu kondisi pada Bagian 3, baca panduan di `references/` sebagai **saran struktur awal dan gaya penyajian** (bukan templat kaku yang wajib diisi seluruh bagiannya).
-4. **Tulis konten sesuai kaidah inti.** Terapkan gaya kalimat efektif, penataan istilah 3-lapis, dua pantangan wajib, serta aturan tabel dan visual pada Bagian 4 hingga Bagian 6.
+4. **Tulis konten sesuai kaidah inti.** Terapkan gaya kalimat efektif, evaluasi struktur heading, penataan istilah 3-lapis, dua pantangan wajib, serta aturan tabel dan visual pada Bagian 4 hingga Bagian 6.
 5. **Delegasikan aset visual khusus bila dibutuhkan.**
    * Panggil skill **`gada-viz-diagram`** apabila dokumen membutuhkan BPMN 2.0, UML *use case*, dokumen ekspor cetak, atau diagram tervalidasi berformat `image.svg`.
    * Panggil skill **`gada-viz-annotate`** apabila dokumen membutuhkan *screenshot* dengan kotak sorotan dan *badge* kode bernomor berformat SVG.
@@ -28,7 +28,7 @@ Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola is
    * Kesederhanaan dan beban kognitif: tanyakan apakah ada bagian, istilah internal, diagram, atau format padat yang justru membingungkan pembaca. Jika ada, pangkas, urutkan dari opsi yang paling mudah, atau pisahkan detail teknis ke bagian belakang maupun dokumen tersendiri.
    * Sambungan dan aliran antarkalimat serta antarparagraf agar tidak terasa patah-patah, terpisah, atau menyisakan lompatan logika (*plot hole*). Pastikan setiap gagasan, jumlah opsi, istilah, atau topik baru pada suatu kalimat maupun paragraf selalu memiliki pijakan atau jembatan konteks dari kalimat dan paragraf sebelumnya, bukan muncul tiba-tiba tanpa pengantar.
    * Jembatan logis antarbagian (`##`) agar dokumen mengalir sebagai satu kesatuan utuh.
-   * Keringkasan judul heading (idealnya 2 hingga 6 kata, mudah dipindai).
+   * Kecukupan, hierarki, dan keringkasan heading: evaluasi apakah bagian yang memuat beberapa subtopik berbeda (seperti konteks berlapis, kelebihan dan kekurangan tiap opsi, asumsi vs catatan anggaran, atau keputusan vs tindak lanjut) sudah dipisah memakai subjudul (`###`/`####`) yang ringkas (umumnya 1 hingga 6 kata), sejajar, dan tidak membuat rangkuman keseluruhan keliru tersarang di bawah subbab terakhir.
    * Ketepatan pilihan paragraf vs daftar poin, serta kedalaman tiap poin agar tidak dangkal.
    * Kemudahan istilah dan keterpahaman pembaca pertama kali: pastikan tidak ada jargon memusingkan, label internal yang muncul sebelum diperkenalkan (seperti tiba-tiba menyebut *"Opsi 2"* atau *"Tahap 3"*), maupun angka/detail turunan yang dilempar terlalu dini sebelum poin yang memang membahasnya.
    * Kualitas visual setiap diagram dan gambar: jangan pernah menganggap diagram selesai hanya karena sintaksisnya valid; periksa hasil rendernya secara visual (nol teks bertumpuk, nol label terpotong, proporsi kotak rapi).
@@ -73,19 +73,29 @@ Gunakan skill `gada-doc-*` **hanya** apabila pengguna secara eksplisit meminta p
 
 ---
 
-## 4. Kaidah Bahasa, Kalimat, dan Tata Kelola Istilah
+## 4. Kaidah Bahasa, Struktur Heading, dan Tata Kelola Istilah
 
-### 4.1 Gaya Bahasa, Aliran Kalimat, dan Struktur Bagian (EYD/PUEBI)
+### 4.1 Gaya Bahasa, Aliran Kalimat, dan Proporsi Konten (EYD/PUEBI)
 
 1. **Ragam formal, objektif, dan langsung ke inti.** Tulis secara lugas, deskriptif, dan komunikatif. Jangan membuka dokumen, poin, atau bagian dengan frasa meta seperti *"Dokumen ini..."*, *"Kajian ini..."*, *"Laporan ini..."*, atau *"Pada bagian ini akan dijelaskan..."*.
 2. **Maksimal satu hingga dua ide per kalimat yang bernapas dengan sambungan ekor-ke-kepala.** Batasi setiap kalimat pada satu hingga dua ide yang serumpun, dan hindari kalimat majemuk bertingkat yang menjejalkan tiga hingga empat ide sekaligus (serta hindari pleonasme seperti *"riwayat historis"*). Jaga ritme napas pembaca: apabila sebuah kalimat melampaui sekitar 25 hingga 28 kata dan terasa padat tanpa jeda, pecah menjadi dua kalimat. Agar bacaan tetap mengalir dan tidak terasa terputus-putus, tautkan awal kalimat atau *bullet* berikutnya ke gagasan akhir kalimat sebelumnya (misalnya lewat rujukan *"Kondisi ini..."*, *"Langkah tersebut..."*, *"Di sisi lain..."*, atau *"Atas dasar pertimbangan itu..."*).
-3. **Judul heading ringkas, pembuka cerita wajar, dan koherensi antarbagian.** Jaga judul `##` dan `###` tetap ringkas (idealnya 2 hingga 6 kata) agar cepat dipindai; letakkan kesimpulan atau temuan utama pada kalimat pertama di bawah heading, bukan memanjangkan judul menjadi satu kalimat penuh. Saat membuka bagian latar belakang atau konteks, mulai dari kondisi nyata subjek terlebih dahulu sebelum masuk ke masalah agar pembaca tidak merasa meloncat dingin. Jaga pula koherensi rujukan jumlah atau kategori antarbagian (jangan tiba-tiba menyebut *"sembilan indikator"* bila sebelumnya hanya memperkenalkan lima parameter), serta buka bagian `##` baru dengan jembatan konteks yang alami.
-4. **Sederhana dan proporsional (jangan *overcomplicated*).** Susun struktur, urutan informasi, dan kedalaman detail sepadan dengan kebutuhan nyata pembaca. Hindari menambah subbab berlapis, diagram hiasan, tabel syarat yang belum perlu, atau istilah teknis internal hanya agar dokumen terlihat lengkap. Dahulukan jalur yang paling mudah dipahami pembaca umum, lalu pisahkan detail teknis maupun skenario lanjutan ke bagian akhir atau dokumen tersendiri. Menyederhanakan tulisan berarti membuatnya lebih ringan dipindai tanpa membuang substansi penting, bukan melebur daftar poin yang sudah rapi menjadi blok paragraf panjang.
+3. **Pembuka cerita wajar dan koherensi antarbagian.** Saat membuka bagian latar belakang atau konteks, mulai dari kondisi nyata subjek terlebih dahulu sebelum masuk ke masalah agar pembaca tidak merasa meloncat dingin. Jaga pula koherensi rujukan jumlah atau kategori antarbagian (jangan tiba-tiba menyebut *"sembilan indikator"* bila sebelumnya hanya memperkenalkan lima parameter), serta buka bagian `##` baru dengan jembatan konteks yang alami.
+4. **Sederhana dan proporsional (jangan *overcomplicated*).** Susun struktur, urutan informasi, dan kedalaman detail sepadan dengan kebutuhan nyata pembaca. Hindari menambah subbab berlapis tanpa alasan (lihat aturan evaluasi heading pada Bagian 4.2), diagram hiasan, tabel syarat yang belum perlu, atau istilah teknis internal hanya agar dokumen terlihat lengkap. Dahulukan jalur yang paling mudah dipahami pembaca umum, lalu pisahkan detail teknis maupun skenario lanjutan ke bagian akhir atau dokumen tersendiri. Menyederhanakan tulisan berarti membuatnya lebih ringan dipindai tanpa membuang substansi penting, bukan melebur daftar poin yang sudah rapi menjadi blok paragraf panjang.
 5. **Penebalan (**bold**) secara hemat dan konsisten.** Gunakan huruf tebal untuk penekanan istilah kunci, nama opsi utama saat diperkenalkan, aksi atau navigasi penting, serta pembeda peran atau entitas. Hindari menebalkan seluruh kalimat atau seluruh isi sel tabel.
 6. **Hemat penggunaan *backtick* (`` `...` ``).** Simpan *backtick* khusus untuk pengenal teknis nyata seperti nama *file*, perintah CLI, kode program, parameter, atau jalur direktori. Untuk nama peran, contoh *input* di dalam kalimat (pakai tanda petik ganda `"..."`), atau isi sel tabel biasa, gunakan teks biasa atau **bold** seperlunya.
 7. **Kejujuran data dan asumsi.** Cantumkan angka, batas validasi, atau pernyataan sistem hanya dari sumber nyata (dokumen acuan, kode, hasil pengujian, *screenshot*, atau konfirmasi pengguna). Jika suatu angka merupakan estimasi awal atau asumsi perencanaan, nyatakan secara terbuka basis asumsinya dan beri ruang aman (*buffer*) bila relevan.
 
-### 4.2 Tata Kelola Istilah 3-Lapis dan Anti-Terjemah Kaku
+### 4.2 Evaluasi dan Hierarki Heading
+
+1. **Evaluasi kebutuhan subjudul secara sadar saat menulis.** Setiap kali sebuah bagian (`##` atau `###`) memuat lebih dari satu subtopik berbeda, perpindahan sudut pandang, atau blok informasi yang pembaca sering cari secara terpisah, pecah dengan subjudul (`###` atau `####`) agar mudah dipindai alih-alih menumpuk semuanya di bawah satu heading besar. Contoh pola pemecahan yang lazim dibutuhkan:
+   * Bagian **Konteks atau Latar Belakang** yang memuat beberapa bahasan terpisah (misalnya profil kondisi berjalan, temuan okupansi atau survei, beban masalah, dan parameter evaluasi atau solusi usulan) dipecah memakai `###` sesuai tiap bahasan.
+   * Bedah **Opsi atau Alternatif** (`### Opsi 1`, `### Opsi 2`) yang membahas mekanisme, perhitungan, keunggulan, dan keterbatasan dipisah memakai subjudul eksplisit seperti `#### Kelebihan` dan `#### Kekurangan` (serta `#### Perhitungan Kapasitas Ruang` bila ada rincian hitung tersendiri) agar mudah dibandingkan.
+   * Bagian **Simulasi, Anggaran, Lingkup, atau Rencana** yang mencampur tabel utama dengan basis asumsi, catatan ketahanan, pembagian peran, indikator keberhasilan, atau keputusan dan tindak lanjut diberi `###` tersendiri untuk tiap blok.
+2. **Proporsional, bukan memaksakan heading hias.** Apabila suatu bagian memang hanya memuat satu bahasan utuh yang ringkas (seperti Ringkasan Eksekutif, tabel perbandingan tunggal, atau tabel risiko tunggal), biarkan tanpa subjudul tambahan. Batasi kedalaman umumnya sampai `###` (atau maksimal `####` untuk subaspek sejajar seperti `#### Kelebihan` dan `#### Kekurangan`), dan jangan memecah satu paragraf pendek yang masih satu napas.
+3. **Jaga hierarki sejajar dan cegah rangkuman tersarang keliru.** Susun tingkatan heading berurutan (`#` → `##` → `###` → `####`, tanpa melompati level) dan sejajar antarbagian yang setara. Apabila sebuah bagian `##` memiliki beberapa subbab `###` (misalnya beberapa kategori, sumber, atau opsi) lalu ditutup dengan tabel perbandingan atau simpulan yang merangkum keseluruhan subbab tersebut, beri subjudul `###` tersendiri (seperti `### Perbandingan ...` atau `### Ringkasan ...`) agar rangkuman itu tidak keliru tersarang di bawah subbab `###` terakhir.
+4. **Judul heading ringkas dan deskriptif.** Jaga judul tetap ringkas (umumnya 1 hingga 6 kata, misalnya `#### Kelebihan` atau `### Lima Parameter Evaluasi`) dan langsung menggambarkan isi tanpa label hampa seperti `Detail` atau `Lain-lain`. Letakkan kesimpulan atau temuan utama pada kalimat pertama di bawah heading, bukan memanjangkan judul menjadi satu kalimat penuh.
+
+### 4.3 Tata Kelola Istilah 3-Lapis dan Anti-Terjemah Kaku
 
 1. **Lapis 1 (Nama Resmi dan Pengenal Literal Sumber).** Pertahankan teks yang wajib sama persis dengan sumber aslinya tanpa diterjemahkan atau diubah ejaannya:
    * Gunakan **huruf tebal** untuk label operasional atau antarmuka riil seperti nama menu, tombol, *field*, status resmi, atau nama formulir (**Simpan**, **Daftar Tenant**, **Status Disetujui**).
@@ -99,7 +109,7 @@ Gunakan skill `gada-doc-*` **hanya** apabila pengguna secara eksplisit meminta p
    * Pengecualian keterbacaan: pada panduan pengguna atau spesifikasi proyek yang sangat padat istilah sistem berulang, istilah domain mapan boleh ditulis tegak secara konsisten apabila glosarium atau aturan proyek menghendakinya.
 3. **Lapis 3 (Prosa Formal Bahasa Indonesia).** Susun seluruh penjelasan konsep, perbandingan, argumentasi, dan langkah kerja dalam Bahasa Indonesia baku yang jernih dan aktif.
 
-### 4.3 Konsistensi Glosarium
+### 4.4 Konsistensi Glosarium
 
 Apabila proyek memiliki glosarium (`glossary.md`, `GLOSSARY.md`, `Taxonomy.md`) atau daftar peran resmi, ikuti istilah tersebut sebagai acuan utama. Bila belum ada glosarium, pilih satu istilah yang paling lazim di domain terkait dan gunakan secara konsisten dari awal hingga akhir dokumen.
 
@@ -183,7 +193,7 @@ Peninjau memeriksa kelengkapan substansi dan kesesuaian rancangan terhadap stand
 - [ ] Draf telah dibaca ulang secara kritis dari sudut pandang target audiens dan direvisi hingga terasa mudah dipahami.
 - [ ] Struktur, urutan pembahasan, dan kedalaman detail tetap sederhana serta proporsional (tidak *overcomplicated*), dengan opsi paling mudah didahulukan dan detail teknis dipisahkan bila mencakup pembaca umum.
 - [ ] Kalimat satu menyambung alami ke kalimat berikutnya tanpa lompatan logika (*plot hole*), baik antarkalimat, antarparagraf, maupun saat berpindah bagian (`##`).
-- [ ] Seluruh judul heading ringkas (2 hingga 6 kata) dan mudah dipindai.
+- [ ] Kebutuhan subjudul (`###`/`####`) sudah dievaluasi secara proporsional: subtopik berbeda terpisah jelas (termasuk kelebihan/kekurangan opsi dan pemecahan konteks berlapis), tidak ada rangkuman yang keliru tersarang di subbab terakhir, dan seluruh judul ringkas (umumnya 1 hingga 6 kata).
 - [ ] Pilihan paragraf vs poin tepat sasaran, dan setiap poin benar-benar menjelaskan makna serta dampaknya (tidak dangkal).
 - [ ] Istilah bersih dari jargon asing yang memusingkan, padanan Indonesia kaku, maupun rujukan label internal yang belum diperkenalkan kepada pembaca; glosarium dan mode audiens konsisten.
 - [ ] Nol *em-dash* (`—` atau `--`) dan nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).

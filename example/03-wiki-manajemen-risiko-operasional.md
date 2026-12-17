@@ -24,6 +24,8 @@ Sarana dan sistem kerja meliputi seluruh peralatan fisik, fasilitas bangunan, me
 
 Faktor eksternal berasal dari peristiwa di luar kendali langsung organisasi yang mengganggu kelancaran kegiatan harian. Meski pemicunya berada di luar perusahaan, dampaknya tetap perlu diantisipasi agar rantai operasional tidak lumpuh total. Peristiwa yang masuk dalam kelompok ini mencakup bencana alam, perubahan mendadak peraturan pemerintah, pemadaman listrik berkepanjangan, serta kegagalan pemasok utama memenuhi perjanjian.
 
+### Perbandingan Empat Sumber Risiko
+
 Keempat sumber risiko tersebut memiliki tingkat kendali organisasi yang berbeda sehingga menuntut pendekatan pencegahan yang berbeda pula. Perbandingan tingkat kendali, fokus pencegahan dasar, dan contoh gangguan lainnya terangkum pada tabel berikut.
 
 | Sumber Risiko | Tingkat Kendali Organisasi | Fokus Pencegahan Dasar | Contoh Gangguan Lain |
@@ -91,6 +93,8 @@ Mengalihkan risiko dilakukan dengan memindahkan sebagian atau seluruh beban damp
 
 Menerima risiko merupakan keputusan sadar untuk menanggung potensi kerugian tanpa menambah lapisan pengendalian khusus. Pilihan ini tepat diterapkan pada gangguan berdampak kecil ketika biaya pencegahannya justru melampaui nilai potensi kerugian. Meski tidak diberi tindakan pencegahan tambahan, risiko yang diterima tetap dipantau secara berkala agar peningkatan dampak dapat segera dikenali.
 
+### Ringkasan Pilihan Respons
+
 Pemetaan keempat pilihan respons risiko beserta kuadran utamanya pada matriks, tujuan pengendalian, dan contoh penerapan lainnya tersaji pada tabel berikut.
 
 | Pilihan Respons | Posisi Umum pada Matriks | Tujuan Utama | Contoh Tindakan Lain |
@@ -104,6 +108,10 @@ Pemetaan keempat pilihan respons risiko beserta kuadran utamanya pada matriks, t
 
 ## Penerapan dan Batasan Kerangka Kerja
 
+### Penyesuaian Berdasarkan Skala
+
 Keempat pilihan respons tersebut hanya bekerja efektif apabila kerangka kerja manajemen risiko operasional disesuaikan dengan skala usaha dan sifat kegiatan organisasi. Usaha berskala kecil umumnya cukup menjalankan pencatatan dan tinjauan risiko sederhana pada rapat koordinasi bulanan. Di sisi lain, organisasi besar dengan banyak cabang biasanya membutuhkan penunjukan penanggung jawab risiko di tiap unit agar pelaporan berjalan konsisten.
+
+### Batasan Kerangka Kerja
 
 Di samping fleksibilitas skalanya, kerangka kerja manajemen risiko operasional juga memiliki sejumlah batasan yang perlu disadari sejak awal. Penilaian kemungkinan dan dampak atas kejadian langka yang belum pernah dialami organisasi kerap bertumpu pada perkiraan ahli sehingga tetap mengandung unsur subjektivitas. Selain itu, lapisan pengendalian yang terlalu ketat dan berbelit justru dapat memperlambat pelayanan serta mendorong pelaksana mengambil jalan pintas di luar prosedur. Oleh karena itu, keberhasilan kerangka ini bertumpu pada budaya pelaporan insiden yang terbuka serta keseimbangan antara kehati-hatian dan kelincahan kerja harian.
