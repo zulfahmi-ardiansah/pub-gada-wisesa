@@ -124,3 +124,17 @@ node --test skills/gada-viz-annotate/scripts/annotate.test.mjs
 | Puppeteer gagal meluncurkan Chromium | Versi npm terbaru memblokir skrip pasca-instalasi sehingga Chromium bawaan tidak terunduh. | Sertakan opsi `--allow-scripts=puppeteer` saat menjalankan `npm install -g`. |
 | `LINT` menolak label `quadrantChart` | Label kuadran melebihi 22 karakter atau memakai tanda kurung `()`, padahal Mermaid tidak memecah baris teks kuadran. | Ringkas label kuadran menjadi 2 hingga 3 kata tanpa tanda kurung `()`, lalu render ulang *preview* PNG. |
 | `annotate.mjs` gagal menulis atau menolak PNG masukan | Folder keluaran belum dibuat, `output` sama dengan `source`, atau gambar bukan PNG 8-bit non-interlaced. | Buat folder keluaran lebih dulu, bedakan nama `output` dari `source`, dan simpan ulang gambar sebagai PNG 8-bit standar. |
+
+---
+
+## 7. Trivia Nama
+
+Di balik sisi teknis dan kaidah penulisannya, nama **Gada Wisesa** dipetik dari dua kosakata serapan Jawa Kuna dan Sanskerta. **Gada** berarti senjata pemukul berbentuk tongkat kokoh yang melambangkan keteguhan dan ketegasan tanpa bertele-tele. Sementara itu, **Wisesa** (dari *viśeṣa*) bermakna keunggulan, keistimewaan, serta penguasaan penuh. Keduanya dipadukan untuk menggambarkan seperangkat panduan yang kokoh dan tegas dalam mengendalikan mutu tulisan.
+
+---
+
+## 8. Lisensi
+
+Seluruh panduan penulisan, contoh dokumen, dan skrip di dalam repositori **Gada Wisesa** disediakan dengan lisensi terbuka sehingga bebas digunakan, disesuaikan, dan dibagikan kembali untuk kebutuhan pribadi maupun organisasi.
+
+Adapun pustaka (*library*) pihak ketiga yang dipasang secara opsional untuk keperluan render diagram lokal (seperti `@mermaid-js/mermaid-cli`, `bpmn-to-image`, `puppeteer`, dan `use-to-case`) tetap tunduk pada ketentuan lisensi masing-masing pengembangnya. Pengguna bertanggung jawab mematuhi lisensi tiap pustaka tersebut apabila memakainya di lingkungan kerja masing-masing.
