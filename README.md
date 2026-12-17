@@ -6,7 +6,7 @@
 
 **Gada Wisesa** adalah kumpulan panduan penulisan (*skill*) untuk AI agar dokumen berbahasa Indonesia Anda rapi, lugas, dan mengalir. Anda dapat langsung memakainya di ChatGPT, Claude, maupun aplikasi agen coding tanpa perlu memahami istilah teknis pemrograman.
 
-Tulisan mentah dari AI sering terasa kaku seperti robot, bertele-tele, dan penuh istilah asing yang membingungkan. Gada Wisesa mengatasi hal tersebut dengan melatih AI menyesuaikan gaya bahasa menurut pembacanya, memilih kata yang wajar, dan memeriksa ulang drafnya sebelum diserahkan kepada Anda.
+Tulisan mentah dari AI sering terasa kaku seperti robot, bertele-tele, dan penuh istilah asing yang membingungkan. Kualitasnya pun kerap tidak konsisten: kadang terlalu singkat hingga maksudnya kurang jelas, kadang terlalu panjang tetapi bagian pentingnya justru terlewat. Gada Wisesa mengatasi hal tersebut dengan melatih AI menjaga kelengkapan isi, menyesuaikan gaya bahasa menurut pembacanya, memilih kata yang wajar, serta memeriksa ulang drafnya sebelum diserahkan kepada Anda.
 
 Langsung menuju [Panduan Pemasangan](install/00-Langkah-Instalasi.md) atau lihat [Contoh Hasil](#3-contoh-hasil).
 
@@ -14,7 +14,20 @@ Langsung menuju [Panduan Pemasangan](install/00-Langkah-Instalasi.md) atau lihat
 
 ## 1. Perbedaan Hasil Tulisan
 
-Dokumen yang disusun memakai Gada Wisesa menjaga lima hal utama berikut.
+### Cuplikan Sebelum dan Sesudah
+
+Perbedaan gaya bahasa dan kejelasan isi paling cepat terlihat saat AI diminta menulis topik yang sama, misalnya kajian perbandingan REST API dan *microservice*, tanpa dan dengan Gada Wisesa. Berikut dua cuplikan nyata dari hasil pengujian tersebut.
+
+| Sebelum | Sesudah | Perbedaan |
+| :--- | :--- | :--- |
+| *"Dalam praktik rekayasa perangkat lunak, REST API dan Microservices sering kali diperbandingkan seolah-olah keduanya merupakan dua alternatif arsitektur yang saling meniadakan (mutually exclusive). Kajian ini meluruskan miskonsepsi tersebut sekaligus membedah perbedaan fundamental, irisan fungsi, kelebihan, kekurangan, serta konteks penerapan keduanya."* | *"REST API dan arsitektur microservice bukanlah dua teknologi yang saling menggantikan, melainkan dua konsep pada lapisan sistem yang berbeda. REST API bekerja sebagai standar antarmuka komunikasi untuk pertukaran data antarkomponen, sedangkan microservice merupakan pola arsitektur yang memecah aplikasi menjadi sekumpulan layanan kecil yang berdiri sendiri."* | Tidak bertele-tele membuka dengan kalimat *"Kajian ini meluruskan..."* atau menyelipkan istilah asing yang tidak perlu (*mutually exclusive*). Pembaca langsung mendapat inti jawabannya sejak kalimat pertama. |
+| *"Microservices adalah pendekatan arsitektur perangkat lunak di mana sebuah sistem besar dibangun sebagai sekumpulan layanan kecil yang longgar keterikatannya (loosely coupled), kohesif tinggi, dan terorganisasi di sekitar kapabilitas bisnis (business capabilities)."* | *"Arsitektur microservice menjawab tantangan tersebut dengan memecah aplikasi menjadi layanan-layanan kecil yang masing-masing bertanggung jawab penuh atas satu domain bisnis, misalnya pesanan, pembayaran, atau pengiriman."* | Kalimatnya lebih ringan dan langsung memberi contoh nyata (pesanan, pembayaran, pengiriman), bukan terasa seperti terjemahan kaku yang penuh istilah asing di dalam tanda kurung. |
+
+Bandingkan versi lengkapnya secara langsung pada [laporan tanpa Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/01-laporan-tanpa-gada.md) dan [laporan dengan Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/02-laporan-dengan-gada.md).
+
+### Lima Hal yang Dijaga
+
+Secara keseluruhan, dokumen yang disusun memakai Gada Wisesa menjaga lima hal utama berikut.
 
 * Alur kalimat dibuat mengalir dengan membatasi setiap kalimat pada satu hingga dua ide yang saling menyambung. Hasilnya tidak terasa seperti kalimat panjang berbelit maupun deretan kalimat pendek yang terputus.
 * Bahasa yang dipakai terasa wajar dan baku sesuai EYD, bebas dari pola kaku khas AI seperti kalimat pembuka bertele-tele, daftar definisi bertitik dua yang berulang, maupun terjemahan istilah yang janggal.
@@ -41,13 +54,14 @@ Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, 
 
 ## 3. Contoh Hasil
 
-Tiga contoh dokumen lintas bidang berikut dibuat memakai Gada Wisesa dengan data simulasi fiktif. Anda dapat membukanya langsung untuk melihat gaya bahasa, struktur tabel, dan tampilan diagramnya.
+Empat contoh dokumen lintas bidang berikut dibuat memakai Gada Wisesa, termasuk satu pasangan komparasi langsung sebelum dan sesudah pemakaian skill. Anda dapat membukanya untuk melihat gaya bahasa, struktur heading, tabel, serta tampilan diagramnya.
 
 | No | *File* Contoh | Jenis Dokumen | Gambaran Isi |
 | :---: | :--- | :--- | :--- |
 | 1 | [01-kajian-skema-kerja-hibrida.md](example/01-kajian-skema-kerja-hibrida.md) | Kajian dan Keputusan | Perbandingan tiga opsi kerja hibrida beserta perkiraan biaya kantor, diagram alur keputusan, dan rencana uji coba 90 hari. |
 | 2 | [02-usulan-program-magang-terstruktur.md](example/02-usulan-program-magang-terstruktur.md) | Usulan dan Kesepakatan | Usulan program magang industri lengkap dengan batasan ruang lingkup, rincian anggaran, dan keputusan yang diminta. |
 | 3 | [03-wiki-manajemen-risiko-operasional.md](example/03-wiki-manajemen-risiko-operasional.md) | Artikel Pengetahuan | Penjelasan kerangka manajemen risiko operasional, siklus empat tahap, matriks pemetaan risiko 2x2, dan pilihan penanganannya. |
+| 4 | [04-komparasi-rest-api-dan-microservice/](example/04-komparasi-rest-api-dan-microservice/) | Komparasi Sebelum dan Sesudah | Perbandingan dua kajian pada topik yang sama: [tanpa Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/01-laporan-tanpa-gada.md) dan [dengan Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/02-laporan-dengan-gada.md). |
 
 ---
 
@@ -95,7 +109,7 @@ pub-gada-wisesa/
 │   ├── 00-Langkah-Instalasi.md      (panduan pemasangan lintas aplikasi)
 │   ├── 01-Claude-Desktop.md         (panduan bergambar Claude Desktop & Web)
 │   └── image/                       (screenshot beranotasi SVG)
-├── example/                         (3 contoh dokumen hasil)
+├── example/                         (4 contoh dokumen hasil)
 ├── scripts/
 │   └── build-dist.mjs               (skrip pembuat dist/Gada-Wisesa.zip)
 └── skills/
