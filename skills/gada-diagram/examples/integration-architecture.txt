@@ -1,0 +1,27 @@
+---
+config:
+  layout: elk
+---
+flowchart LR
+    subgraph Platform["Platform Utama"]
+        DB[("Basis Data<br/>Utama")]
+        subgraph Modul["Sistem Internal"]
+            Auth["Modul<br/>Otentikasi"]
+            Order["Modul<br/>Manajemen<br/>Pesanan"]
+            Catalog["Modul<br/>Katalog"]
+            Billing["Modul<br/>Penagihan"]
+        end
+        DB <--> Modul
+    end
+
+    Payment["Layanan<br/>Payment Gateway"]
+    ERP["Sistem<br/>Akuntansi ERP"]
+    SMTP["Layanan<br/>Email SMTP"]
+
+    Auth -.->|"Konfigurasi"| Billing
+    Order -.->|"Pesanan"| Billing
+    Catalog -.->|"Tarif"| Billing
+    Billing -.->|"Log Aktivitas"| Auth
+    Billing <-->|"Status Pembayaran"| Payment
+    Billing -->|"Jurnal Transaksi"| ERP
+    Billing -->|"Notifikasi"| SMTP

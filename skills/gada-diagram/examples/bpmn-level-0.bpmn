@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+  xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0"
+  xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0"
+  id="Definitions_Penagihan_Level0"
+  targetNamespace="https://example.org/bpmn">
+
+  <bpmn:collaboration id="Collab_Penagihan_Level0">
+    <bpmn:participant id="Part_Penagihan_L0" name="Modul Penagihan (Level 0)" processRef="Process_Penagihan_Level0" />
+  </bpmn:collaboration>
+
+  <bpmn:process id="Process_Penagihan_Level0" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_L0">
+      <bpmn:lane id="Lane_Berkala" name="Jalur Berkala">
+        <bpmn:flowNodeRef>Start_Berkala</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SP_P1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SP_P2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Berkala</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Pesanan" name="Jalur Pesanan">
+        <bpmn:flowNodeRef>Start_Pesanan</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SP_P3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>SP_P4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Pesanan</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+
+    <bpmn:startEvent id="Start_Berkala" name="Periode Tagihan Tiba"><bpmn:outgoing>FT_1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:subProcess id="SP_P1" name="P.1 Penagihan Berkala"><bpmn:incoming>FT_1</bpmn:incoming><bpmn:outgoing>FT_2</bpmn:outgoing></bpmn:subProcess>
+    <bpmn:subProcess id="SP_P2" name="P.2 Pembayaran Berkala"><bpmn:incoming>FT_2</bpmn:incoming><bpmn:outgoing>FT_3</bpmn:outgoing></bpmn:subProcess>
+    <bpmn:endEvent id="End_Berkala" name="Tagihan Lunas"><bpmn:incoming>FT_3</bpmn:incoming></bpmn:endEvent>
+
+    <bpmn:startEvent id="Start_Pesanan" name="Pesanan Diterima"><bpmn:outgoing>FO_1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:subProcess id="SP_P3" name="P.3 Penagihan Pesanan"><bpmn:incoming>FO_1</bpmn:incoming><bpmn:outgoing>FO_2</bpmn:outgoing></bpmn:subProcess>
+    <bpmn:subProcess id="SP_P4" name="P.4 Pembayaran Pesanan"><bpmn:incoming>FO_2</bpmn:incoming><bpmn:outgoing>FO_3</bpmn:outgoing></bpmn:subProcess>
+    <bpmn:endEvent id="End_Pesanan" name="Pesanan Lunas"><bpmn:incoming>FO_3</bpmn:incoming></bpmn:endEvent>
+
+    <bpmn:sequenceFlow id="FT_1" sourceRef="Start_Berkala" targetRef="SP_P1" />
+    <bpmn:sequenceFlow id="FT_2" sourceRef="SP_P1" targetRef="SP_P2" />
+    <bpmn:sequenceFlow id="FT_3" sourceRef="SP_P2" targetRef="End_Berkala" />
+
+    <bpmn:sequenceFlow id="FO_1" sourceRef="Start_Pesanan" targetRef="SP_P3" />
+    <bpmn:sequenceFlow id="FO_2" sourceRef="SP_P3" targetRef="SP_P4" />
+    <bpmn:sequenceFlow id="FO_3" sourceRef="SP_P4" targetRef="End_Pesanan" />
+  </bpmn:process>
+
+  <bpmndi:BPMNDiagram id="Diagram_L0">
+    <bpmndi:BPMNPlane id="Plane_L0" bpmnElement="Collab_Penagihan_Level0">
+      <bpmndi:BPMNShape id="S_Part" bpmnElement="Part_Penagihan_L0" isHorizontal="true"><dc:Bounds x="160" y="60" width="780" height="340" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_LB" bpmnElement="Lane_Berkala" isHorizontal="true"><dc:Bounds x="190" y="60" width="750" height="170" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_LP" bpmnElement="Lane_Pesanan" isHorizontal="true"><dc:Bounds x="190" y="230" width="750" height="170" /></bpmndi:BPMNShape>
+
+      <bpmndi:BPMNShape id="S_SB" bpmnElement="Start_Berkala" bioc:stroke="#205022" bioc:fill="#C8E6C9" color:background-color="#C8E6C9" color:border-color="#205022"><dc:Bounds x="242" y="127" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="216" y="170" width="88" height="27" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_P1" bpmnElement="SP_P1" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372"><dc:Bounds x="340" y="102" width="160" height="86" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_P2" bpmnElement="SP_P2" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372"><dc:Bounds x="570" y="102" width="160" height="86" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_EB" bpmnElement="End_Berkala" bioc:stroke="#831311" bioc:fill="#FFCDD2" color:background-color="#FFCDD2" color:border-color="#831311"><dc:Bounds x="802" y="127" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="782" y="170" width="76" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+
+      <bpmndi:BPMNShape id="S_SP" bpmnElement="Start_Pesanan" bioc:stroke="#205022" bioc:fill="#C8E6C9" color:background-color="#C8E6C9" color:border-color="#205022"><dc:Bounds x="242" y="297" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="220" y="340" width="80" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_P3" bpmnElement="SP_P3" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372"><dc:Bounds x="340" y="272" width="160" height="86" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_P4" bpmnElement="SP_P4" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372"><dc:Bounds x="570" y="272" width="160" height="86" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_EP" bpmnElement="End_Pesanan" bioc:stroke="#831311" bioc:fill="#FFCDD2" color:background-color="#FFCDD2" color:border-color="#831311"><dc:Bounds x="802" y="297" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="782" y="340" width="76" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+
+      <bpmndi:BPMNEdge id="E_FT1" bpmnElement="FT_1"><di:waypoint x="278" y="145" /><di:waypoint x="340" y="145" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_FT2" bpmnElement="FT_2"><di:waypoint x="500" y="145" /><di:waypoint x="570" y="145" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_FT3" bpmnElement="FT_3"><di:waypoint x="730" y="145" /><di:waypoint x="802" y="145" /></bpmndi:BPMNEdge>
+
+      <bpmndi:BPMNEdge id="E_FO1" bpmnElement="FO_1"><di:waypoint x="278" y="315" /><di:waypoint x="340" y="315" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_FO2" bpmnElement="FO_2"><di:waypoint x="500" y="315" /><di:waypoint x="570" y="315" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="E_FO3" bpmnElement="FO_3"><di:waypoint x="730" y="315" /><di:waypoint x="802" y="315" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

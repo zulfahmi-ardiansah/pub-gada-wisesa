@@ -1,0 +1,14 @@
+---
+config:
+  layout: elk
+---
+flowchart LR
+    Mulai(["Pengajuan Diterima"]) --> S1["Pemeriksaan Kelengkapan Berkas"]
+    S1 --> G1{"Keputusan Peninjau?"}
+    G1 -->|"Setuju"| S2["Pencatatan Persetujuan"]
+    G1 -->|"Revisi"| S3["Pengembalian ke Pemohon"]
+    G1 -->|"Tolak"| Tolak(["Pengajuan Ditolak"])
+    S3 --> S1
+    S2 --> DB[("Basis Data<br/>Dokumen")]
+    S2 --> P1[["Penerbitan Surat Tugas"]]
+    P1 --> Selesai(["Pengajuan Disetujui"])

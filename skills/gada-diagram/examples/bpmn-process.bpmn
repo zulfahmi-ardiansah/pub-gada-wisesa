@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+  xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0"
+  xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0"
+  id="Definitions_P1_Verifikasi"
+  targetNamespace="https://example.org/bpmn">
+
+  <bpmn:collaboration id="Collab_P1_Verifikasi">
+    <bpmn:participant id="Participant_P1_Verifikasi" name="P.1 Verifikasi Pengajuan" processRef="Process_P1_Verifikasi" />
+  </bpmn:collaboration>
+
+  <bpmn:process id="Process_P1_Verifikasi" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_P1_Verifikasi">
+      <bpmn:lane id="L_Operasional" name="Staf Operasional">
+        <bpmn:flowNodeRef>Start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>T1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>GW_V</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Link_Next</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Done</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Start" name="Pengajuan Diterima">
+      <bpmn:outgoing>F1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="T1" name="P.1.1 Pemeriksaan Berkas">
+      <bpmn:incoming>F1</bpmn:incoming>
+      <bpmn:outgoing>F2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="GW_V" name="Mitra Terdaftar?">
+      <bpmn:incoming>F2</bpmn:incoming>
+      <bpmn:outgoing>F3</bpmn:outgoing>
+      <bpmn:outgoing>F4</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:intermediateThrowEvent id="Link_Next" name="P.2 Persetujuan Kontrak">
+      <bpmn:incoming>F3</bpmn:incoming>
+      <bpmn:linkEventDefinition id="LinkDef_Link_Next" name="Link_Next" />
+    </bpmn:intermediateThrowEvent>
+    <bpmn:endEvent id="End_Done" name="Pencatatan Selesai">
+      <bpmn:incoming>F4</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="F1" sourceRef="Start" targetRef="T1" />
+    <bpmn:sequenceFlow id="F2" sourceRef="T1" targetRef="GW_V" />
+    <bpmn:sequenceFlow id="F3" name="Terdaftar" sourceRef="GW_V" targetRef="Link_Next" />
+    <bpmn:sequenceFlow id="F4" name="Tidak Terdaftar" sourceRef="GW_V" targetRef="End_Done" />
+  </bpmn:process>
+
+  <bpmndi:BPMNDiagram id="BPMNDiagram_P1_Verifikasi">
+    <bpmndi:BPMNPlane id="BPMNPlane_P1_Verifikasi" bpmnElement="Collab_P1_Verifikasi">
+      <bpmndi:BPMNShape id="Shape_Participant_P1_Verifikasi" bpmnElement="Participant_P1_Verifikasi" isHorizontal="true">
+        <dc:Bounds x="160" y="60" width="820" height="221" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_L_Operasional" bpmnElement="L_Operasional" isHorizontal="true">
+        <dc:Bounds x="190" y="60" width="790" height="221" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start" bioc:stroke="#205022" bioc:fill="#C8E6C9" color:background-color="#C8E6C9" color:border-color="#205022">
+        <dc:Bounds x="245" y="148" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="218" y="190" width="90" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_T1" bpmnElement="T1" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372">
+        <dc:Bounds x="355" y="126" width="165" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_GW_V" bpmnElement="GW_V" isMarkerVisible="true" bioc:stroke="#6B3C00" bioc:fill="#FFE0B2" color:background-color="#FFE0B2" color:border-color="#6B3C00">
+        <dc:Bounds x="595" y="141" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="525" y="200" width="86" height="27" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Link_Next" bpmnElement="Link_Next" bioc:stroke="#6B3C00" bioc:fill="#FFE0B2" color:background-color="#FFE0B2" color:border-color="#6B3C00">
+        <dc:Bounds x="765" y="98" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="808" y="109" width="130" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_End_Done" bpmnElement="End_Done" bioc:stroke="#831311" bioc:fill="#FFCDD2" color:background-color="#FFCDD2" color:border-color="#831311">
+        <dc:Bounds x="765" y="192" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="808" y="203" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_F1" bpmnElement="F1">
+        <di:waypoint x="281" y="166" />
+        <di:waypoint x="355" y="166" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F2" bpmnElement="F2">
+        <di:waypoint x="520" y="166" />
+        <di:waypoint x="595" y="166" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F3" bpmnElement="F3">
+        <di:waypoint x="620" y="141" />
+        <di:waypoint x="620" y="116" />
+        <di:waypoint x="765" y="116" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="662" y="96" width="60" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F4" bpmnElement="F4">
+        <di:waypoint x="620" y="191" />
+        <di:waypoint x="620" y="210" />
+        <di:waypoint x="765" y="210" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="646" y="216" width="88" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

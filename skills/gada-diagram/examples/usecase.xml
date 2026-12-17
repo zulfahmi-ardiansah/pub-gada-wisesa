@@ -1,0 +1,21 @@
+<diagram title="Manajemen Penagihan">
+  <actor id="pelanggan" name="Pelanggan" side="left"/>
+  <actor id="staf_keuangan" name="Staf Keuangan" side="left"/>
+  <actor id="approver" name="Approver Keuangan" side="left"/>
+  <actor id="actor_sistem" name="Sistem" kind="system" side="right"/>
+
+  <subject id="sistem" name="Sistem Penagihan">
+    <usecase id="uc1" name="Pembuatan Tagihan"/>
+    <usecase id="uc2" name="Verifikasi Tagihan"/>
+    <usecase id="uc3" name="Persetujuan Pembayaran"/>
+    <usecase id="uc4" name="Pencatatan Jurnal Pembayaran"/>
+    <usecase id="uc5" name="Pengiriman Notifikasi Pembayaran"/>
+  </subject>
+
+  <association from="pelanggan" to="uc1"/>
+  <association from="staf_keuangan" to="uc2"/>
+  <association from="approver" to="uc3"/>
+  <association from="staf_keuangan" to="uc4"/>
+  <association from="actor_sistem" to="uc4"/>
+  <association from="actor_sistem" to="uc5"/>
+</diagram>

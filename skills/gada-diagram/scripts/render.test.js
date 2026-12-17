@@ -1,0 +1,55 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const { lintBpmn, lintUsecase, decorateMermaid, diagramType } = require("./render.js");
+
+const EXAMPLES = path.resolve(__dirname, "../examples");
+
+test("all bundled BPMN examples pass default and strict-codes linting", () => {
+  for (const name of ["bpmn-level-0.bpmn", "bpmn-process.bpmn"]) {
+    const xml = fs.readFileSync(path.join(EXAMPLES, name), "utf8");
+    assert.deepEqual(lintBpmn(xml), [], `${name} failed default lint`);
+    assert.deepEqual(lintBpmn(xml, { strictCodes: true }), [], `${name} failed strict-codes lint`);
+  }
+});
+
+test("lintBpmn allows generic pool names by default and enforces codes with strictCodes", () => {
+  const generic = `
+    <bpmn:collaboration id="C1"><bpmn:participant id="P1" name="Alur Penanganan Tiket" /></bpmn:collaboration>
+    <bpmn:process id="Proc1">
+      <bpmn:userTask id="T1" name="Verifikasi Tiket" />
+      <bpmn:exclusiveGateway id="G1" name="Tiket Valid?" />
+    </bpmn:process>
+    <bpmndi:BPMNShape id="S1" bpmnElement="T1" bioc:stroke="#0D4372" bioc:fill="#BBDEFB" color:background-color="#BBDEFB" color:border-color="#0D4372"><dc:Bounds x="0" y="0" width="160" height="80" /></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="S2" bpmnElement="G1" bioc:stroke="#6B3C00" bioc:fill="#FFE0B2" color:background-color="#FFE0B2" color:border-color="#6B3C00"><dc:Bounds x="0" y="0" width="50" height="50" /></bpmndi:BPMNShape>
+  `;
+  assert.deepEqual(lintBpmn(generic), []);
+  const strict = lintBpmn(generic, { strictCodes: true });
+  assert.equal(strict.length, 2);
+});
+
+test("bundled use case example passes linting and allows custom subject names", () => {
+  const xml = fs.readFileSync(path.join(EXAMPLES, "usecase.xml"), "utf8");
+  assert.deepEqual(lintUsecase(xml), []);
+  const custom = `<diagram title="Portal"><actor id="u" name="Pengguna" side="left"/><actor id="s" name="Layanan Email" kind="system" side="right"/><subject id="portal" name="Portal Layanan"><usecase id="uc1" name="Kirim Tiket"/></subject></diagram>`;
+  assert.deepEqual(lintUsecase(custom), []);
+});
+
+test("all bundled Mermaid examples pass lint and decoration", () => {
+  const checks = [
+    ["flowchart.txt", null, "flowchart"],
+    ["integration-architecture.txt", "Penagihan", "flowchart"],
+    ["integration-flow.txt", null, "flowchart"],
+    ["sequence.txt", null, "sequenceDiagram"],
+    ["state.txt", null, "stateDiagram-v2"],
+  ];
+  for (const [name, main, expectedType] of checks) {
+    const src = fs.readFileSync(path.join(EXAMPLES, name), "utf8");
+    assert.equal(diagramType(src), expectedType);
+    const issues = [];
+    const { source } = decorateMermaid(src, main, issues);
+    assert.deepEqual(issues, [], `${name} reported lint issues`);
+    assert.ok(source.length > 0);
+  }
+});

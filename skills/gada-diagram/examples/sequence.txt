@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor Pengguna as Pengguna
+    participant Sistem as Sistem
+
+    Pengguna->>Sistem: Buka formulir pengajuan anggaran
+    Sistem-->>Pengguna: Tampilkan formulir pengajuan anggaran
+    Pengguna->>Sistem: Isi informasi umum dan jadwal pelaksanaan
+    Pengguna->>Sistem: Pilih pos anggaran dan kategori kebutuhan
+    Sistem-->>Pengguna: Perbarui estimasi total biaya
+    Pengguna->>Sistem: Unggah dokumen pendukung
+    Pengguna->>Sistem: Kirim pengajuan anggaran
+    Sistem-->>Pengguna: Tampilkan dialog konfirmasi penyimpanan
+    alt Pengguna mengonfirmasi penyimpanan
+        Pengguna->>Sistem: Konfirmasi penyimpanan data
+        Sistem-->>Pengguna: Simpan pengajuan dan teruskan ke daftar tugas Approver
+    else Pengguna kembali meninjau formulir
+        Pengguna->>Sistem: Batalkan konfirmasi
+        Sistem-->>Pengguna: Kembalikan tampilan ke formulir pengajuan
+    end

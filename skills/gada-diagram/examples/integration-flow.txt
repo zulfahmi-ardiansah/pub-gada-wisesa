@@ -1,0 +1,9 @@
+---
+config:
+  layout: elk
+---
+flowchart LR
+    I1["I.1 Pengiriman Permintaan Pembayaran"] --> I2["I.2 Validasi Tanda Tangan Digital"]
+    I2 --> G1{"Tanda Tangan Valid?"}
+    G1 -->|"Ya"| I3["I.3 Pembaruan Status Tagihan"]
+    G1 -->|"Tidak"| I4["I.4 Pencatatan Log Penolakan"]

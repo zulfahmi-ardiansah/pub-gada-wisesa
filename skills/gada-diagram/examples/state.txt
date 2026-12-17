@@ -1,0 +1,14 @@
+---
+config:
+  layout: elk
+---
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> MenungguPersetujuan: Pengajuan
+    MenungguPersetujuan --> Disetujui: Setuju
+    MenungguPersetujuan --> Draft: Revisi
+    MenungguPersetujuan --> Ditolak: Tolak
+    Disetujui --> [*]
+    Ditolak --> [*]
+
+    MenungguPersetujuan: Menunggu Persetujuan
