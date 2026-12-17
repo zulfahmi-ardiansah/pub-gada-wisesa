@@ -1,64 +1,68 @@
 # Panduan Pemasangan Gada Wisesa
 
-Anda tidak perlu menguasai pemrograman atau memasang aplikasi tambahan di komputer untuk memakai **Gada Wisesa**. Pilih metode pemasangan yang sesuai dengan aplikasi AI yang biasa Anda gunakan pada daftar berikut.
+Anda tidak perlu menguasai pemrograman, membuka terminal, atau memasang perangkat tambahan di komputer untuk memakai **Gada Wisesa**. Cara termudah adalah langsung memakainya di aplikasi **Claude Desktop** atau **ChatGPT Desktop** (termasuk versi *browser*). Pemasangan untuk agen coding tersedia di bagian belakang bagi pengguna teknis.
 
 ## Daftar Metode Pemasangan
 
-| No | Metode | Cocok Untuk | Perlu Aplikasi Tambahan? | Panduan |
+| No | Metode | Cocok Untuk | Tingkat Kemudahan | Panduan |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **Claude.ai (Web)** | Pengguna Claude di *browser* | Tidak perlu | [Bagian 1](#1-memakai-di-claudeai) |
-| 2 | **ChatGPT (Web)** | Pengguna ChatGPT di *browser* | Tidak perlu | [Bagian 2](#2-memakai-di-chatgpt) |
-| 3 | **Agen Coding (Otomatis)** | Pengguna Antigravity, Claude Code, atau Codex | Lewat satu perintah terminal | [Bagian 3.1](#31-cara-cepat-satu-perintah) |
-| 4 | **Salin Folder Manual** | Pengguna agen coding yang hanya ingin sebagian skill | Cukup salin folder | [Bagian 3.2](#32-salin-folder-manual) |
-| 5 | **Render Gambar Diagram (Opsional)** | Pengguna teknis yang ingin menyimpan diagram ke PNG/SVG | Perlu Node.js 18+ | [Bagian 4](#4-tambahan-render-gambar-diagram) |
+| 1 | **Claude (Desktop dan Web)** | Pengguna Claude Desktop atau Claude.ai | Paling mudah (cukup *upload* satu ZIP) | [Bagian 1](#1-memakai-di-claude-desktop-dan-web) |
+| 2 | **ChatGPT (Desktop dan Web)** | Pengguna ChatGPT Desktop atau ChatGPT web | Mudah (*upload* ke Projects / Custom GPT) | [Bagian 2](#2-memakai-di-chatgpt-desktop-dan-web) |
+| 3 | **Agen Coding (Antigravity, Claude Code, Codex)** | Pengguna teknis yang memakai terminal | Perlu terminal atau salin folder | [Bagian 3](#3-memakai-di-agen-coding-pengguna-teknis) |
+| 4 | **Render Gambar Diagram (Opsional)** | Pengguna teknis yang perlu ekspor PNG/SVG | Perlu Node.js 18+ | [Bagian 4](#4-tambahan-render-gambar-diagram) |
 
 ---
 
-## Persiapan Awal untuk Pengguna Web
+## 1. Memakai di Claude (Desktop dan Web)
 
-Jika Anda memakai **Claude.ai** atau **ChatGPT** di *browser*, siapkan lima *file* dari repositori ini terlebih dahulu.
+Pengguna **Claude Desktop** maupun **Claude.ai** di *browser* dapat memasang Gada Wisesa secara langsung tanpa membuka terminal.
 
-1. Buka halaman utama repositori ini di GitHub, klik tombol hijau **Code**, lalu pilih **Download ZIP**.
-2. Ekstrak *file* ZIP tersebut di komputer Anda, lalu buka folder `skills/gada-wisesa/`.
-3. Di dalam folder tersebut terdapat lima *file* yang akan Anda *upload*, yaitu `SKILL.md` dan empat *file* di dalam subfolder `references/`.
+### 1.1 Cara Tercepat: *Upload* ZIP ke Menu Skills (Disarankan)
 
----
+Seluruh panduan Gada Wisesa sudah dibungkus menjadi satu *file* ZIP siap pakai sehingga Anda tidak perlu meng-*upload* dokumen satu per satu.
 
-## 1. Memakai di Claude.ai
+1. Buka [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) di repositori GitHub ini, lalu klik tombol **Download raw file** untuk menyimpannya di komputer Anda.
+2. Buka aplikasi **Claude Desktop** (atau **Claude.ai** di *browser*), lalu masuk ke menu **Settings > Capabilities > Skills** (atau **Customize > Skills**).
+3. Klik tombol **Upload skill** (atau **+ Create skill**), pilih *file* `Gada-Wisesa.zip` yang baru diunduh, lalu pastikan tombol aktifnya dalam posisi **On**.
+4. Mulai percakapan baru, lalu langsung tuliskan dokumen yang ingin Anda buat.
 
-Anda dapat memakai `gada-wisesa` di Claude.ai melalui fitur **Projects** maupun menu **Skills**.
+### 1.2 Alternatif: Memakai Lewat Fitur Projects
 
-1. Buat sebuah **Project** baru di Claude.ai.
-2. Pada bagian **Project Knowledge**, *upload* kelima *file* tadi (`SKILL.md` dan empat *file* dari `references/`). Jika paket akun Anda menyediakan menu **Skills**, Anda juga dapat meng-*upload* kelima *file* tersebut langsung di sana.
-3. Salin arahan berikut ke kolom **Project Instructions**.
+Apabila paket akun Claude Anda belum menampilkan menu **Skills**, gunakan fitur **Projects** dengan langkah berikut.
+
+1. Ekstrak *file* [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) yang sudah Anda unduh, lalu buka folder `skills/gada-wisesa/`. Di dalamnya terdapat lima *file* panduan, yaitu `SKILL.md` dan empat *file* di dalam subfolder `references/`.
+2. Buat sebuah **Project** baru di Claude Desktop atau Claude.ai.
+3. Pada bagian **Project Knowledge**, *upload* kelima *file* tersebut.
+4. Salin arahan berikut ke kolom **Project Instructions**.
 
 ```text
 Setiap kali diminta menulis atau menyunting dokumen berbahasa Indonesia, selalu baca SKILL.md terlebih dahulu. Pilih panduan yang sesuai di folder references, ikuti kaidah bahasanya, lalu tinjau ulang draf dari sudut pandang pembaca sebelum menjawab.
 ```
 
-4. Simpan pengaturan tersebut, lalu mulai percakapan baru di dalam Project Anda.
+5. Simpan pengaturan tersebut, lalu mulai percakapan baru di dalam Project Anda.
 
 ---
 
-## 2. Memakai di ChatGPT
+## 2. Memakai di ChatGPT (Desktop dan Web)
 
-Di ChatGPT, `gada-wisesa` dapat dipasang melalui fitur **Projects** maupun **Custom GPT**.
+Di **ChatGPT Desktop** maupun **ChatGPT** versi *browser*, Gada Wisesa dapat dipasang melalui fitur **Projects** atau **Custom GPT**.
 
-1. Buat sebuah **Project** baru di ChatGPT (atau buka menu pembuatan **Custom GPT**).
-2. *Upload* kelima *file* tadi (`SKILL.md` dan empat *file* dari `references/`) ke bagian **Project Files** atau **Knowledge**.
-3. Salin arahan berikut ke kolom **Instructions**.
+1. Unduh [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) (klik **Download raw file** di GitHub), ekstrak *file* tersebut, lalu buka folder `skills/gada-wisesa/` yang berisi `SKILL.md` dan empat *file* di dalam subfolder `references/`.
+2. Buka aplikasi **ChatGPT Desktop** atau ChatGPT di *browser*, lalu buat sebuah **Project** baru (atau buka menu pembuatan **Custom GPT**).
+3. *Upload* kelima *file* tadi ke bagian **Project Files** atau **Knowledge**.
+4. Salin arahan berikut ke kolom **Instructions**.
 
 ```text
 Setiap kali diminta menulis atau menyunting dokumen berbahasa Indonesia, selalu baca SKILL.md terlebih dahulu. Pilih panduan yang sesuai di folder references, ikuti kaidah bahasanya, lalu tinjau ulang draf dari sudut pandang pembaca sebelum menjawab.
 ```
 
-4. Simpan perubahan, lalu mulai meminta dokumen yang Anda butuhkan.
+5. Simpan perubahan, lalu mulai meminta dokumen yang Anda butuhkan.
 
 ---
 
-## 3. Memakai di Agen Coding
+## 3. Memakai di Agen Coding (Pengguna Teknis)
 
-Agen coding yang membaca folder skill lokal seperti Antigravity, Claude Code, dan OpenAI Codex mendukung pemasangan otomatis maupun salin manual.
+**Lewati bagian ini** jika Anda sudah cukup memakai aplikasi desktop atau *browser* pada Bagian 1 dan Bagian 2. Panduan berikut ditujukan bagi pengguna teknis yang menggunakan agen coding lokal seperti Antigravity, Claude Code, atau OpenAI Codex.
 
 ### 3.1 Cara Cepat (Satu Perintah)
 
@@ -72,7 +76,7 @@ Setelah selesai, buka sesi percakapan baru agar agen membaca daftar skill terbar
 
 ### 3.2 Salin Folder Manual
 
-Jika hanya ingin memasang sebagian skill, salin folder yang dibutuhkan dari `skills/` ke lokasi skill agen Anda. Untuk penulisan dokumen umum, cukup salin folder `skills/gada-wisesa/`.
+Jika hanya ingin memasang sebagian skill, ekstrak [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) atau salin folder yang dibutuhkan dari `skills/` ke lokasi skill agen Anda. Untuk penulisan dokumen umum, cukup salin folder `skills/gada-wisesa/`.
 
 | Aplikasi / Cakupan | Lokasi Folder |
 | :--- | :--- |
@@ -100,15 +104,15 @@ npm install -g --allow-scripts=puppeteer @mermaid-js/mermaid-cli@12.2.0 bpmn-to-
 
 ### Apakah perlu memasang Node.js?
 
-Tidak perlu. Menulis dokumen di ChatGPT, Claude.ai, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar lokal (`gada-viz-annotate` atau `gada-viz-diagram`).
+Tidak perlu. Menulis dokumen di Claude Desktop, ChatGPT Desktop, *browser*, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar lokal (`gada-viz-annotate` atau `gada-viz-diagram`).
 
-### Kenapa skill belum aktif setelah disalin?
+### Kenapa skill belum aktif setelah dipasang?
 
-Mulai sesi percakapan baru agar aplikasi memindai ulang daftar skill. Anda juga dapat menyebut nama skill secara langsung di awal perintah, misalnya *"Gunakan skill `gada-wisesa`..."*.
+Pada menu **Skills** Claude, pastikan tombol skill sudah dalam posisi **On**. Setelah itu, mulai sesi percakapan baru agar aplikasi membaca daftar skill terbaru. Anda juga dapat menyebut nama skill secara langsung di awal perintah, misalnya *"Gunakan skill `gada-wisesa`..."*.
 
-### Bisakah chat web menjalankan skrip lokal?
+### Bisakah aplikasi desktop atau web menjalankan skrip lokal?
 
-Tidak. Di ChatGPT dan Claude.ai versi web, pemakaian cukup mengandalkan `gada-wisesa` untuk menulis teks, tabel, dan diagram Mermaid biasa. Skrip lokal untuk merender gambar hanya berjalan di agen coding.
+Tidak. Di Claude Desktop, ChatGPT Desktop, dan versi *browser*, pemakaian cukup mengandalkan `gada-wisesa` untuk menulis teks, tabel, dan diagram Mermaid biasa. Skrip lokal untuk merender gambar hanya berjalan di agen coding.
 
 ### Kenapa skill dokumentasi produk tidak aktif?
 
