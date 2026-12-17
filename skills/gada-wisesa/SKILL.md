@@ -29,7 +29,7 @@ Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola is
    * Jembatan logis antarbagian (`##`) agar dokumen mengalir sebagai satu kesatuan utuh.
    * Keringkasan judul heading (idealnya 2 hingga 6 kata, mudah dipindai).
    * Ketepatan pilihan paragraf vs daftar poin, serta kedalaman tiap poin agar tidak dangkal.
-   * Kemudahan istilah agar tidak ada jargon asing yang memusingkan target audiens.
+   * Kemudahan istilah dan keterpahaman pembaca pertama kali: pastikan tidak ada jargon memusingkan, label internal yang muncul sebelum diperkenalkan (seperti tiba-tiba menyebut *"Opsi 2"* atau *"Tahap 3"*), maupun angka/detail turunan yang dilempar terlalu dini sebelum poin yang memang membahasnya.
 7. **Verifikasi akhir.** Dokumen dinyatakan selesai hanya setelah tahap revisi editorial di atas lulus bersama seluruh daftar periksa pada Bagian 7.
 
 ---
@@ -75,8 +75,8 @@ Gunakan skill `gada-doc-*` **hanya** apabila pengguna secara eksplisit meminta p
 
 ### 4.1 Gaya Bahasa, Aliran Kalimat, dan Struktur Bagian (EYD/PUEBI)
 
-1. **Ragam formal, objektif, dan langsung ke inti.** Tulis secara lugas, deskriptif, dan komunikatif. Jangan membuka dokumen atau bagian dengan frasa meta yang hampa seperti *"Dokumen ini membahas..."* atau *"Pada bagian ini akan dijelaskan secara rinci mengenai..."*.
-2. **Kalimat jernih yang saling menyambung (tidak patah-patah).** Hindari kalimat majemuk bertingkat yang berbelit dan pleonasme (seperti *"riwayat historis"*), tetapi **jangan pula menulis deretan kalimat pendek yang terputus-putus tanpa sambungan**. Variasikan ritme kalimat secara alami dan hubungkan satu kalimat dengan kalimat berikutnya lewat hubungan sebab-akibat, perbandingan, kontras, atau rujukan gagasan sebelumnya agar bacaan benar-benar mengalir.
+1. **Ragam formal, objektif, dan langsung ke inti.** Tulis secara lugas, deskriptif, dan komunikatif. Jangan membuka dokumen, poin, atau bagian dengan frasa meta seperti *"Dokumen ini..."*, *"Kajian ini..."*, *"Laporan ini..."*, atau *"Pada bagian ini akan dijelaskan..."*.
+2. **Maksimal satu hingga dua ide per kalimat dengan sambungan ekor-ke-kepala.** Batasi setiap kalimat pada satu hingga dua ide yang serumpun, dan hindari kalimat majemuk bertingkat yang menjejalkan tiga hingga empat ide sekaligus dalam satu kalimat (serta hindari pleonasme seperti *"riwayat historis"*). Agar bacaan tetap mengalir dan tidak terasa terputus-putus, tautkan awal kalimat atau *bullet* berikutnya ke gagasan akhir kalimat sebelumnya (misalnya lewat rujukan *"Kondisi ini..."*, *"Langkah tersebut..."*, *"Di sisi lain..."*, atau *"Atas dasar pertimbangan itu..."*).
 3. **Judul heading ringkas dan jembatan antarbagian.** Jaga judul `##` dan `###` tetap ringkas (idealnya 2 hingga 6 kata) agar cepat dipindai; letakkan kesimpulan atau temuan utama pada kalimat pertama di bawah heading, bukan memanjangkan judul menjadi satu kalimat penuh. Saat berpindah ke bagian `##` baru, buka dengan kalimat transisi substansial yang menyambungkan konteks bagian sebelumnya ke pembahasan berikutnya.
 4. **Penebalan (**bold**) secara hemat.** Gunakan huruf tebal hanya untuk penekanan istilah kunci, aksi atau navigasi penting, atau pembeda peran/entitas. Hindari menebalkan seluruh kalimat atau seluruh isi sel tabel.
 5. **Hemat penggunaan *backtick* (`` `...` ``).** Simpan *backtick* khusus untuk pengenal teknis nyata seperti nama *file*, perintah CLI, kode program, parameter, atau jalur direktori. Untuk nama peran, contoh *input* di dalam kalimat (pakai tanda petik ganda `"..."`), atau isi sel tabel biasa, gunakan teks biasa atau **bold** seperlunya.
@@ -128,10 +128,10 @@ Dilarang menulis daftar berbutir berpola definisi bertitik dua kaku (`* **Nama**
 
 ### 6.2 Pilihan Paragraf vs Daftar Poin yang Substantif
 
-* **Gunakan paragraf naratif** ketika gagasan saling terkait erat dalam alur sebab-akibat atau rangkaian cerita utuh (termasuk pada Ringkasan Eksekutif apabila 2 hingga 3 paragraf mengalir lebih menyatu dibanding daftar poin).
-* **Gunakan daftar poin** ketika memaparkan tiga atau lebih aspek sejajar (seperti keunggulan, keterbatasan, prasyarat, atau langkah) yang terasa padat dan sulit dipindai bila ditumpuk di dalam satu paragraf panjang.
+* **Gunakan paragraf naratif** ketika gagasan saling terkait erat dalam uraian cerita atau penjelasan sebab-akibat yang utuh.
+* **Gunakan daftar poin** ketika memaparkan tiga atau lebih aspek sejajar (seperti keunggulan, keterbatasan, prasyarat, atau langkah) yang terasa padat bila ditumpuk di dalam satu paragraf, serta untuk **Ringkasan Eksekutif** agar mudah dipindai (dengan setiap butir tetap ditulis sebagai paragraf ringkas yang saling menyambung dari satu poin ke poin berikutnya).
 * **Gunakan daftar bernomor (`1.`, `2.`, `3.`)** untuk tahapan, urutan kronologis, atau prioritas, serta **daftar tidak bernomor (`*` atau `-`)** untuk butir setara tanpa urutan wajib.
-* **Pastikan setiap poin substantif dan menyambung.** Jangan menulis poin dangkal yang hanya berupa label singkat tanpa menjelaskan maksud, konteks, atau dampaknya bagi pembaca. Tulis tiap poin sebagai satu hingga dua kalimat utuh yang benar-benar menjelaskan isi gagasan dan tersusun dalam urutan logis dari awal hingga akhir.
+* **Pastikan setiap poin fokus, substantif, dan menyambung.** Satu poin memegang satu gagasan fokus; tahan angka atau detail pendukung yang tidak relevan hingga ke poin yang memang membahas dampak atau rinciannya. Di saat yang sama, hindari poin dangkal yang hanya berupa label singkat tanpa menjelaskan maksud atau dampaknya, dan susun urutan poin secara logis dari awal hingga akhir.
 
 ### 6.3 Diagram (*Dual-Mode* Adaptif)
 
@@ -180,7 +180,7 @@ Peninjau memeriksa kelengkapan substansi dan kesesuaian rancangan terhadap stand
 - [ ] Kalimat satu menyambung alami ke kalimat berikutnya, dan perpindahan antarbagian (`##`) memiliki jembatan konteks yang mengalir.
 - [ ] Seluruh judul heading ringkas (2 hingga 6 kata) dan mudah dipindai.
 - [ ] Pilihan paragraf vs poin tepat sasaran, dan setiap poin benar-benar menjelaskan makna serta dampaknya (tidak dangkal).
-- [ ] Istilah bersih dari jargon asing yang memusingkan maupun padanan Indonesia yang kaku; glosarium dan mode audiens konsisten.
+- [ ] Istilah bersih dari jargon asing yang memusingkan, padanan Indonesia kaku, maupun rujukan label internal yang belum diperkenalkan kepada pembaca; glosarium dan mode audiens konsisten.
 - [ ] Nol *em-dash* (`—` atau `--`) dan nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).
 - [ ] Tabel rapi tanpa emoji *bullet*, memakai `<br/>` *self-closing* bila perlu, serta hemat **bold** dan *backtick*.
 - [ ] Tidak ada angka, batas validasi, atau klaim faktual yang dikarang; asumsi perencanaan dinyatakan secara terbuka.

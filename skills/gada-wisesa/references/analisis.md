@@ -17,7 +17,7 @@ Pendekatan ini mengadopsi **Piramida Minto** dan prinsip ***Bottom Line Up Front
 
 ## 2. Prinsip yang Dijaga dan Hal yang Dihindari
 
-* **Bangun Ringkasan Eksekutif sebagai satu alur utuh.** Jangan melempar potongan angka yang berdiri sendiri pada tiap poin. Rangkai Ringkasan Eksekutif dalam alur yang menyambung (kondisi pemicu → pilihan yang direkomendasikan dan dampaknya → mengapa alternatif lain kurang tepat → keputusan atau langkah lanjut yang diminta), baik dalam dua hingga tiga paragraf mengalir maupun daftar poin yang saling bertautan.
+* **Sajikan Ringkasan Eksekutif dalam *bullet point* yang mengalir utuh.** Sedapat mungkin gunakan *bullet point* (`*`) agar pimpinan mudah memindai inti kajian, tetapi jaga gaya kalimatnya tetap mengalir seperti narasi. Setiap butir berisi satu paragraf ringkas (2 hingga 3 kalimat) yang saling menyambung dari satu poin ke poin berikutnya (kondisi pemicu → pilihan rekomendasi dan dampaknya → alasan alternatif lain tidak dipilih → keputusan atau langkah lanjut yang diminta), bukan potongan kalimat terpisah yang berdiri sendiri.
 * **Jaga judul subbab tetap ringkas, letakkan temuan utama di kalimat pembuka.** Tulis heading `##` secara ringkas (2 hingga 6 kata, misalnya `## Evaluasi Tiga Opsi` atau `## Simulasi Biaya Tahunan`), lalu langsung nyatakan kesimpulan atau temuan pokok bagian tersebut pada kalimat pertama di bawah heading.
 * **Hindari bias sebelum data dipaparkan.** Jelaskan kelebihan sekaligus keterbatasan setiap opsi secara konkret (gunakan poin substantif bila tiap opsi memiliki beberapa keunggulan dan keterbatasan sejajar agar mudah dipindai), termasuk opsi yang akhirnya direkomendasikan.
 * **Arahkan risiko pada kendali nyata.** Saat memetakan risiko dan mitigasi, fokus pada langkah pengendalian yang benar-benar berada dalam wewenang tim atau organisasi.
@@ -61,9 +61,9 @@ Cocok untuk laporan eksperimen, evaluasi program, kajian insiden, atau analisis 
 ```markdown
 ## Ringkasan Eksekutif
 
-Berdasarkan evaluasi 12 angkatan pelatihan pegawai baru sepanjang 2025, peralihan dari kelas tatap muka penuh ke format campuran (*blended learning*) direkomendasikan sebagai standar mulai semester depan. Format ini memangkas biaya penyelenggaraan sebesar 28% per peserta sambil menjaga tingkat kelulusan tetap stabil pada angka 91%.
-
-Opsi kelas daring penuh memang menawarkan biaya paling rendah, tetapi tingkat kelulusannya turun ke 78% karena minimnya praktik lapangan. Oleh karena itu, manajemen disarankan menyetujui uji coba format campuran pada dua angkatan awal di unit operasional sebelum diterapkan menyeluruh.
+* Berdasarkan evaluasi 12 angkatan pelatihan pegawai baru sepanjang 2025, peralihan dari kelas tatap muka penuh ke format campuran (*blended learning*) direkomendasikan sebagai standar mulai semester depan. Format ini memangkas biaya penyelenggaraan sebesar 28% per peserta sambil menjaga tingkat kelulusan tetap stabil pada angka 91%.
+* Opsi kelas daring penuh memang menawarkan biaya paling rendah, tetapi tingkat kelulusannya turun ke 78% karena minimnya praktik lapangan. Di sisi lain, mempertahankan kelas tatap muka penuh terus membebani anggaran perjalanan dan logistik di cabang daerah.
+* Atas dasar pertimbangan tersebut, manajemen disarankan menyetujui uji coba format campuran pada dua angkatan awal di unit operasional sebelum diterapkan menyeluruh pada tahun ajaran berikutnya.
 
 ## Perbandingan Tiga Format Pelatihan
 

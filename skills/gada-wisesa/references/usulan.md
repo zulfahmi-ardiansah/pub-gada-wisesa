@@ -43,7 +43,7 @@ Cocok untuk pengajuan program kerja, perubahan proses, atau permintaan persetuju
 Cocok untuk penawaran pekerjaan komersial (konsultasi, desain, konstruksi, pelatihan, pengembangan sistem, atau pengadaan jasa).
 
 1. **Surat Pengantar** *(opsional)*. Salam pembuka, inti penawaran, dan kontak narahubung.
-2. **Ringkasan Eksekutif.** Tiga hingga empat poin padat mengenai konteks klien, solusi, estimasi waktu, dan skema biaya.
+2. **Ringkasan Eksekutif.** Tiga hingga empat *bullet point* yang saling menyambung mengenai konteks klien, solusi, estimasi waktu, dan skema biaya.
 3. **Pemahaman Konteks dan Kebutuhan.** Kondisi klien saat ini (dapat dibantu diagram alur atau peta masalah) dan tabel pemetaan kebutuhan.
 4. **Ruang Lingkup dan Di Luar Lingkup.** Daftar jelas hasil kerja yang diserahkan beserta batasan pengecualian.
 5. **Pendekatan, Tahapan, Jadwal, dan Risiko.** Cara kerja per fase, prasyarat/asumsi, linimasa, dan mitigasi risiko.
