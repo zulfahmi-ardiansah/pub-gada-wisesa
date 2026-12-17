@@ -8,7 +8,7 @@
 
 Tulisan mentah dari AI sering terasa kaku seperti robot, bertele-tele, dan penuh istilah asing yang membingungkan. Gada Wisesa mengatasi hal tersebut dengan melatih AI menyesuaikan gaya bahasa menurut pembacanya, memilih kata yang wajar, dan memeriksa ulang drafnya sebelum diserahkan kepada Anda.
 
-Langsung menuju [Panduan Pemasangan](INSTALL.md) atau lihat [Contoh Hasil](#3-contoh-hasil).
+Langsung menuju [Panduan Pemasangan](install/00-Langkah-Instalasi.md) atau lihat [Contoh Hasil](#3-contoh-hasil).
 
 ---
 
@@ -55,14 +55,14 @@ Tiga contoh dokumen lintas bidang berikut dibuat memakai Gada Wisesa dengan data
 
 Anda tidak memerlukan perangkat tambahan apa pun untuk mulai menulis dengan Gada Wisesa.
 
-* Bagi pengguna **ChatGPT atau Claude.ai di *browser***, cukup unduh repositori ini lewat tombol **Code > Download ZIP**, lalu *upload* lima *file* dari folder `skills/gada-wisesa/`. Langkah lengkapnya tersedia di [INSTALL.md](INSTALL.md).
+* Bagi pengguna **Claude Desktop atau Claude.ai**, cukup unduh [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) lalu *upload* lewat menu **Plugins**. Ikuti panduan bergambar di [install/01-Claude-Desktop.md](install/01-Claude-Desktop.md) atau lihat panduan ChatGPT di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md).
 * Bagi pengguna **Agen Coding (Antigravity, Claude Code, atau Codex)**, jalankan satu perintah berikut di terminal Anda.
 
 ```bash
 npx skills add zulfahmi-ardiansah/pub-gada-wisesa
 ```
 
-Pilihan metode pemasangan lainnya, termasuk cara menyalin folder manual dan pengaturan tambahan untuk gambar diagram, tersedia di [INSTALL.md](INSTALL.md).
+Pilihan metode pemasangan lainnya, termasuk cara menyalin folder manual dan pengaturan tambahan untuk gambar diagram, tersedia di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md).
 
 ---
 
@@ -89,8 +89,15 @@ Pengguna teknis atau pengembang dapat menggunakan informasi berikut untuk menelu
 ```text
 pub-gada-wisesa/
 ├── README.md
-├── INSTALL.md
+├── dist/
+│   └── Gada-Wisesa.zip              (paket ZIP seluruh skill siap upload)
+├── install/
+│   ├── 00-Langkah-Instalasi.md      (panduan pemasangan lintas aplikasi)
+│   ├── 01-Claude-Desktop.md         (panduan bergambar Claude Desktop & Web)
+│   └── image/                       (screenshot beranotasi SVG)
 ├── example/                         (3 contoh dokumen hasil)
+├── scripts/
+│   └── build-dist.mjs               (skrip pembuat dist/Gada-Wisesa.zip)
 └── skills/
     ├── gada-wisesa/                 (skill penulisan utama + 4 panduan di references/)
     ├── gada-viz-diagram/            (pembuatan & render diagram + scripts/render.js)
@@ -113,7 +120,7 @@ node --test skills/gada-viz-annotate/scripts/annotate.test.mjs
 
 | Kendala | Penyebab | Solusi |
 | :--- | :--- | :--- |
-| `library ... not found` saat menjalankan `render.js` | Paket global belum terpasang di `npm root -g`, atau versi Node.js berpindah lewat `nvm`/`fnm`. | Jalankan ulang perintah pemasangan global di [INSTALL.md](INSTALL.md#4-tambahan-render-gambar-diagram) pada versi Node.js yang aktif. |
+| `library ... not found` saat menjalankan `render.js` | Paket global belum terpasang di `npm root -g`, atau versi Node.js berpindah lewat `nvm`/`fnm`. | Jalankan ulang perintah pemasangan global di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md#4-tambahan-render-gambar-diagram) pada versi Node.js yang aktif. |
 | Puppeteer gagal meluncurkan Chromium | Versi npm terbaru memblokir skrip pasca-instalasi sehingga Chromium bawaan tidak terunduh. | Sertakan opsi `--allow-scripts=puppeteer` saat menjalankan `npm install -g`. |
 | `LINT` menolak label `quadrantChart` | Label kuadran melebihi 22 karakter atau memakai tanda kurung `()`, padahal Mermaid tidak memecah baris teks kuadran. | Ringkas label kuadran menjadi 2 hingga 3 kata tanpa tanda kurung `()`, lalu render ulang *preview* PNG. |
 | `annotate.mjs` gagal menulis atau menolak PNG masukan | Folder keluaran belum dibuat, `output` sama dengan `source`, atau gambar bukan PNG 8-bit non-interlaced. | Buat folder keluaran lebih dulu, bedakan nama `output` dari `source`, dan simpan ulang gambar sebagai PNG 8-bit standar. |
