@@ -74,11 +74,7 @@ Opsi 2 menerapkan pola kerja tiga hari di kantor dan dua hari kerja jarak jauh b
 
 #### Perhitungan Kapasitas Ruang
 
-Berdasarkan pembagian jadwal tersebut, perhitungan kapasitas ruang menghasilkan tiga angka perencanaan utama.
-
-* Rata-rata beban kehadiran terencana mencapai 155 pegawai per hari. Setelah dikurangi ketidakhadiran alamiah sebesar 10% akibat cuti, sakit, dan dinas luar, kehadiran aktual harian diperkirakan berada di kisaran 140 pegawai.
-* Dengan pola kehadiran itu, luasan kantor dapat disusutkan sebesar 37,5% dari 2.400 m² menjadi 1.500 m² berkapasitas 165 meja berbagi.
-* Kapasitas tersebut membentuk rasio 1,45 pegawai per meja sekaligus tetap menyediakan cadangan 10 meja di atas beban jadwal harian.
+Berdasarkan pembagian jadwal tersebut, beban kehadiran terencana rata-rata mencapai 155 pegawai per hari. Setelah memperhitungkan ketidakhadiran alamiah sebesar 10% akibat cuti, sakit, dan dinas luar, kehadiran aktual harian diperkirakan berada di kisaran 140 pegawai. Dengan pola tersebut, luasan kantor dapat disusutkan 37,5% dari 2.400 m² menjadi 1.500 m² berkapasitas 165 meja berbagi. Kapasitas ini membentuk rasio 1,45 pegawai per meja sekaligus menyisakan cadangan 10 meja di atas beban jadwal harian.
 
 #### Kelebihan
 
@@ -171,9 +167,9 @@ Perhitungan pada tabel tersebut bertumpu pada lima basis asumsi yang dinyatakan 
 
 Selain lima asumsi dasar tersebut, ada tiga catatan penting mengenai ketahanan anggaran pada setiap skenario.
 
-* **Cadangan anggaran 10% di seluruh skenario.** Pos cadangan ini disiapkan untuk meredam kenaikan tarif listrik dan penyesuaian biaya perawatan gedung selama masa kontrak.
-* **Kerentanan lonjakan biaya pada Opsi 3.** Ketergantungan pada ruang sewa eksternal membuat anggaran Opsi 3 jauh lebih mudah melonjak pada musim ramai. Jika cadangannya dinaikkan menjadi 15%, total anggarannya bertambah menjadi Rp5.405 juta per tahun.
-* **Beban tersembunyi pada Opsi 1.** Meski angka pada tabel tampak stabil, skema kantor penuh menyimpan biaya di luar proyeksi fasilitas. Jika risiko pengunduran diri pegawai benar-benar terjadi, perusahaan harus menanggung ongkos rekrutmen dan pelatihan pengganti.
+* Seluruh skenario menyertakan **cadangan anggaran 10%** untuk meredam kenaikan tarif listrik dan penyesuaian biaya perawatan gedung selama masa kontrak.
+* Ketergantungan pada ruang sewa eksternal membuat **anggaran Opsi 3 jauh lebih rentan melonjak** pada musim ramai. Jika cadangannya dinaikkan menjadi 15%, total anggarannya bertambah menjadi Rp5.405 juta per tahun.
+* Meski angka pada tabel tampak stabil, **Opsi 1 menyimpan beban tersembunyi** di luar proyeksi fasilitas. Apabila risiko pengunduran diri pegawai benar-benar terjadi, perusahaan harus menanggung ongkos rekrutmen dan pelatihan pengganti.
 
 ---
 
@@ -193,7 +189,7 @@ Meskipun unggul dari sisi biaya dan operasional, peralihan ke Opsi 2 tetap memba
 
 ## Rencana Uji Coba 90 Hari
 
-Kelima langkah mitigasi tersebut perlu dibuktikan terlebih dahulu di lapangan sebelum perusahaan terikat kontrak sewa tiga tahun. Oleh karena itu, Direksi disarankan menyetujui **Opsi 2 (Skema Hibrida 3:2 dengan meja berbagi)** secara bersyarat melalui uji coba 90 hari pada 1 Juli hingga 28 September 2026. Uji coba ini belum membutuhkan biaya penataan ruang permanen karena manajemen cukup menutup sementara sebagian lantai kantor saat ini sehingga zona kerja aktif tepat seluas 1.500 m² dengan 165 meja.
+Kelima langkah mitigasi tersebut perlu dibuktikan terlebih dahulu di lapangan sebelum perusahaan terikat kontrak sewa tiga tahun. Oleh karena itu, Direksi disarankan menyetujui **Opsi 2 (Skema Hibrida 3:2 dengan meja berbagi)** secara bersyarat melalui uji coba 90 hari pada 1 Juli hingga 28 September 2026. Uji coba ini belum membutuhkan biaya penataan ruang permanen. Manajemen cukup menutup sementara sebagian lantai kantor saat ini sehingga zona kerja aktif tepat seluas 1.500 m² dengan 165 meja.
 
 ### Tahapan Uji Coba
 

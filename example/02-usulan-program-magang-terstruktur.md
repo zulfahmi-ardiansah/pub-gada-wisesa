@@ -15,7 +15,7 @@
 
 ### Kondisi Operasional Dua Pabrik
 
-Permintaan komponen presisi dari pelanggan otomotif dan alat berat tumbuh rata-rata 14% per tahun dalam dua tahun terakhir. Untuk melayani pertumbuhan tersebut, PT Karsa Manufaktur Nusantara mengoperasikan 340 tenaga produksi aktif di **Pabrik Cikarang** (lini mesin produksi CNC (*Computer Numerical Control*) dan perakitan) serta **Pabrik Karawang** (lini pengepresan logam dan pengendalian mutu). Tambahan pesanan dan pergantian karyawan mendorong kebutuhan rekrutmen rata-rata 36 operator baru setiap tahun.
+Permintaan komponen presisi dari pelanggan otomotif dan alat berat tumbuh rata-rata 14% per tahun dalam dua tahun terakhir. Untuk melayani pertumbuhan tersebut, PT Karsa Manufaktur Nusantara mengoperasikan 340 tenaga produksi aktif di dua fasilitas. **Pabrik Cikarang** menangani lini mesin produksi CNC (*Computer Numerical Control*) dan perakitan, sedangkan **Pabrik Karawang** menjalankan pengepresan logam serta pengendalian mutu. Tambahan pesanan dan pergantian karyawan mendorong kebutuhan rekrutmen rata-rata 36 operator baru setiap tahun.
 
 ### Kendala Rekrutmen dan Beban Tersembunyi
 
@@ -136,14 +136,14 @@ Sebesar 86,2% biaya langsung (Rp584,40 juta) bersumber dari tarif acuan tetap. S
 
 ### Kebutuhan Pembimbing Lapangan
 
-Program menugaskan **8 pembimbing lapangan** dari operator senior dan kepala regu berpengalaman, terdiri atas **5 pembimbing di Pabrik Cikarang** (15 peserta) dan **3 pembimbing di Pabrik Karawang** (9 peserta). Susunan ini menjaga rasio **1 pembimbing untuk 3 peserta** di kedua pabrik. Selama dua bulan pertama di lini aktif, tiap pembimbing memperoleh penyesuaian jam kerja empat jam per minggu sesuai jadwal kepala pabrik.
+Program menugaskan **8 pembimbing lapangan** dari operator senior dan kepala regu berpengalaman. Penempatannya terdiri atas **5 pembimbing di Pabrik Cikarang** (15 peserta) dan **3 pembimbing di Pabrik Karawang** (9 peserta). Susunan ini menjaga rasio **1 pembimbing untuk 3 peserta** di kedua pabrik. Selama dua bulan pertama di lini aktif, tiap pembimbing memperoleh penyesuaian jam kerja empat jam per minggu sesuai jadwal kepala pabrik.
 
 ### Perbandingan Biaya Efektif
 
 Diukur dari beban per operator yang bertahan hingga akhir tahun pertama, jalur magang terstruktur **14,4% lebih hemat** dibandingkan rekrutmen konvensional. Perbandingan keduanya bertumpu pada basis asumsi berikut.
 
 * Pada jalur konvensional, beban **Rp45,00 juta per rekrutan** mencakup biaya seleksi dan pemeriksaan awal Rp4,00 juta serta kesenjangan produktivitas selama 5,5 bulan adaptasi Rp12,00 juta. Sisanya berasal dari pemborosan material cacat Rp22,50 juta dan beban waktu supervisi kepala regu Rp6,50 juta.
-* Pada jalur magang terstruktur, seluruh pagu **Rp745,80 juta** dibebankan ke target 18 lulusan (Rp41,43 juta per lulusan). Perhitungan turut menambahkan taksiran biaya penyesuaian selama 1,5 bulan pascapengangkatan sebesar **Rp6,00 juta per lulusan** (total Rp108,00 juta) untuk pendampingan awal, sertifikasi lini penuh, dan selisih laju produksi sementara.
+* Pada jalur magang terstruktur, seluruh pagu **Rp745,80 juta** dibebankan ke target 18 lulusan (Rp41,43 juta per lulusan). Perhitungan turut menambahkan taksiran biaya penyesuaian selama 1,5 bulan pascapengangkatan sebesar **Rp6,00 juta per lulusan** (total Rp108,00 juta). Pos tersebut mencakup pendampingan awal, sertifikasi lini penuh, dan selisih laju produksi sementara.
 
 | Parameter Perbandingan | Jalur Konvensional | Program Magang (Percontohan) |
 | :--- | :---: | :---: |
@@ -153,7 +153,7 @@ Diukur dari beban per operator yang bertahan hingga akhir tahun pertama, jalur m
 | Operator bertahan akhir tahun | 26 orang | 16 orang |
 | Beban efektif per operator bertahan | **Rp62,31 juta** | **Rp53,36 juta (lebih hemat 14,4%)** |
 
-Dari sisi kapasitas, proyeksi **16 operator bertahan** dari angkatan percontohan menutup hampir separuh kebutuhan tahunan sebanyak 36 operator, sementara sisanya tetap dipenuhi melalui rekrutmen reguler selama masa uji coba. Selain itu, efisiensi 14,4% tersebut masih konservatif karena belum menghitung sumbangan produksi peserta pada tahap semi-mandiri maupun penghematan biaya modul dan pembekalan pada angkatan berikutnya.
+Dari sisi kapasitas, proyeksi **16 operator bertahan** dari angkatan percontohan menutup hampir separuh kebutuhan tahunan sebanyak 36 operator. Sisa kebutuhan selama masa uji coba tetap dipenuhi melalui rekrutmen reguler. Selain itu, efisiensi 14,4% tersebut masih konservatif karena belum menghitung sumbangan produksi peserta pada tahap semi-mandiri maupun penghematan biaya modul dan pembekalan pada angkatan berikutnya.
 
 ---
 
