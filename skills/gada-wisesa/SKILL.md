@@ -30,6 +30,7 @@ Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola is
    * Keringkasan judul heading (idealnya 2 hingga 6 kata, mudah dipindai).
    * Ketepatan pilihan paragraf vs daftar poin, serta kedalaman tiap poin agar tidak dangkal.
    * Kemudahan istilah dan keterpahaman pembaca pertama kali: pastikan tidak ada jargon memusingkan, label internal yang muncul sebelum diperkenalkan (seperti tiba-tiba menyebut *"Opsi 2"* atau *"Tahap 3"*), maupun angka/detail turunan yang dilempar terlalu dini sebelum poin yang memang membahasnya.
+   * Kualitas visual setiap diagram dan gambar: jangan pernah menganggap diagram selesai hanya karena sintaksisnya valid; periksa hasil rendernya secara visual (nol teks bertumpuk, nol label terpotong, proporsi kotak rapi).
 7. **Verifikasi akhir.** Dokumen dinyatakan selesai hanya setelah tahap revisi editorial di atas lulus bersama seluruh daftar periksa pada Bagian 7.
 
 ---
@@ -142,7 +143,8 @@ Dilarang menulis daftar berbutir berpola definisi bertitik dua kaku (`* **Nama**
      layout: elk
    ---
    ```
-   Biarkan diagram bertata letak tetap (`sequenceDiagram`, `quadrantChart`, `journey`, `mindmap`, `timeline`, `pie`, `xychart-beta`) tanpa header ELK, dan hindari tanda kurung `()` pada label `quadrantChart`.
+   Biarkan diagram bertata letak tetap (`sequenceDiagram`, `quadrantChart`, `journey`, `mindmap`, `timeline`, `pie`, `xychart-beta`) tanpa header ELK. Jaga label tetap ringkas agar tidak meluap: pada `quadrantChart` batasi label kuadran maksimal 2 hingga 3 kata (maksimal 22 karakter, tanpa tanda kurung `()`) karena tidak mendukung *word-wrap*, dan pada *flowchart* jaga tiap kotak maksimal 2 hingga 3 baris ringkas dengan label cabang satu baris.
+   **Evaluasi visual wajib:** setiap kali membuat diagram Mermaid *inline*, ekstrak bloknya ke *file* sementara lalu render *preview* PNG melalui `gada-viz-diagram/scripts/render.js --png` (apabila dependensi tersedia) dan buka setiap PNG untuk memastikan nol teks bertumpuk, nol label terpotong, dan proporsi kotak seimbang. Perbaiki dan render ulang hingga lolos pemeriksaan visual.
 2. **Mode publikasi atau diagram kompleks (`gada-viz-diagram`).** Alihkan ke skill **`gada-viz-diagram`** untuk BPMN 2.0, UML *use case*, dokumen ekspor cetak (Word, PDF, Quarto), atau diagram tervalidasi berformat `image.svg` dengan palet seragam dan *preview* PNG.
 
 ### 6.4 Anotasi *Screenshot* dan Notasi Matematika
@@ -183,4 +185,5 @@ Peninjau memeriksa kelengkapan substansi dan kesesuaian rancangan terhadap stand
 - [ ] Istilah bersih dari jargon asing yang memusingkan, padanan Indonesia kaku, maupun rujukan label internal yang belum diperkenalkan kepada pembaca; glosarium dan mode audiens konsisten.
 - [ ] Nol *em-dash* (`—` atau `--`) dan nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).
 - [ ] Tabel rapi tanpa emoji *bullet*, memakai `<br/>` *self-closing* bila perlu, serta hemat **bold** dan *backtick*.
+- [ ] Setiap diagram (baik *inline* maupun SVG) telah diverifikasi secara visual: nol label terpotong, nol teks bertumpuk, dan proporsi kotak rapi.
 - [ ] Tidak ada angka, batas validasi, atau klaim faktual yang dikarang; asumsi perencanaan dinyatakan secara terbuka.

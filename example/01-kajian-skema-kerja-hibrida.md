@@ -109,15 +109,15 @@ config:
   layout: elk
 ---
 flowchart TD
-    A["Kontrak Sewa 2.400 m² Berakhir Maret 2027<br/>Batas Keputusan: 30 September 2026"] --> B{"Apakah Operasional Inti<br/>Berjalan Tanpa Kantor Pusat?"}
-    B -->|"Ya, seluruh proses digital"| C["Pilih Opsi 3: Jarak Jauh Penuh<br/>Kantor Mikro 250 m² (Hemat 59,5%)"]
-    B -->|"Tidak, 55 staf inti dan<br/>klien butuh tatap muka"| D{"Apakah Okupansi Harian<br/>Mencapai 85% ke Atas?"}
-    D -->|"Ya, ruang selalu penuh"| E["Pilih Opsi 1: Kantor Penuh 5 Hari<br/>Pertahankan 2.400 m² (Rp11,60 Miliar)"]
-    D -->|"Tidak, rata-rata 76%<br/>dan 64% pilih hibrida"| F["Pilih Opsi 2: Hibrida 3:2 dan Meja Berbagi<br/>Sewa 1.500 m² (Hemat Rp3,10 Miliar/Tahun)"]
-    F --> G["Jalankan Uji Coba 90 Hari<br/>Juli hingga September 2026"]
-    G --> H{"Apakah Empat Indikator<br/>Uji Coba Terpenuhi?"}
-    H -->|"Ya, seluruh target tercapai"| I["Tanda Tangan Adendum Sewa 1.500 m²<br/>Efektif Mulai April 2027"]
-    H -->|"Sebagian target meleset"| J["Sesuaikan Rasio Meja atau Hari Inti<br/>Sebelum Finalisasi Kontrak"]
+    A(["Sewa 2.400 m² Berakhir<br/>Batas 30 Sep 2026"]) --> B{"Operasional Inti Jalan<br/>Tanpa Kantor Pusat?"}
+    B -->|"Ya, seluruh proses digital"| C(["Opsi 3: Jarak Jauh Penuh<br/>250 m², Hemat 59,5%"])
+    B -->|"Tidak, butuh tatap muka"| D{"Okupansi Harian<br/>Minimal 85%?"}
+    D -->|"Ya, ruang selalu penuh"| E(["Opsi 1: Kantor Penuh<br/>2.400 m², Rp11,60 Miliar"])
+    D -->|"Tidak, okupansi 76%"| F["Opsi 2: Hibrida 3:2<br/>1.500 m², Hemat 26,7%"]
+    F --> G["Uji Coba 90 Hari<br/>Juli hingga Sep 2026"]
+    G --> H{"Empat Indikator<br/>Terpenuhi?"}
+    H -->|"Ya, semua tercapai"| I(["Tanda Tangan Adendum<br/>1.500 m² Mulai Apr 2027"])
+    H -->|"Sebagian meleset"| J(["Sesuaikan Rasio Meja<br/>Sebelum Kontrak Akhir"])
 ```
 
 ---

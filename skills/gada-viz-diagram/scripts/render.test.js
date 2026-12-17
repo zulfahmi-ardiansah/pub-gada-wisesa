@@ -53,3 +53,26 @@ test("all bundled Mermaid examples pass lint and decoration", () => {
     assert.ok(source.length > 0);
   }
 });
+
+test("lintMermaid catches long or parenthesized quadrantChart labels", () => {
+  const bad = [
+    "quadrantChart",
+    "  quadrant-1 Tangani Segera dengan Kendali Ketat",
+    "  quadrant-2 Siaga (Darurat)",
+    "  quadrant-3 Pantau Berkala",
+    "  quadrant-4 Benahi Prosedur",
+  ].join("\n");
+  const issues = [];
+  decorateMermaid(bad, null, issues);
+  assert.equal(issues.length, 2);
+  const good = [
+    "quadrantChart",
+    "  quadrant-1 Tangani Segera",
+    "  quadrant-2 Siapkan Darurat",
+    "  quadrant-3 Pantau Berkala",
+    "  quadrant-4 Benahi Prosedur",
+  ].join("\n");
+  const okIssues = [];
+  decorateMermaid(good, null, okIssues);
+  assert.deepEqual(okIssues, []);
+});

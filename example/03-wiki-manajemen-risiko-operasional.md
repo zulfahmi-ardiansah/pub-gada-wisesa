@@ -53,10 +53,10 @@ quadrantChart
   title Matriks Pemetaan Risiko Operasional
   x-axis Kemungkinan Rendah --> Kemungkinan Tinggi
   y-axis Dampak Rendah --> Dampak Tinggi
-  quadrant-1 Tangani Segera dengan Kendali Ketat
-  quadrant-2 Siapkan Perlindungan dan Rencana Darurat
-  quadrant-3 Pantau Berkala dengan Biaya Ringan
-  quadrant-4 Perbaiki Prosedur dan Pengawasan Rutin
+  quadrant-1 Tangani Segera
+  quadrant-2 Siapkan Darurat
+  quadrant-3 Pantau Berkala
+  quadrant-4 Benahi Prosedur
   Gangguan Air Sementara: [0.24, 0.22]
   Kesalahan Pencatatan Harian: [0.76, 0.28]
   Kebakaran Gudang Utama: [0.20, 0.86]

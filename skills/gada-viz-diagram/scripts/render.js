@@ -474,6 +474,13 @@ function lintMermaid(source, type, issues) {
       if (arrow !== "->>" && arrow !== "-->>") issues.push(`message ${m[1]} ${m[2]} ${m[3]}: use ->> for an action and -->> for a response`);
     }
   }
+  if (type === "quadrantChart") {
+    for (const m of source.matchAll(/^\s*(quadrant-[1-4])\s+(.+?)\s*$/gm)) {
+      const [, key, label] = m;
+      if (/[()]/.test(label)) issues.push(`${key} "${label}": remove parentheses () from quadrant labels`);
+      if (label.length > 22) issues.push(`${key} "${label}" (${label.length} chars): keep quadrant labels at most 22 characters to prevent clipping`);
+    }
+  }
 }
 
 /**

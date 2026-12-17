@@ -47,7 +47,7 @@ Jangan menuliskan `classDef`, `class` (kecuali sintaksis deklarasi kelas pada `c
 1. **Diagram *state*.** Mulai dari [state.txt](../examples/state.txt). Tulis setiap status sama persis seperti yang tampil di sistem. Untuk status lebih dari satu kata, gunakan pengenal singkat lalu deklarasikan labelnya pada baris terpisah (`MenungguPersetujuan: Menunggu Persetujuan`). Label transisi menyatakan aksi atau keputusan (`Pengajuan`, `Setuju`, `Revisi`, `Tolak`). Awali alur dari `[*]` dan tutup setiap status final ke `[*]`.
 2. **Diagram *class* dan ER.** Gambar hanya entitas, atribut, dan relasi yang benar-benar ada pada sumber atau skema kode. Jangan mengarang kolom, kunci, maupun kardinalitas. Label relasi ER ditulis dengan kata kerja Bahasa Indonesia (`memiliki`, `mencatat`, `ditagihkan`).
 3. **Diagram berkategori.** Batasi jumlah kategori hingga enam item agar setiap kategori mendapat warna seri yang berbeda (kategori ketujuh akan mengulang warna biru). Urutkan kategori sesuai urutan pembahasan pada teks.
-4. **Matriks kuadran (`quadrantChart`).** Hindari tanda kurung `()` pada label kuadran agar tidak memicu galat *parser* Mermaid.
+4. **Matriks kuadran (`quadrantChart`).** Batasi label `quadrant-1` hingga `quadrant-4` maksimal **2 hingga 3 kata (maksimal 22 karakter)** dan tanpa tanda kurung `()` karena Mermaid `quadrantChart` tidak melakukan *word-wrap*; label panjang akan bertumpuk dan terpotong keluar kotak (diperiksa otomatis oleh `LINT`).
 
 ---
 

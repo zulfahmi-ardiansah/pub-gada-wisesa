@@ -65,14 +65,14 @@ config:
   layout: elk
 ---
 flowchart TD
-    A["Persiapan dan Seleksi<br/>Juni 2026 (1 Bulan)"] --> B["Tahap 1: Orientasi K3 dan Dasar Mesin<br/>Juli 2026 (Bulan 1)"]
-    B --> C{"Lulus Evaluasi K3<br/>dan Membaca Gambar?"}
-    C -->|"Tidak lulus setelah remedial"| D["Penghentian Magang Dini<br/>Sesuai Ketentuan Perjanjian"]
-    C -->|"Lulus standar minimum"| E["Tahap 2: Praktik Terbimbing di Lini<br/>Agustus hingga September 2026 (Bulan 2 hingga 3)"]
-    E --> F["Tahap 3: Operasi Semi-Mandiri<br/>Oktober hingga Desember 2026 (Bulan 4 hingga 6)"]
-    F --> G{"Uji Kompetensi Akhir<br/>Desember 2026"}
-    G -->|"Lulus (target minimal 18 orang)"| H["Rekomendasi Pengangkatan Karyawan<br/>Efektif Januari 2027"]
-    G -->|"Belum memenuhi standar"| I["Sertifikat Penyelesaian Magang<br/>Tanpa Pengangkatan"]
+    A(["Persiapan dan Seleksi<br/>Juni 2026"]) --> B["Tahap 1: Orientasi K3<br/>Juli 2026 (Bulan 1)"]
+    B --> C{"Lulus Evaluasi K3<br/>dan Gambar?"}
+    C -->|"Tidak lulus remedial"| D(["Penghentian Magang<br/>Sesuai Perjanjian"])
+    C -->|"Lulus standar"| E["Tahap 2: Praktik Lini<br/>Ags s.d. Sep 2026"]
+    E --> F["Tahap 3: Semi-Mandiri<br/>Okt s.d. Des 2026"]
+    F --> G{"Lulus Uji<br/>Kompetensi Akhir?"}
+    G -->|"Ya, target >= 18 orang"| H(["Rekomendasi Angkat<br/>Efektif Jan 2027"])
+    G -->|"Belum memenuhi"| I(["Sertifikat Magang<br/>Tanpa Pengangkatan"])
 ```
 
 Gerbang evaluasi ketat pada akhir bulan pertama menyaring peserta sejak dini agar hanya kandidat yang disiplin K3 yang masuk ke lini aktif. Setelah melewati gerbang tersebut, peserta bergerak bertahap dari praktik berbimbing menuju operasi semi-mandiri sesuai tahapan kerja dan target luaran berikut.
