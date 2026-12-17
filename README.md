@@ -2,7 +2,7 @@
 
 ![Skills](https://img.shields.io/badge/skills-6%20paket-0D4372?style=flat-square) ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia%20(EYD)-205022?style=flat-square) ![Platform](https://img.shields.io/badge/platform-ChatGPT%20%E2%80%A2%20Claude%20%E2%80%A2%20Agen%20Coding-5E35B1?style=flat-square)
 
-> **Menulis dokumen yang enak dibaca, bahkan oleh Anda sendiri.**
+> **Menulis dokumen yang mengalir dan enak dibaca, termasuk oleh Anda sendiri.**
 
 **Gada Wisesa** adalah kumpulan panduan penulisan (*skill*) untuk AI agar dokumen berbahasa Indonesia Anda rapi, lugas, dan mengalir. Anda dapat langsung memakainya di ChatGPT, Claude, maupun aplikasi agen coding tanpa perlu memahami istilah teknis pemrograman.
 
