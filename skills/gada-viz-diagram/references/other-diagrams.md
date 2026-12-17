@@ -1,6 +1,6 @@
 # Diagram Mermaid Lainnya
 
-Jenis diagram Mermaid lain dirender melalui pasangan berkas `annotation.txt` dan `image.svg` yang sama (atau ditulis inline pada mode ringan), dengan palet warna seragam dari `render.js`. Gunakan tipe diagram yang paling sesuai dengan struktur datanya, sementara proses bisnis lintas peran tetap memakai BPMN, daftar fungsi objek memakai *use case*, dan interaksi antarmuka memakai *sequence diagram*.
+Jenis diagram Mermaid lain dirender melalui pasangan *file* `annotation.txt` dan `image.svg` yang sama (atau ditulis inline pada mode ringan), dengan palet warna seragam dari `render.js`. Gunakan tipe diagram yang paling sesuai dengan struktur datanya, sementara proses bisnis lintas peran tetap memakai BPMN, daftar fungsi objek memakai *use case*, dan interaksi antarmuka memakai *sequence diagram*.
 
 ---
 
@@ -53,7 +53,7 @@ Jangan menuliskan `classDef`, `class` (kecuali sintaksis deklarasi kelas pada `c
 
 ## 4. Daftar Periksa Visual
 
-Periksa setiap PNG pratinjau untuk memastikan kondisi berikut:
+Periksa setiap PNG *preview* untuk memastikan kondisi berikut:
 
 1. Warna berasal dari palet seragam, bukan warna ungu atau kuning bawaan Mermaid.
 2. Seluruh label terbaca utuh di dalam bentuknya tanpa terpotong.

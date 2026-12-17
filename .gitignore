@@ -1,0 +1,10 @@
+# Local reference documents (never committed)
+/reference/
+
+# Node & local artifacts
+node_modules/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { annotate, decodePng, encodePng, run } from './annotate.mjs';
 
 test('renders a native-size copy with visible target and badge, leaving source untouched', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     const source = join(dir, 'source.png');
     const output = join(dir, 'out.png');
@@ -31,7 +31,7 @@ test('renders a native-size copy with visible target and badge, leaving source u
 });
 
 test('renders a standalone SVG with cropped, rounded screenshot and vector markers', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     const source = join(dir, 'source.png');
     const output = join(dir, 'out.svg');
@@ -70,7 +70,7 @@ test('renders a standalone SVG with cropped, rounded screenshot and vector marke
 });
 
 test('crops screenshot borders on every side without shifting the marker target', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     const pixels = Buffer.alloc(100 * 80 * 4, 255);
     for (let y = 0; y < 80; y++) for (let x = 90; x < 100; x++) pixels.fill(0, (y * 100 + x) * 4, (y * 100 + x) * 4 + 3);
@@ -95,7 +95,7 @@ test('crops screenshot borders on every side without shifting the marker target'
 });
 
 test('renders explicit SVG overlays before the marker shapes and escapes text', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     const pixels = Buffer.alloc(100 * 80 * 4, 255);
     await writeFile(join(dir, 'source.png'), encodePng({ width: 100, height: 80, pixels }));
@@ -115,7 +115,7 @@ test('renders explicit SVG overlays before the marker shapes and escapes text', 
 });
 
 test('renders badge-only markers without a target box', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     await writeFile(join(dir, 'source.png'), encodePng({ width: 100, height: 80, pixels: Buffer.alloc(100 * 80 * 4, 255) }));
     await writeFile(join(dir, 'marks.json'), JSON.stringify({ source: 'source.png', output: 'out.svg', marks: [
@@ -131,7 +131,7 @@ test('renders badge-only markers without a target box', async () => {
 });
 
 test('renders an SVG illustration with overlays and no numbered markers', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     await writeFile(join(dir, 'source.png'), encodePng({ width: 100, height: 80, pixels: Buffer.alloc(100 * 80 * 4, 255) }));
     await writeFile(join(dir, 'marks.json'), JSON.stringify({ source: 'source.png', output: 'out.svg', marks: [], overlays: [
@@ -148,7 +148,7 @@ test('renders an SVG illustration with overlays and no numbered markers', async 
 });
 
 test('refuses overwrite and invalid coordinates before writing output', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     const source = join(dir, 'source.png');
     const config = join(dir, 'marks.json');
@@ -170,7 +170,7 @@ test('refuses overwrite and invalid coordinates before writing output', async ()
 });
 
 test('reuses an existing output folder instead of creating one', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'gada-annotate-'));
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
   try {
     await writeFile(join(dir, 'source.png'), encodePng({ width: 60, height: 60, pixels: Buffer.alloc(60 * 60 * 4, 255) }));
     const config = join(dir, 'marks.json');

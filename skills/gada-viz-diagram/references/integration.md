@@ -1,6 +1,6 @@
 # Diagram Arsitektur Sistem dan Alur Integrasi
 
-Diagram integrasi menggunakan `flowchart LR` Mermaid dengan tata letak ELK. Pada mode rendered SVG, `render.js` mewarnai seluruh komponen secara otomatis sehingga berkas sumber tidak boleh memuat `classDef`, `class`, maupun `style`. Awali setiap berkas sumber dengan header ELK:
+Diagram integrasi menggunakan `flowchart LR` Mermaid dengan tata letak ELK. Pada mode rendered SVG, `render.js` mewarnai seluruh komponen secara otomatis sehingga *File* sumber tidak boleh memuat `classDef`, `class`, maupun `style`. Awali setiap *File* sumber dengan header ELK:
 
 ```text
 ---
@@ -12,7 +12,7 @@ flowchart LR
 
 Terdapat dua jenis diagram integrasi:
 
-| Jenis Diagram | Tujuan | Berkas Contoh |
+| Jenis Diagram | Tujuan | *File* contoh |
 | :--- | :--- | :--- |
 | **Arsitektur Sistem** | Memetakan modul internal, basis data, serta sistem atau layanan eksternal yang bertukar data dengan modul utama | [integration-architecture.txt](../examples/integration-architecture.txt) |
 | **Alur Integrasi** | Menggambarkan urutan langkah teknis dan percabangan keputusan pada satu proses integrasi tertentu | [integration-flow.txt](../examples/integration-flow.txt) |
@@ -90,7 +90,7 @@ flowchart LR
 
 ## 3. Daftar Periksa Visual
 
-Periksa setiap PNG pratinjau untuk memastikan kondisi berikut:
+Periksa setiap PNG *preview* untuk memastikan kondisi berikut:
 
 1. Modul utama berwarna biru, modul internal lain abu-abu, sistem atau layanan eksternal hijau di kanan, dan basis data oranye di kiri.
 2. Tidak ada garis panah yang memotong kotak komponen lain atau kotak grup secara tidak rapi.

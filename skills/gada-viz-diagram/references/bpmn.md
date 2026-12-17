@@ -56,7 +56,7 @@ Setiap bentuk *event*, aktivitas, dan *gateway* wajib mencantumkan warna pada ke
 | *End event* | `#FFCDD2` | `#831311` |
 | `subProcess` bersama yang dipanggil lintas proses | `#EDE7F6` | `#5E35B1` |
 
-Elemen akar `<bpmn:definitions>` mendeklarasikan `xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0"` dan `xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0"` seperti pada berkas contoh. *Pool* dan *lane* dibiarkan tanpa warna latar.
+Elemen akar `<bpmn:definitions>` mendeklarasikan `xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0"` dan `xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0"` seperti pada *File* contoh. *Pool* dan *lane* dibiarkan tanpa warna latar.
 
 ---
 
@@ -73,11 +73,11 @@ Elemen akar `<bpmn:definitions>` mendeklarasikan `xmlns:bioc="http://bpmn.io/sch
 
 ## 5. Kaidah Koordinat dan Tata Letak
 
-Susun koordinat `bpmndi` di atas kisi yang rapi seperti pada berkas contoh:
+Susun koordinat `bpmndi` di atas kisi yang rapi seperti pada *File* contoh:
 
 * Letakkan *pool* pada `x=160, y=60`. Kolom judul *pool* selebar 30 px sehingga seluruh *lane* dimulai pada `x=190` dengan lebar seragam dan tersusun vertikal tanpa celah. Tinggi *pool* sama dengan jumlah tinggi seluruh *lane*.
 * Tempatkan baris utama tiap *lane* pada satu garis sumbu horizontal (`row`): *event* 36 px di `y = row - 18`, tugas 80 px di `y = row - 40`, dan *gateway* 50 px di `y = row - 25`. Titik belok panah lurus mengikuti `y` yang sama.
-* Letakkan *start event* pertama sekitar 40 hingga 50 px di kanan tepi kiri *lane* (`x ≈ 242`), dan sisakan sekitar 40 px di sisi kanan elemen atau label paling ujung.
+* Letakkan *start event* pertama sekitar 40 hingga 50 px di kanan tepi kiri *lane* (`x â‰ˆ 242`), dan sisakan sekitar 40 px di sisi kanan elemen atau label paling ujung.
 * Berikan ruang bebas minimal 20 px antara bentuk, label, atau panah balik terhadap batas atas maupun bawah *lane*. Pastikan tinggi *lane* cukup menampung teks nama peran vertikal.
 * Beri jarak vertikal minimal 40 px antarkotak yang bertumpuk.
 * Seluruh garis penghubung (*edge*) dibuat ortogonal (hanya segmen horizontal dan vertikal) mulai dan berakhir di titik tengah sisi bentuk. Perpindahan antar-*lane* keluar dari sisi atas atau bawah kotak lalu masuk ke sisi atas atau bawah kotak tujuan.
@@ -88,7 +88,7 @@ Susun koordinat `bpmndi` di atas kisi yang rapi seperti pada berkas contoh:
 
 ## 6. Daftar Periksa Visual
 
-Periksa setiap PNG pratinjau untuk memastikan kondisi berikut:
+Periksa setiap PNG *preview* untuk memastikan kondisi berikut:
 
 1. Tidak ada teks yang bertumpuk dengan teks lain, ikon, garis panah, atau batas *lane*, dan tidak ada label terpotong.
 2. Tidak ada panah bersilangan; seluruh panah ortogonal dan menempel tepat pada tepi bentuk.

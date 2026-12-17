@@ -1,12 +1,12 @@
 # Diagram UML *Use Case*
 
-Diagram UML 2.5 *use case* ditulis dalam format UCX v1 XML (`annotation.xml`) dan dirender oleh `use2case` dengan tema bawaan `blue`. Skema lengkap seluruh tag, atribut, dan kode galat UCX tersedia pada berkas `use2case/SCHEMA.md` di direktori `npm root -g`. Baca skema tersebut bila membutuhkan `include`, `extend`, `generalization`, atau catatan tambahan.
+Diagram UML 2.5 *use case* ditulis dalam format UCX v1 XML (`annotation.xml`) dan dirender oleh `use2case` dengan tema bawaan `blue`. Skema lengkap seluruh tag, atribut, dan kode galat UCX tersedia pada *file* `use2case/SCHEMA.md` di direktori `npm root -g`. Baca skema tersebut bila membutuhkan `include`, `extend`, `generalization`, atau catatan tambahan.
 
 ---
 
 ## 1. Struktur Sumber
 
-Mulai dari berkas contoh [usecase.xml](../examples/usecase.xml):
+Mulai dari *File* contoh [usecase.xml](../examples/usecase.xml):
 
 ```xml
 <diagram title="Manajemen Penagihan">
@@ -49,7 +49,7 @@ Gunakan daftar peran resmi dari repositori atau glosarium proyek secara konsiste
 
 ## 3. Daftar Periksa Visual
 
-Periksa setiap PNG pratinjau untuk memastikan kondisi berikut:
+Periksa setiap PNG *preview* untuk memastikan kondisi berikut:
 
 1. Seluruh aktor manusia berada di sisi kiri, sedangkan aktor sistem atau layanan eksternal berada di sisi kanan.
 2. Setiap fungsi tampil tepat satu kali dan seluruhnya terhubung minimal ke satu aktor.

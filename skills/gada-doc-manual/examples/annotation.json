@@ -1,0 +1,25 @@
+{
+  "source": "../material/overview-list.png",
+  "output": "../image/overview-1-list.svg",
+  "crop": { "left": 2, "top": 2, "right": 0, "bottom": 0 },
+  "marks": [
+    {
+      "number": 1,
+      "label": "A1",
+      "target": { "x": 40, "y": 120, "width": 320, "height": 40 },
+      "badge": { "x": 28, "y": 108 }
+    },
+    {
+      "number": 2,
+      "label": "A2",
+      "target": { "x": 1120, "y": 120, "width": 120, "height": 40 },
+      "badge": { "x": 1108, "y": 108 }
+    },
+    {
+      "number": 3,
+      "label": "A3",
+      "target": { "x": 40, "y": 180, "width": 1200, "height": 460 },
+      "badge": { "x": 28, "y": 168 }
+    }
+  ]
+}

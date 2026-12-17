@@ -1,6 +1,6 @@
 # *Sequence Diagram*
 
-Diagram interaksi memakai `sequenceDiagram` Mermaid untuk menggambarkan alur kerja suatu fungsi, yakni siapa melakukan apa pada antarmuka serta bagaimana sistem atau layanan lain merespons. Diagram *sequence* memiliki tata letak tetap sehingga **tidak menggunakan header ELK**. Mulai dari berkas contoh [sequence.txt](../examples/sequence.txt).
+Diagram interaksi memakai `sequenceDiagram` Mermaid untuk menggambarkan alur kerja suatu fungsi, yakni siapa melakukan apa pada antarmuka serta bagaimana sistem atau layanan lain merespons. Diagram *sequence* memiliki tata letak tetap sehingga **tidak menggunakan header ELK**. Mulai dari *File* contoh [sequence.txt](../examples/sequence.txt).
 
 ---
 
@@ -29,7 +29,7 @@ Terapkan aturan berikut agar lolos pemeriksaan *lint* dan rapi terbaca:
 
 1. **Partisipan dan aktor.** Deklarasikan setiap peran manusia sebagai `actor` dengan pengenal singkat dan alias nama peran resmi proyek (contoh: `actor Verifikator as Verifikator Dokumen`). Deklarasikan sistem utama sebagai `participant Sistem as Sistem` (bukan `actor`) setelah seluruh aktor manusia. Sistem atau layanan eksternal turut dideklarasikan sebagai `participant` dengan awalan `Sistem` atau `Layanan`.
 2. **Jenis panah.** Gunakan `->>` untuk aksi atau permintaan dari aktor/pemanggil dan `-->>` untuk respons dari sistem atau layanan. Jangan gunakan variasi panah lain karena akan ditandai `LINT`.
-3. **Gaya teks pesan.** Tulis pesan sebagai klausa perintah ringkas dalam *sentence case*: maksud tindakan pengguna (`Buka ...`, `Isi ...`, `Pilih ...`, `Unggah ...`, `Kirim ...`) dan respons sistem (`Tampilkan ...`, `Perbarui ...`, `Simpan ...`, `Kirim notifikasi ...`).
+3. **Gaya teks pesan.** Tulis pesan sebagai klausa perintah ringkas dalam *sentence case*: maksud tindakan pengguna (`Buka ...`, `Isi ...`, `Pilih ...`, `Upload ...`, `Kirim ...`) dan respons sistem (`Tampilkan ...`, `Perbarui ...`, `Simpan ...`, `Kirim notifikasi ...`).
 4. **Blok percabangan dan pengulangan.** Gunakan `alt` / `else` untuk cabang alternatif (validasi berhasil atau gagal, konfirmasi atau batal, Setuju / Revisi / Tolak), `opt` untuk langkah opsional (pencarian atau filter), dan `loop` hanya untuk perulangan nyata. Beri label klausa alami seperti `alt Pengguna mengonfirmasi penyimpanan`.
 
 ---
@@ -45,7 +45,7 @@ Terapkan aturan berikut agar lolos pemeriksaan *lint* dan rapi terbaca:
 
 ## 3. Daftar Periksa Visual
 
-Periksa setiap PNG pratinjau untuk memastikan kondisi berikut:
+Periksa setiap PNG *preview* untuk memastikan kondisi berikut:
 
 1. Aktor manusia berada di sisi kiri sesuai urutan kemunculan pertama, diikuti `Sistem` dan layanan eksternal di sisi kanan.
 2. Setiap teks pesan tampil dalam satu baris tanpa membuat diagram terlalu lebar.
