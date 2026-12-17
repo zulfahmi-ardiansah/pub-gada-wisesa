@@ -6,12 +6,13 @@ description: >-
   Menyediakan 5 mode audiens, 4 panduan tujuan komunikasi (pengetahuan, analisis,
   usulan, panduan), format tabel adaptif, serta rujukan ke utility visual (gada-viz-diagram,
   gada-viz-annotate) dan workflow dokumen (gada-doc-*). Gunakan saat menulis, menyunting,
-  atau merapikan dokumen formal berbahasa Indonesia.
+  atau merapikan dokumen formal berbahasa Indonesia, termasuk saat pengguna memanggil
+  dengan nama "wiki-wisesa" atau "Wiki Wisesa" (versi sebelumnya dari skill ini).
 ---
 
 # Gada Wisesa: Standar Penulisan Formal Bahasa Indonesia
 
-Skill **`gada-wisesa`** membakukan gaya bahasa, alur penyampaian, tata kelola istilah, serta penyajian tabel dan visual untuk dokumen formal berbahasa Indonesia. Skill ini bersifat lintas domain dan lentur: apabila proyek kerja sudah memiliki pedoman struktur sendiri (misalnya aturan *test script*, struktur *product knowledge*, atau format instansi), ikuti struktur proyek tersebut dan terapkan **`gada-wisesa`** sebagai standar bahasa serta penyajiannya.
+Skill **`gada-wisesa`** (versi terbaru dari **`wiki-wisesa`**, sehingga tetap dapat dipanggil dengan nama **Wiki Wisesa** atau `wiki-wisesa`) membakukan gaya bahasa, alur penyampaian, tata kelola istilah, serta penyajian tabel dan visual untuk dokumen formal berbahasa Indonesia. Skill ini bersifat lintas domain dan lentur: apabila proyek kerja sudah memiliki pedoman struktur sendiri (misalnya aturan *test script*, struktur *product knowledge*, atau format instansi), ikuti struktur proyek tersebut dan terapkan **`gada-wisesa`** sebagai standar bahasa serta penyajiannya.
 
 ---
 
