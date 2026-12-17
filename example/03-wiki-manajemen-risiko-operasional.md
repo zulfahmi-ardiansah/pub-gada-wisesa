@@ -6,7 +6,7 @@ Untuk melindungi aset serta menjaga kesinambungan layanan dari berbagai gangguan
 
 ## Empat Sumber Risiko Operasional
 
-Risiko operasional dalam aktivitas organisasi umumnya berakar pada empat sumber utama, yaitu faktor manusia, proses internal, sarana dan sistem kerja, serta faktor eksternal. Pemetaan keempat sumber ini memudahkan setiap unit kerja menelusuri penyebab dasar gangguan sebelum merancang langkah perbaikan.
+Untuk mengenali titik rawan sejak dini, setiap unit kerja perlu memetakan asal gangguan ke dalam empat sumber utama risiko operasional, yaitu faktor manusia, proses internal, sarana dan sistem kerja, serta faktor eksternal. Pengelompokan ini memudahkan pelaksana menelusuri penyebab dasar gangguan sebelum merancang langkah perbaikan yang tepat sasaran.
 
 ### Faktor Manusia
 
@@ -24,16 +24,16 @@ Sarana dan sistem kerja meliputi seluruh peralatan fisik, fasilitas bangunan, me
 
 Faktor eksternal berasal dari peristiwa di luar kendali langsung organisasi yang mengganggu kelancaran kegiatan harian. Meski pemicunya berada di luar perusahaan, dampaknya tetap perlu diantisipasi agar rantai operasional tidak lumpuh total. Peristiwa yang masuk dalam kelompok ini mencakup bencana alam, perubahan mendadak peraturan pemerintah, pemadaman listrik berkepanjangan, serta kegagalan pemasok utama memenuhi perjanjian.
 
-### Ringkasan Sumber Risiko
+Keempat sumber risiko tersebut memiliki tingkat kendali organisasi yang berbeda sehingga menuntut pendekatan pencegahan yang berbeda pula. Perbandingan tingkat kendali, fokus pencegahan dasar, dan contoh gangguan lainnya terangkum pada tabel berikut.
 
-Perbandingan keempat sumber risiko operasional beserta cakupan dan contoh gangguannya terangkum pada tabel berikut.
+| Sumber Risiko | Tingkat Kendali Organisasi | Fokus Pencegahan Dasar | Contoh Gangguan Lain |
+| :--- | :---: | :--- | :--- |
+| **Faktor manusia** | Sedang | Pelatihan berkala, penataan beban kerja, dan supervisi aktif | Salah kirim alamat pesanan, kelalaian menjaga kerahasiaan akses |
+| **Proses internal** | Tinggi | Penyederhanaan alur kerja, pembagian peran, dan verifikasi ganda | Pembayaran tagihan ganda, tumpang tindih persetujuan pembelian |
+| **Sarana dan sistem kerja** | Tinggi | Perawatan terjadwal, pemantauan kapasitas, dan perangkat cadangan | Perangkat kasir terhenti di jam sibuk, kebocoran ruang penyimpanan |
+| **Faktor eksternal** | Rendah | Diversifikasi pemasok, cadangan daya, dan rencana darurat | Penutupan jalur distribusi utama, gangguan jaringan telekomunikasi publik |
 
-| Sumber Risiko | Cakupan Utama | Contoh Gangguan di Lapangan |
-| :--- | :--- | :--- |
-| **Faktor manusia** | Kesalahan kerja, kelalaian, kompetensi, dan etika personel | Salah takar bahan baku, keliru mencatat pengiriman |
-| **Proses internal** | Alur kerja, pembagian tugas, dan titik pengawasan prosedur | Ketiadaan pemeriksaan ulang saat penerimaan pasokan |
-| **Sarana dan sistem kerja** | Mesin, fasilitas fisik, peralatan kerja, dan perangkat pencatatan | Kerusakan mesin pendingin gudang, putusnya jaringan antarcabang |
-| **Faktor eksternal** | Kejadian lingkungan, regulasi, utilitas publik, dan mitra luar | Bencana alam, pemadaman listrik panjang, kegagalan pemasok utama |
+---
 
 ## Siklus Pengelolaan Risiko Operasional
 
@@ -43,6 +43,8 @@ Setelah mengenali keempat sumber gangguan tersebut, pengelolaan risiko operasion
 2. **Penilaian kemungkinan dan dampak** mengolah daftar potensi gangguan tersebut untuk menentukan urutan prioritasnya. Setiap risiko diukur berdasarkan seberapa sering gangguan tersebut berpotensi terjadi serta seberapa besar kerugian biaya, layanan, atau reputasi yang dapat ditimbulkan.
 3. **Penentuan respons** menetapkan tindakan pengendalian yang paling tepat bagi setiap risiko sesuai hasil penilaian sebelumnya. Pemilihan tindakan menimbang keseimbangan antara biaya pengendalian dengan nilai kerugian yang hendak dicegah.
 4. **Pemantauan berkala** mengevaluasi efektivitas tindakan pengendalian yang sedang berjalan sekaligus mendeteksi munculnya ancaman baru. Temuan dari pemantauan ini kemudian kembali menjadi bahan masukan bagi tahap identifikasi pada periode berikutnya.
+
+---
 
 ## Matriks Pemetaan Kemungkinan dan Dampak
 
@@ -58,18 +60,20 @@ quadrantChart
   quadrant-3 Pantau Berkala
   quadrant-4 Benahi Prosedur
   Gangguan Air Sementara: [0.24, 0.22]
-  Kesalahan Pencatatan Harian: [0.76, 0.28]
+  Salah Catat Harian: [0.70, 0.28]
   Kebakaran Gudang Utama: [0.20, 0.86]
-  Kegagalan Pemasok Inti: [0.78, 0.82]
+  Gagal Pemasok Inti: [0.72, 0.82]
 ```
 
-Keempat titik yang tercantum pada diagram di atas merupakan contoh ilustratif untuk menunjukkan pengelompokan risiko operasional ke dalam empat kuadran prioritas. Risiko pada kuadran kanan atas memiliki peluang kejadian tinggi sekaligus dampak besar sehingga organisasi perlu segera menghentikan pemicunya atau memasang pengendalian ketat. Sementara itu, risiko pada kuadran kiri atas jarang terjadi tetapi berdaya rusak tinggi sehingga lazim diantisipasi melalui perlindungan finansial dan rencana darurat.
+Keempat titik pada diagram tersebut merupakan contoh ilustratif untuk menunjukkan pengelompokan risiko operasional ke dalam empat kuadran prioritas. Risiko pada kuadran kanan atas (**Tangani Segera**) memiliki peluang kejadian tinggi sekaligus dampak besar sehingga organisasi perlu menghentikan pemicunya atau memasang pengendalian ketat tanpa menunda. Sementara itu, risiko pada kuadran kiri atas (**Siapkan Darurat**) jarang terjadi tetapi berdaya rusak tinggi sehingga lazim diantisipasi melalui perlindungan finansial dan rencana darurat.
 
-Pada sisi bawah matriks, tingkat dampak kerugiannya relatif lebih terkendali sehingga pendekatan penanganannya berbeda. Risiko pada kuadran kanan bawah sering muncul dengan dampak terbatas sehingga efektif ditekan melalui penyempurnaan prosedur dan pelatihan rutin. Sebaliknya, risiko pada kuadran kiri bawah jarang terjadi dan berdampak kecil sehingga cukup dicatat serta dipantau secara berkala tanpa penambahan biaya pengendalian yang berlebihan.
+Pada sisi bawah matriks, tingkat dampak kerugiannya relatif lebih terkendali sehingga pendekatan penanganannya berbeda. Risiko pada kuadran kanan bawah (**Benahi Prosedur**) sering muncul dengan dampak terbatas sehingga efektif ditekan melalui penyempurnaan alur kerja dan pelatihan rutin. Sebaliknya, risiko pada kuadran kiri bawah (**Pantau Berkala**) jarang terjadi dan berdampak kecil sehingga cukup dicatat serta diawasi secara rutin tanpa menambah biaya pengendalian yang berlebihan.
+
+---
 
 ## Empat Pilihan Respons Risiko
 
-Hasil pemetaan pada matriks kemungkinan dan dampak menjadi landasan bagi organisasi untuk menentukan respons risiko operasional yang paling sepadan. Dalam praktik tata kelola, respons risiko operasional dikelompokkan ke dalam empat pilihan utama, yaitu menghindari, mengurangi, mengalihkan, dan menerima risiko.
+Posisi setiap risiko pada keempat kuadran matriks tersebut menjadi landasan langsung dalam memilih tindakan pengendalian yang paling sepadan. Risiko berpeluang tinggi pada kuadran **Tangani Segera** umumnya mendorong keputusan menghindari sumber ancaman, sedangkan gangguan rutin pada kuadran **Benahi Prosedur** ditekan dengan mengurangi peluang maupun skalanya. Di sisi berpeluang rendah, ancaman berat pada kuadran **Siapkan Darurat** lazim ditangani dengan mengalihkan beban kerugiannya, sementara gangguan ringan pada kuadran **Pantau Berkala** cukup diterima sembari diawasi.
 
 ### Menghindari Risiko
 
@@ -77,7 +81,7 @@ Menghindari risiko berarti menghentikan atau tidak menjalankan aktivitas yang me
 
 ### Mengurangi Risiko
 
-Mengurangi risiko berfokus menekan peluang terjadinya gangguan maupun memperkecil besarnya kerugian saat insiden tetap berlangsung. Organisasi menjalankan langkah ini melalui perbaikan prosedur kerja, pelatihan personel secara rutin, pemisahan wewenang persetujuan, serta pemeliharaan berkala atas mesin dan fasilitas. Pendekatan ini paling banyak diterapkan karena memungkinkan kegiatan utama tetap berjalan dalam batas aman.
+Mengurangi risiko berfokus menekan peluang terjadinya gangguan maupun memperkecil besarnya kerugian saat insiden tetap berlangsung. Organisasi menjalankan langkah ini melalui perbaikan prosedur kerja, pelatihan personel secara rutin, pemisahan wewenang persetujuan, serta pemeliharaan berkala atas mesin dan fasilitas. Pendekatan ini paling banyak diterapkan karena memungkinkan kegiatan utama tetap berjalan dalam batas aman, termasuk bagi aktivitas inti berisiko tinggi yang tidak dapat dihentikan.
 
 ### Mengalihkan Risiko
 
@@ -87,16 +91,16 @@ Mengalihkan risiko dilakukan dengan memindahkan sebagian atau seluruh beban damp
 
 Menerima risiko merupakan keputusan sadar untuk menanggung potensi kerugian tanpa menambah lapisan pengendalian khusus. Pilihan ini tepat diterapkan pada gangguan berdampak kecil ketika biaya pencegahannya justru melampaui nilai potensi kerugian. Meski tidak diberi tindakan pencegahan tambahan, risiko yang diterima tetap dipantau secara berkala agar peningkatan dampak dapat segera dikenali.
 
-### Ringkasan Pilihan Respons
+Pemetaan keempat pilihan respons risiko beserta kuadran utamanya pada matriks, tujuan pengendalian, dan contoh penerapan lainnya tersaji pada tabel berikut.
 
-Keterkaitan antara empat pilihan respons risiko operasional, posisi umumnya pada matriks, tujuan utama, serta contoh tindakannya tersaji pada tabel berikut.
-
-| Pilihan Respons | Posisi Umum pada Matriks | Tujuan Utama | Contoh Tindakan Nyata |
+| Pilihan Respons | Posisi Umum pada Matriks | Tujuan Utama | Contoh Tindakan Lain |
 | :--- | :--- | :--- | :--- |
-| **Menghindari** | Kemungkinan tinggi, dampak tinggi | Menghilangkan paparan ancaman dari sumbernya | Menghentikan layanan pada jalur distribusi tanpa armada pendingin |
-| **Mengurangi** | Kemungkinan tinggi, dampak rendah hingga tinggi | Menekan frekuensi kejadian atau memperkecil kerugian | Memperbaiki prosedur kerja, melatih personel, merawat mesin berkala |
-| **Mengalihkan** | Kemungkinan rendah, dampak tinggi | Memindahkan beban dampak finansial ke pihak ketiga | Membeli polis asuransi aset, menyusun klausul ganti rugi kontrak |
-| **Menerima** | Kemungkinan rendah, dampak rendah | Menghemat sumber daya saat biaya kendali lebih mahal dari kerugian | Mencatat potensi gangguan ringan dan memantaunya secara rutin |
+| **Menghindari** | Tangani Segera (kemungkinan tinggi, dampak tinggi) | Menghilangkan paparan ancaman dari sumbernya | Menolak penyimpanan bahan berbahaya di luar izin fasilitas |
+| **Mengurangi** | Benahi Prosedur (kemungkinan tinggi, dampak rendah) | Menekan frekuensi kejadian atau memperkecil skala kerugian | Menerapkan daftar periksa pengiriman dan pembatasan akses sistem |
+| **Mengalihkan** | Siapkan Darurat (kemungkinan rendah, dampak tinggi) | Memindahkan beban dampak finansial ke pihak ketiga | Menyerahkan pengiriman barang bernilai tinggi ke jasa kurir berjaminan |
+| **Menerima** | Pantau Berkala (kemungkinan rendah, dampak rendah) | Menghemat sumber daya saat biaya kendali melampaui potensi kerugian | Menanggung biaya penggantian perlengkapan rusak ringan dari kas operasional |
+
+---
 
 ## Penerapan dan Batasan Kerangka Kerja
 
