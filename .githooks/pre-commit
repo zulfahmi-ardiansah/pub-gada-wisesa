@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "Error: Node.js diperlukan untuk memperbarui dist/Gada-Wisesa.zip sebelum commit." >&2
+  exit 1
+fi
+
+node scripts/build-dist.mjs
+
+if [ -f "dist/Gada-Wisesa.zip" ]; then
+  git add dist/Gada-Wisesa.zip
+fi
