@@ -30,7 +30,7 @@ Skill **`gada-wisesa`** (versi terbaru dari **`wiki-wisesa`**, sehingga tetap da
    * Sambungan dan aliran antarkalimat serta antarparagraf agar tidak terasa patah-patah, terpisah, atau menyisakan lompatan logika (*plot hole*). Pastikan setiap gagasan, jumlah opsi, istilah, atau topik baru pada suatu kalimat maupun paragraf selalu memiliki pijakan atau jembatan konteks dari kalimat dan paragraf sebelumnya, bukan muncul tiba-tiba tanpa pengantar.
    * Jembatan logis antarbagian (`##`) agar dokumen mengalir sebagai satu kesatuan utuh.
    * Kecukupan, hierarki, dan keringkasan heading: evaluasi apakah bagian yang memuat beberapa subtopik berbeda (seperti konteks berlapis, kelebihan dan kekurangan tiap opsi, asumsi vs catatan anggaran, atau keputusan vs tindak lanjut) sudah dipisah memakai subjudul (`###`/`####`) yang ringkas (umumnya 1 hingga 6 kata), sejajar, dan tidak membuat rangkuman keseluruhan keliru tersarang di bawah subbab terakhir.
-   * Ketepatan pilihan paragraf vs daftar poin, serta kedalaman tiap poin agar tidak dangkal.
+   * Keseimbangan paragraf dan daftar poin: pastikan ritme dokumen tidak didominasi *bullet list* berturut-turut maupun tembok paragraf panjang, tiap daftar memiliki pengantar jelas tanpa bertumpuk langsung dengan daftar lain, dan setiap poin substantif.
    * Kemudahan istilah dan keterpahaman pembaca pertama kali: pastikan tidak ada jargon memusingkan, label internal yang muncul sebelum diperkenalkan (seperti tiba-tiba menyebut *"Opsi 2"* atau *"Tahap 3"*), maupun angka/detail turunan yang dilempar terlalu dini sebelum poin yang memang membahasnya.
    * Kualitas visual setiap diagram dan gambar: jangan pernah menganggap diagram selesai hanya karena sintaksisnya valid; periksa hasil rendernya secara visual (nol teks bertumpuk, nol label terpotong, proporsi kotak rapi).
 7. **Verifikasi akhir.** Dokumen dinyatakan selesai hanya setelah tahap revisi editorial di atas lulus bersama seluruh daftar periksa pada Bagian 7.
@@ -140,12 +140,13 @@ Dilarang menulis daftar berbutir berpola definisi bertitik dua kaku (`* **Nama**
 2. **Perataan dan kerapian sel.** Gunakan rata tengah (`:---:`) untuk nomor, kode singkat, atau angka tahun, rata kanan (`---:`) untuk nilai nominal uang/biaya bila perlu, dan rata kiri (`:---`) untuk teks deskriptif.
 3. **Jeda baris `<br/>` dan kebersihan daftar di dalam sel.** Bila perlu pindah baris manual di dalam sel tabel atau label diagram, gunakan tag *self-closing* `<br/>` (bukan `<br>`). Dilarang memakai emoji *bullet* (`•`, `⚪`, `⚫`, `🔴`, atau `<br/>•`). Usahakan isi sel ringkas; bila daftar multi-butir dalam satu sel tetap diperlukan, gunakan `<ul><li>...</li></ul>` pada target web/MDX/GitHub dan frasa terpisah koma pada target cetak/Word/PDF.
 
-### 6.2 Pilihan Paragraf vs Daftar Poin yang Substantif
+### 6.2 Keseimbangan Paragraf dan Daftar Poin
 
 * **Gunakan paragraf naratif** ketika gagasan saling terkait erat dalam uraian cerita atau penjelasan sebab-akibat yang utuh.
 * **Gunakan daftar poin** ketika memaparkan tiga atau lebih aspek sejajar (seperti keunggulan, keterbatasan, prasyarat, catatan anggaran, atau langkah) yang terasa sesak bila ditumpuk dalam satu paragraf panjang, serta untuk **Ringkasan Eksekutif** agar mudah dipindai (dengan setiap butir tetap ditulis sebagai paragraf ringkas yang saling menyambung dari satu poin ke poin berikutnya). Jangan biarkan paragraf yang sesungguhnya berisi beberapa poin terpisah menggumpal tanpa jeda.
 * **Gunakan daftar bernomor (`1.`, `2.`, `3.`)** untuk tahapan, urutan kronologis, atau prioritas, serta **daftar tidak bernomor (`*` atau `-`)** untuk butir setara tanpa urutan wajib. Untuk daftar tanya-jawab (FAQ) atau topik yang penjelasannya melebihi dua kalimat, gunakan subjudul `###` dengan paragraf terpisah agar lega dan mudah dipindai.
 * **Pastikan setiap poin fokus, substantif, dan menyambung.** Satu poin memegang satu gagasan fokus; tahan angka atau detail pendukung yang tidak relevan hingga ke poin yang memang membahas dampak atau rinciannya. Di saat yang sama, hindari poin dangkal yang hanya berupa label singkat tanpa menjelaskan maksud atau dampaknya, dan susun urutan poin secara logis dari awal hingga akhir.
+* **Jaga keseimbangan ritme di seluruh dokumen.** Padukan paragraf naratif, daftar poin, dan tabel secara bergantian agar bacaan terasa bernapas. Hindari dua ekstrem yang sama-sama melelahkan: dokumen yang hampir seluruh isinya *bullet list* berturut-turut seperti *slide* presentasi, maupun deretan paragraf panjang berturut-turut tanpa jeda daftar atau tabel. Buka setiap daftar poin dengan kalimat pengantar singkat (kecuali pola khusus seperti Ringkasan Eksekutif atau subjudul eksplisit seperti `#### Kelebihan` dan `#### Kekurangan` bila konteksnya sudah jelas), serta jangan menumpuk dua daftar poin berbeda berdempetan tanpa pemisah subjudul atau paragraf jembatan.
 
 ### 6.3 Diagram (*Dual-Mode* Adaptif)
 
@@ -195,7 +196,7 @@ Peninjau memeriksa kelengkapan substansi dan kesesuaian rancangan terhadap stand
 - [ ] Struktur, urutan pembahasan, dan kedalaman detail tetap sederhana serta proporsional (tidak *overcomplicated*), dengan opsi paling mudah didahulukan dan detail teknis dipisahkan bila mencakup pembaca umum.
 - [ ] Kalimat satu menyambung alami ke kalimat berikutnya tanpa lompatan logika (*plot hole*), baik antarkalimat, antarparagraf, maupun saat berpindah bagian (`##`).
 - [ ] Kebutuhan subjudul (`###`/`####`) sudah dievaluasi secara proporsional: subtopik berbeda terpisah jelas (termasuk kelebihan/kekurangan opsi dan pemecahan konteks berlapis), tidak ada rangkuman yang keliru tersarang di subbab terakhir, dan seluruh judul ringkas (umumnya 1 hingga 6 kata).
-- [ ] Pilihan paragraf vs poin tepat sasaran, dan setiap poin benar-benar menjelaskan makna serta dampaknya (tidak dangkal).
+- [ ] Ritme paragraf dan daftar poin seimbang di seluruh dokumen (tidak seperti *slide* penuh *bullet* maupun tembok paragraf panjang), tiap daftar berpijak pada pengantar jelas, dan setiap poin substantif.
 - [ ] Istilah bersih dari jargon asing yang memusingkan, padanan Indonesia kaku, maupun rujukan label internal yang belum diperkenalkan kepada pembaca; glosarium dan mode audiens konsisten.
 - [ ] Nol *em-dash* (`—` atau `--`) dan nol daftar definisi bertitik dua kaku (`* **Nama**: ...` atau `- Nama: ...`).
 - [ ] Tabel rapi tanpa emoji *bullet*, memakai `<br/>` *self-closing* bila perlu, serta hemat **bold** dan *backtick*.
