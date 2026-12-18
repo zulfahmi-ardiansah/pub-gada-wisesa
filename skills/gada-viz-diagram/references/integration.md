@@ -1,6 +1,6 @@
 # Diagram Arsitektur Sistem dan Alur Integrasi
 
-Diagram integrasi menggunakan `flowchart LR` Mermaid dengan tata letak ELK. Pada mode rendered SVG, `render.js` mewarnai seluruh komponen secara otomatis sehingga *File* sumber tidak boleh memuat `classDef`, `class`, maupun `style`. Awali setiap *File* sumber dengan header ELK:
+Diagram integrasi menggunakan `flowchart LR` Mermaid dengan tata letak ELK. Pada mode rendered SVG, `render.js` mewarnai seluruh komponen secara otomatis sehingga *file* sumber tidak boleh memuat `classDef`, `class`, maupun `style`. Awali setiap *file* sumber dengan header ELK:
 
 ```text
 ---

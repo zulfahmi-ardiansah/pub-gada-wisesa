@@ -6,6 +6,7 @@ import { deflateSync, inflateSync } from 'node:zlib';
 
 const SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const BLUE = [0, 119, 204];
+const AMBER = [255, 180, 6];
 const WHITE = [255, 255, 255];
 const OUTLINE_PAD = 4;
 const OUTLINE_WIDTH = 3;
@@ -13,7 +14,7 @@ const LEFT_CROP = 2;
 const TOP_CROP = 2;
 const DEFAULT_CROP = { left: LEFT_CROP, top: TOP_CROP, right: 0, bottom: 0 };
 const CORNER_RADIUS = 10;
-const DIGITS = {
+const GLYPHS = {
   '0': ['01110','10001','10011','10101','11001','10001','01110'],
   '1': ['00100','01100','00100','00100','00100','00100','01110'],
   '2': ['01110','10001','00001','00010','00100','01000','11111'],
@@ -23,7 +24,34 @@ const DIGITS = {
   '6': ['01110','10000','10000','11110','10001','10001','01110'],
   '7': ['11111','00001','00010','00100','01000','01000','01000'],
   '8': ['01110','10001','10001','01110','10001','10001','01110'],
-  '9': ['01110','10001','10001','01111','00001','00001','01110']
+  '9': ['01110','10001','10001','01111','00001','00001','01110'],
+  'A': ['01110','10001','10001','11111','10001','10001','10001'],
+  'B': ['11110','10001','10001','11110','10001','10001','11110'],
+  'C': ['01110','10001','10000','10000','10000','10001','01110'],
+  'D': ['11110','10001','10001','10001','10001','10001','11110'],
+  'E': ['11111','10000','10000','11110','10000','10000','11111'],
+  'F': ['11111','10000','10000','11110','10000','10000','10000'],
+  'G': ['01110','10001','10000','10111','10001','10001','01110'],
+  'H': ['10001','10001','10001','11111','10001','10001','10001'],
+  'I': ['01110','00100','00100','00100','00100','00100','01110'],
+  'J': ['00111','00010','00010','00010','10010','10010','01100'],
+  'K': ['10001','10010','10100','11000','10100','10010','10001'],
+  'L': ['10000','10000','10000','10000','10000','10000','11111'],
+  'M': ['10001','11011','10101','10101','10001','10001','10001'],
+  'N': ['10001','11001','10101','10011','10001','10001','10001'],
+  'O': ['01110','10001','10001','10001','10001','10001','01110'],
+  'P': ['11110','10001','10001','11110','10000','10000','10000'],
+  'Q': ['01110','10001','10001','10001','10101','10010','01101'],
+  'R': ['11110','10001','10001','11110','10100','10010','10001'],
+  'S': ['01111','10000','10000','01110','00001','00001','11110'],
+  'T': ['11111','00100','00100','00100','00100','00100','00100'],
+  'U': ['10001','10001','10001','10001','10001','10001','01110'],
+  'V': ['10001','10001','10001','10001','10001','01010','00100'],
+  'W': ['10001','10001','10001','10101','10101','11011','10001'],
+  'X': ['10001','10001','01010','00100','01010','10001','10001'],
+  'Y': ['10001','10001','01010','00100','00100','00100','00100'],
+  'Z': ['11111','00001','00010','00100','01000','10000','11111'],
+  '?': ['01110','10001','00001','00110','00100','00000','00100']
 };
 
 const CRC_TABLE = Uint32Array.from({ length: 256 }, (_, n) => {
@@ -145,25 +173,39 @@ function strokeRect(image, x, y, w, h, rgb, thickness) {
   paintRect(image, x + w - thickness, y, thickness, h, rgb);
 }
 
-function badge(image, x, y, number) {
+function drawBitmapText(image, originX, originY, text, scale, rgb) {
+  const glyphWidth = 5 * scale, gap = scale;
+  let cursorX = originX;
+  for (const ch of String(text).toUpperCase()) {
+    if (ch === ' ') {
+      cursorX += glyphWidth + gap;
+      continue;
+    }
+    const glyph = GLYPHS[ch] ?? GLYPHS['?'];
+    for (let row = 0; row < 7; row++) for (let col = 0; col < 5; col++) {
+      if (glyph[row][col] === '1') paintRect(image, cursorX + col * scale, originY + row * scale, scale, scale, rgb);
+    }
+    cursorX += glyphWidth + gap;
+  }
+}
+
+function badge(image, x, y, text, fillRgb = BLUE) {
   const radius = 21;
   for (let dy = -radius; dy <= radius; dy++) {
     for (let dx = -radius; dx <= radius; dx++) {
-      if (dx * dx + dy * dy <= radius * radius) blend(image, x + dx, y + dy, BLUE);
+      if (dx * dx + dy * dy <= radius * radius) blend(image, x + dx, y + dy, fillRgb);
     }
   }
-  const digits = String(number);
+  const chars = String(text);
   const scale = 2;
   const glyphWidth = 5 * scale, gap = scale;
-  const totalWidth = digits.length * glyphWidth + (digits.length - 1) * gap;
+  const totalWidth = chars.length * glyphWidth + (chars.length - 1) * gap;
   const originX = x - Math.floor(totalWidth / 2), originY = y - Math.floor(7 * scale / 2);
-  for (let n = 0; n < digits.length; n++) {
-    for (let row = 0; row < 7; row++) for (let col = 0; col < 5; col++) {
-      if (DIGITS[digits[n]][row][col] === '1') {
-        paintRect(image, originX + n * (glyphWidth + gap) + col * scale, originY + row * scale, scale, scale, WHITE);
-      }
-    }
-  }
+  drawBitmapText(image, originX, originY, chars, scale, WHITE);
+}
+
+function hexToRgb(hex) {
+  return [parseInt(hex.slice(1, 3), 16), parseInt(hex.slice(3, 5), 16), parseInt(hex.slice(5, 7), 16)];
 }
 
 function integer(value, name) {
@@ -171,17 +213,20 @@ function integer(value, name) {
   return value;
 }
 
-export function annotate(image, marks) {
+export function annotate(image, marks, crop = { left: 0, top: 0, right: 0, bottom: 0 }) {
   if (!Array.isArray(marks) || marks.length === 0) throw new Error('marks must be a non-empty array');
   const seen = new Set();
   const seenLabels = new Set();
+  const hasCrop = crop.left > 0 || crop.top > 0 || crop.right > 0 || crop.bottom > 0;
+  const visibleWidth = image.width - crop.left - crop.right;
+  const visibleHeight = image.height - crop.top - crop.bottom;
   for (const mark of marks) {
     const number = integer(mark.number, 'mark.number');
     if (number < 1 || number > 999 || seen.has(number)) throw new Error('Mark numbers must be unique integers from 1 to 999');
     seen.add(number);
     if (mark.label !== undefined) {
-      if (typeof mark.label !== 'string' || !/^[A-Z][1-9][0-9]?$/.test(mark.label) || seenLabels.has(mark.label)) {
-        throw new Error('Mark labels must be unique codes such as A1 or B2');
+      if (typeof mark.label !== 'string' || !/^[ABCDEFGHJKLMNPQRSTUVWXYZ][1-9][0-9]?$/.test(mark.label) || seenLabels.has(mark.label)) {
+        throw new Error('Mark labels must be unique codes such as A1 or B2 (letters I and O are skipped)');
       }
       seenLabels.add(mark.label);
     }
@@ -191,14 +236,23 @@ export function annotate(image, marks) {
     if (x < 0 || y < 0 || width < 8 || height < 8 || x + width > image.width || y + height > image.height) {
       throw new Error(`Mark ${number} target is outside the image or too small`);
     }
+    if (hasCrop && !mark.badgeOnly && (x < crop.left || y < crop.top || x + width > image.width - crop.right || y + height > image.height - crop.bottom)) {
+      throw new Error(`Mark ${number} target is clipped by crop`);
+    }
     const bx = mark.badge ? integer(mark.badge.x, `mark ${number} badge.x`) : Math.max(23, x - 12);
     const by = mark.badge ? integer(mark.badge.y, `mark ${number} badge.y`) : Math.max(23, y - 12);
     if (bx < 22 || by < 22 || bx >= image.width - 22 || by >= image.height - 22) {
       throw new Error(`Mark ${number} badge is too close to the image edge`);
     }
+    if (hasCrop) {
+      const cx = bx - crop.left, cy = by - crop.top;
+      if (cx < 21 || cy < 21 || cx > visibleWidth - 21 || cy > visibleHeight - 21) {
+        throw new Error(`Mark ${number} badge is clipped by crop or too close to the cropped edge`);
+      }
+    }
     paintRect(image, x, y, width, height, BLUE, 0.08);
     strokeRect(image, x - OUTLINE_PAD, y - OUTLINE_PAD, width + OUTLINE_PAD * 2, height + OUTLINE_PAD * 2, BLUE, OUTLINE_WIDTH);
-    badge(image, bx, by, number);
+    badge(image, bx, by, number, BLUE);
   }
   return image;
 }
@@ -219,8 +273,8 @@ export async function run(configPath) {
     if (!Array.isArray(config.marks) || (config.marks.length === 0 && !config.overlays?.length)) {
       throw new Error('SVG output needs marks or overlays');
     }
-    if (config.marks.length) annotate({ ...image, pixels: Buffer.from(image.pixels) }, config.marks);
     const crop = resolveCrop(config.crop, image);
+    if (config.marks.length) annotate({ ...image, pixels: Buffer.from(image.pixels) }, config.marks, crop);
     await writeFile(output, renderSvg(image, config.marks, crop, config.overlays));
     return { source, output, width: image.width - crop.left - crop.right, height: image.height - crop.top - crop.bottom, marks: config.marks.length };
   } else {
@@ -242,14 +296,14 @@ function resolveCrop(value, image) {
   return crop;
 }
 
-function screenshotForSvg(image, crop) {
+function cropAndRoundImage(image, crop) {
   const width = image.width - crop.left - crop.right;
   const height = image.height - crop.top - crop.bottom;
   const pixels = Buffer.alloc(width * height * 4);
   for (let y = 0; y < height; y++) {
     image.pixels.copy(pixels, y * width * 4, ((y + crop.top) * image.width + crop.left) * 4, ((y + crop.top) * image.width + crop.left + width) * 4);
   }
-  const radius = CORNER_RADIUS;
+  const radius = Math.min(CORNER_RADIUS, Math.floor(width / 2), Math.floor(height / 2));
   const corners = [
     [0, 0, radius, radius],
     [width - radius, 0, width - radius, radius],
@@ -272,7 +326,11 @@ function screenshotForSvg(image, crop) {
       }
     }
   }
-  return encodePng({ width, height, pixels });
+  return { width, height, pixels };
+}
+
+function screenshotForSvg(image, crop) {
+  return encodePng(cropAndRoundImage(image, crop));
 }
 
 function xmlText(value) {
@@ -325,7 +383,36 @@ function renderSvg(image, marks, crop, overlays) {
     `<image href="data:image/png;base64,${screenshotForSvg(image, crop).toString('base64')}" width="${visibleWidth}" height="${visibleHeight}"/>\n${renderOverlays(overlays, crop, image)}\n${shapes}\n</svg>\n`;
 }
 
+function renderPreviewPng(image, marks, crop, overlays) {
+  renderOverlays(overlays, crop, image);
+  const canvas = cropAndRoundImage(image, crop);
+  for (const item of overlays ?? []) {
+    const x = item.x - crop.left, y = item.y - crop.top;
+    if (item.kind === 'text') {
+      const scale = Math.max(1, Math.round((item.fontSize ?? 14) / 7));
+      drawBitmapText(canvas, x, y - 7 * scale, item.text ?? '', scale, hexToRgb(item.fill ?? '#111827'));
+    } else {
+      const fill = hexToRgb(item.fill ?? (item.kind === 'line' ? '#d1d5db' : '#ffffff'));
+      paintRect(canvas, x, y, item.width, item.height, fill);
+    }
+  }
+  for (const mark of marks) {
+    const { width, height } = mark.target;
+    const x = mark.target.x - crop.left, y = mark.target.y - crop.top;
+    const bx = (mark.badge?.x ?? Math.max(23, mark.target.x - 12)) - crop.left;
+    const by = (mark.badge?.y ?? Math.max(23, mark.target.y - 12)) - crop.top;
+    if (!mark.badgeOnly) {
+      paintRect(canvas, x, y, width, height, AMBER, 0.08);
+      strokeRect(canvas, x - OUTLINE_PAD, y - OUTLINE_PAD, width + OUTLINE_PAD * 2, height + OUTLINE_PAD * 2, AMBER, OUTLINE_WIDTH);
+    }
+    badge(canvas, bx, by, mark.label ?? String(mark.number), AMBER);
+  }
+  return encodePng(canvas);
+}
+
 export async function preview(configPath, previewPath) {
+  const output = resolve(previewPath);
+  if (!/\.(png|svg)$/i.test(output)) throw new Error('Preview path must end with .png or .svg');
   const configFile = resolve(configPath);
   const config = JSON.parse(await readFile(configFile, 'utf8'));
   if (typeof config.source !== 'string') throw new Error('Config needs a source path');
@@ -336,16 +423,18 @@ export async function preview(configPath, previewPath) {
   if (!Array.isArray(config.marks) || (config.marks.length === 0 && !config.overlays?.length)) {
     throw new Error('SVG output needs marks or overlays');
   }
-  if (config.marks.length) annotate({ ...image, pixels: Buffer.from(image.pixels) }, config.marks);
-  const output = resolve(previewPath);
-  await writeFile(output, renderSvg(image, config.marks, crop, config.overlays));
+  if (config.marks.length) annotate({ ...image, pixels: Buffer.from(image.pixels) }, config.marks, crop);
+  const payload = /\.png$/i.test(output)
+    ? renderPreviewPng(image, config.marks, crop, config.overlays)
+    : renderSvg(image, config.marks, crop, config.overlays);
+  await writeFile(output, payload);
   return { output, width: image.width - crop.left - crop.right, height: image.height - crop.top - crop.bottom, marks: config.marks.length };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const isPreview = process.argv[2] === '--preview';
   if ((!isPreview && process.argv.length !== 3) || (isPreview && process.argv.length !== 5) || ['--help', '-h'].includes(process.argv[2])) {
-    console.log('Usage:\n  node scripts/annotate.mjs <annotation.json>\n  node scripts/annotate.mjs --preview <annotation.json> <preview.svg>\nWrites the configured PNG or standalone SVG at native size. Output directories must exist.');
+    console.log('Usage:\n  node scripts/annotate.mjs <annotation.json>\n  node scripts/annotate.mjs --preview <annotation.json> <preview.png|preview.svg>\nWrites the configured PNG or standalone SVG at native size. Output directories must exist.');
     process.exit(['--help', '-h'].includes(process.argv[2]) ? 0 : 1);
   }
   const job = isPreview ? preview(process.argv[3], process.argv[4]) : run(process.argv[2]);

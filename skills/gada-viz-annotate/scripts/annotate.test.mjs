@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { access, mkdtemp, readFile, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { annotate, decodePng, encodePng, run } from './annotate.mjs';
+import { annotate, decodePng, encodePng, preview, run } from './annotate.mjs';
 
 test('renders a native-size copy with visible target and badge, leaving source untouched', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
@@ -179,6 +179,47 @@ test('reuses an existing output folder instead of creating one', async () => {
     ] }));
     await assert.rejects(run(config), { code: 'ENOENT' });
     await assert.rejects(access(join(dir, 'new-folder')), { code: 'ENOENT' });
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('renders a raster PNG preview with lettered badges, crop, and overlays, and rejects I/O labels or crop-clipped marks', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'gada-viz-annotate-'));
+  try {
+    await writeFile(join(dir, 'source.png'), encodePng({ width: 100, height: 80, pixels: Buffer.alloc(100 * 80 * 4, 255) }));
+    const config = join(dir, 'marks.json');
+    await writeFile(config, JSON.stringify({
+      source: 'source.png',
+      output: 'out.svg',
+      crop: { left: 2, top: 2, right: 8, bottom: 8 },
+      overlays: [{ kind: 'rect', x: 10, y: 10, width: 20, height: 10, fill: '#f3f4f6' }],
+      marks: [{ number: 1, label: 'B1', target: { x: 35, y: 30, width: 30, height: 20 }, badge: { x: 30, y: 27 } }]
+    }));
+    const previewPng = join(dir, 'preview.png');
+    const result = await preview(config, previewPng);
+    assert.deepEqual([result.width, result.height, result.marks], [90, 70, 1]);
+    const raster = decodePng(await readFile(previewPng));
+    assert.deepEqual([raster.width, raster.height], [90, 70]);
+    // Amber badge ring pixel (#ffb406) around (bx - crop.left = 28, by - crop.top = 25)
+    assert.deepEqual(raster.pixels.subarray((25 * 90 + 45) * 4, (25 * 90 + 45) * 4 + 3), Buffer.from([255, 180, 6]));
+
+    // Reserved letters I and O must be rejected
+    await writeFile(config, JSON.stringify({
+      source: 'source.png',
+      output: 'out.svg',
+      marks: [{ number: 1, label: 'I1', target: { x: 30, y: 30, width: 30, height: 20 }, badge: { x: 27, y: 27 } }]
+    }));
+    await assert.rejects(run(config), /letters I and O/);
+
+    // Crop clipping a badge must be rejected
+    await writeFile(config, JSON.stringify({
+      source: 'source.png',
+      output: 'out.svg',
+      crop: { left: 20, top: 2, right: 0, bottom: 0 },
+      marks: [{ number: 1, label: 'A1', target: { x: 35, y: 30, width: 30, height: 20 }, badge: { x: 27, y: 27 } }]
+    }));
+    await assert.rejects(run(config), /clipped by crop/);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

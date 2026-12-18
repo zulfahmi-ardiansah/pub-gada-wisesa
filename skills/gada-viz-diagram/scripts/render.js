@@ -36,7 +36,7 @@ Options:
   --lenient        Let use2case skip invalid elements instead of failing
   --strict-codes   Enforce numbered BPMN pool and activity codes (P.<N> / P.<N>.<n>)`;
 
-const KIND = { ".bpmn": "bpmn", ".xml": "usecase", ".txt": "mermaid" };
+const KIND = { ".bpmn": "bpmn", ".xml": "usecase", ".txt": "mermaid", ".mmd": "mermaid" };
 
 // BPMN in Color (bpmn-js-color-picker) palette, shared by every diagram type.
 const PALETTE = {
@@ -120,6 +120,38 @@ const MERMAID_CONFIG = {
     ...series("git", "stroke", 8),
     ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [`gitBranchLabel${i}`, "#FFFFFF"])),
     xyChart: { plotColorPalette: SERIES.map((c) => c.stroke).join(",") },
+    // quadrantChart
+    quadrant1Fill: "#E8F5E9",
+    quadrant2Fill: "#E3F2FD",
+    quadrant3Fill: "#F5F5F5",
+    quadrant4Fill: "#FFF3E0",
+    quadrant1TextFill: "#000000",
+    quadrant2TextFill: "#000000",
+    quadrant3TextFill: "#000000",
+    quadrant4TextFill: "#000000",
+    quadrantPointFill: PALETTE.task.stroke,
+    quadrantPointTextFill: "#000000",
+    quadrantXAxisTextFill: "#000000",
+    quadrantYAxisTextFill: "#000000",
+    quadrantInternalBorderStrokeFill: "#90A4AE",
+    quadrantExternalBorderStrokeFill: PALETTE.task.stroke,
+    quadrantTitleFill: "#000000",
+    // gantt
+    sectionBkgColor: "#F5F7FA",
+    altSectionBkgColor: "#FFFFFF",
+    sectionBkgColor2: "#E3F2FD",
+    taskBkgColor: PALETTE.task.fill,
+    taskBorderColor: PALETTE.task.stroke,
+    taskTextColor: "#000000",
+    taskTextDarkColor: "#000000",
+    taskTextOutsideColor: "#000000",
+    activeTaskBkgColor: PALETTE.start.fill,
+    activeTaskBorderColor: PALETTE.start.stroke,
+    doneTaskBkgColor: "#EEEEEE",
+    doneTaskBorderColor: "#616161",
+    critBkgColor: PALETTE.end.fill,
+    critBorderColor: PALETTE.end.stroke,
+    todayLineColor: PALETTE.end.stroke,
   },
   sequence: { mirrorActors: false, diagramMarginX: 24, diagramMarginY: 16 },
   flowchart: { diagramPadding: 24, padding: 16 },
@@ -174,7 +206,7 @@ function parseArgs(argv) {
 
 function discover(target, out = []) {
   if (fs.statSync(target).isFile()) {
-    if (!KIND[path.extname(target).toLowerCase()]) throw new Error(`${rel(target)}: expected .bpmn, .xml or .txt`);
+    if (!KIND[path.extname(target).toLowerCase()]) throw new Error(`${rel(target)}: expected .bpmn, .xml, .txt or .mmd`);
     out.push(target);
     return out;
   }
@@ -182,7 +214,7 @@ function discover(target, out = []) {
     if (entry.name === "node_modules" || entry.name.startsWith(".")) continue;
     const full = path.join(target, entry.name);
     if (entry.isDirectory()) discover(full, out);
-    else if (/^annotation\.(bpmn|xml|txt)$/i.test(entry.name)) out.push(full);
+    else if (/^annotation\.(bpmn|xml|txt|mmd)$/i.test(entry.name)) out.push(full);
   }
   return out;
 }
@@ -463,6 +495,7 @@ function lintMermaid(source, type, issues) {
   // `class` is ordinary syntax in a classDiagram; elsewhere it only assigns a style.
   const styling = type === "classDiagram" ? /^\s*(classDef|style|cssClass)\s/m : /^\s*(classDef|style|class)\s/m;
   if (styling.test(source)) issues.push("remove classDef, class and style lines; colors are applied by the renderer");
+  if (/%%\{\s*init\s*:/i.test(source)) issues.push("remove %%{init}%% directives; theme and palette are controlled by the renderer");
   if (ELK_TYPES.test(type)) {
     const front = source.match(/^\s*---\s*\n([\s\S]*?)\n---/);
     if (!front || !/^\s*layout:\s*elk\s*$/m.test(front[1])) issues.push(`${type} must start with the ELK header (---, config:, layout: elk, ---)`);
@@ -498,7 +531,7 @@ function decorateMermaid(source, main, issues) {
 
   const architecture = /^\s*subgraph\s+Platform\b/m.test(source);
   if (architecture) {
-    for (const m of source.matchAll(/\|"?\s*Data\s[^|]*\|/g)) issues.push(`edge label ${m[0]} must name the object without the word "Data"`);
+    for (const m of source.matchAll(/\|[^|]*\bData\b[^|]*\|/gi)) issues.push(`edge label ${m[0]} must name the object without the word "Data"`);
   }
 
   const groups = {
@@ -667,4 +700,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { lintBpmn, lintUsecase, decorateMermaid, flowEdges, diagramType };
+module.exports = { lintBpmn, lintUsecase, decorateMermaid, flowEdges, diagramType, discover };

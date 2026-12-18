@@ -1,6 +1,6 @@
 # *Sequence Diagram*
 
-Diagram interaksi memakai `sequenceDiagram` Mermaid untuk menggambarkan alur kerja suatu fungsi, yakni siapa melakukan apa pada antarmuka serta bagaimana sistem atau layanan lain merespons. Diagram *sequence* memiliki tata letak tetap sehingga **tidak menggunakan header ELK**. Mulai dari *File* contoh [sequence.txt](../examples/sequence.txt).
+Diagram interaksi memakai `sequenceDiagram` Mermaid untuk menggambarkan alur kerja suatu fungsi, yakni siapa melakukan apa pada antarmuka serta bagaimana sistem atau layanan lain merespons. Diagram *sequence* memiliki tata letak tetap sehingga **tidak menggunakan header ELK**. Mulai dari *file* contoh [sequence.txt](../examples/sequence.txt).
 
 ---
 

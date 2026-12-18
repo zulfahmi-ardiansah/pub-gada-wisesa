@@ -1,6 +1,6 @@
 # *Flowchart*
 
-Gunakan `flowchart` Mermaid dengan tata letak ELK untuk menggambarkan logika keputusan, pemeriksaan status, alur perhitungan, atau alur data di luar BPMN lintas peran dan arsitektur integrasi. Untuk alur integrasi bernomor `I.<n>`, lihat pula aturan penamaan di [integration.md](integration.md#2-diagram-alur-integrasi). Mulai dari *File* contoh [flowchart.txt](../examples/flowchart.txt).
+Gunakan `flowchart` Mermaid dengan tata letak ELK untuk menggambarkan logika keputusan, pemeriksaan status, alur perhitungan, atau alur data di luar BPMN lintas peran dan arsitektur integrasi. Untuk alur integrasi bernomor `I.<n>`, lihat pula aturan penamaan di [integration.md](integration.md#2-diagram-alur-integrasi). Mulai dari *file* contoh [flowchart.txt](../examples/flowchart.txt).
 
 ```text
 ---
@@ -29,7 +29,7 @@ Setiap *flowchart* wajib diawali header ELK seperti contoh di atas. Gunakan `flo
 
 ## 2. Bentuk Node dan Pewarnaan Otomatis
 
-Pada mode rendered SVG, `render.js` mewarnai setiap node berdasarkan bentuk dan posisinya sehingga *File* sumber tidak memuat `classDef`, `class`, atau `style`:
+Pada mode rendered SVG, `render.js` mewarnai setiap node berdasarkan bentuk dan posisinya sehingga *file* sumber tidak memuat `classDef`, `class`, atau `style`:
 
 | Makna | Bentuk Mermaid | Contoh | Warna |
 | :--- | :--- | :--- | :--- |

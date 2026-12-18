@@ -26,7 +26,8 @@ Jalankan langkah berikut secara berurutan sebelum menulis isi panduan:
    * Urutan layar yang benar apabila ada lebih dari satu alur atau dialog lanjutan.
    * Semantik asli kontrol yang ambigu (misalnya tombol **Nonaktifkan** berarti penonaktifan data, bukan penghapusan permanen).
    * Konvensi penomoran bagian (apakah folder fitur memakai awalan nomor seperti `2.2-Kantor/` atau tanpa nomor seperti `Kantor/`).
-3. **Siapkan dan verifikasi aset anotasi lewat `gada-viz-annotate`.** Susun manifes di `annotation/`, render *preview* SVG, periksa akurasi kotak sorotan dan *badge*, lalu render final ke `image/`.
+   * **Preferensi penyimpanan aset anotasi**, yakni apakah pengguna ingin menyimpan paket aset sumber lengkap (`material/` dan `annotation/` bersama `image/` agar mudah direvisi ulang) atau hanya menyimpan gambar hasil akhirnya saja (`GUIDE.md` dan `image/*.svg` tanpa menyisakan folder `material/` maupun `annotation/`).
+3. **Siapkan dan verifikasi aset anotasi lewat `gada-viz-annotate`.** Susun manifes di `annotation/` (atau di folder sementara bila pengguna memilih gambar akhir saja), render *preview* PNG untuk memeriksa akurasi visual kotak sorotan dan *badge*, render SVG final ke `image/`, lalu bersihkan *file* sementara sesuai mode pilihan pengguna.
 4. **Tulis dokumen panduan (`GUIDE.md` atau nama *file* konvensi proyek).** Ikuti struktur pada Bagian 3 hingga Bagian 5.
 5. **Jalankan validasi akhir.** Dokumen selesai hanya bila seluruh daftar periksa pada Bagian 6 lulus tanpa temuan.
 
@@ -44,15 +45,19 @@ Jalankan langkah berikut secara berurutan sebelum menulis isi panduan:
 
 ### 2.2 Struktur Direktori Panduan
 
-Di samping dokumen utama panduan (misalnya `GUIDE.md`), jaga tiga folder aset agar sumber asli tidak pernah tertimpa:
+Sesuaikan struktur direktori dengan preferensi penyimpanan aset yang dipilih pengguna (atau konvensi repositori yang sudah berjalan):
 
-```text
-<folder-fitur>/
-├── GUIDE.md
-├── material/       # PNG screenshot asli tanpa modifikasi
-├── annotation/     # Manifes JSON untuk gada-viz-annotate
-└── image/          # Hasil render SVG final yang ditautkan di GUIDE.md
-```
+* **Mode aset lengkap (*reproducible*):** simpan tiga folder aset berdampingan dengan `GUIDE.md` agar sumber asli tetap utuh dan mudah dirender ulang.
+
+  ```text
+  <folder-fitur>/
+  ├── GUIDE.md
+  ├── material/       # PNG screenshot asli tanpa modifikasi
+  ├── annotation/     # Manifes JSON untuk gada-viz-annotate
+  └── image/          # Hasil render SVG final yang ditautkan di GUIDE.md
+  ```
+
+* **Mode gambar akhir saja (*clean output*):** simpan hanya `GUIDE.md` dan `image/` (atau folder gambar konvensi proyek), sementara manifes JSON dan *preview* dikerjakan di folder sementara lalu dihapus setelah SVG final di `image/` terverifikasi.
 
 ---
 
@@ -137,4 +142,4 @@ Salin pola struktur dari contoh berikut sebelum menulis panduan baru:
 - [ ] Setiap kode *badge* (`A1`, `B2`) pada teks dan tabel tersedia pada gambar SVG terkait hasil `gada-viz-annotate`.
 - [ ] Tugas multi-tahap memakai kalimat penghubung dan `#### Langkah Ke-N`, sedangkan tugas satu tahap tidak memakai nomor langkah buatan.
 - [ ] Keterangan gambar memenuhi batas maksimal lima kata dan seluruh *link* ke `image/` valid.
-- [ ] Folder `material/` tetap utuh, `annotation/` hanya berisi `.json`, dan seluruh prosa mematuhi `gada-wisesa` (nol *em-dash*, nol daftar definisi kaku, nol klaim karangan).
+- [ ] *File* *screenshot* asli tidak rusak, tata folder sesuai preferensi pengguna (lengkap dengan `material/` dan `annotation/` berisi `.json`, atau bersih hanya menyisakan `image/` tanpa *file* sementara), serta seluruh prosa mematuhi `gada-wisesa` (nol *em-dash*, nol daftar definisi kaku, nol klaim karangan).

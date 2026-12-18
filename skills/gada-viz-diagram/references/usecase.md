@@ -6,7 +6,7 @@ Diagram UML 2.5 *use case* ditulis dalam format UCX v1 XML (`annotation.xml`) da
 
 ## 1. Struktur Sumber
 
-Mulai dari *File* contoh [usecase.xml](../examples/usecase.xml):
+Mulai dari *file* contoh [usecase.xml](../examples/usecase.xml):
 
 ```xml
 <diagram title="Manajemen Penagihan">

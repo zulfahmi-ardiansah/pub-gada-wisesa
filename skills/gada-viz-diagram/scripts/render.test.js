@@ -2,7 +2,8 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const { lintBpmn, lintUsecase, decorateMermaid, diagramType } = require("./render.js");
+const os = require("node:os");
+const { lintBpmn, lintUsecase, decorateMermaid, diagramType, discover } = require("./render.js");
 
 const EXAMPLES = path.resolve(__dirname, "../examples");
 
@@ -75,4 +76,37 @@ test("lintMermaid catches long or parenthesized quadrantChart labels", () => {
   const okIssues = [];
   decorateMermaid(good, null, okIssues);
   assert.deepEqual(okIssues, []);
+});
+
+test("discover accepts .mmd files and lintMermaid rejects %%{init}%% overrides and trailing Data edge labels", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "gada-viz-diagram-"));
+  try {
+    const mmd = path.join(dir, "preview.mmd");
+    fs.writeFileSync(mmd, "pie\n  \"Valid\" : 80\n  \"Revisi\" : 20\n", "utf8");
+    assert.deepEqual(discover(mmd), [mmd]);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+
+  const initIssues = [];
+  decorateMermaid('%%{init: {"theme": "forest"}}%%\npie\n  "A" : 10', null, initIssues);
+  assert.equal(initIssues.length, 1);
+
+  const arch = [
+    "---",
+    "config:",
+    "  layout: elk",
+    "---",
+    "flowchart LR",
+    '  subgraph Platform["Platform"]',
+    '    subgraph Modul["Internal"]',
+    '      M1["Modul Penagihan"]',
+    "    end",
+    "  end",
+    '  Ext["Sistem ERP"]',
+    '  M1 -->|"Sinkronisasi Data"| Ext',
+  ].join("\n");
+  const archIssues = [];
+  decorateMermaid(arch, "Penagihan", archIssues);
+  assert.equal(archIssues.length, 1);
 });

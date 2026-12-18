@@ -16,14 +16,14 @@ Langsung menuju [Panduan Pemasangan](install/00-Langkah-Instalasi.md) atau lihat
 
 ### Cuplikan Sebelum dan Sesudah
 
-Perbedaan gaya bahasa dan kejelasan isi paling cepat terlihat saat AI diminta menulis topik yang sama, misalnya kajian perbandingan REST API dan *microservice*, tanpa dan dengan Gada Wisesa. Berikut dua cuplikan nyata dari hasil pengujian tersebut.
+Perbedaan gaya bahasa dan kejelasan isi paling cepat terlihat saat AI diminta menulis topik yang sama, misalnya kajian perbandingan arsitektur monolitik dan *microservice*, tanpa dan dengan Gada Wisesa. Berikut dua cuplikan nyata dari hasil pengujian tersebut.
 
 | Sebelum | Sesudah | Perbedaan |
 | :--- | :--- | :--- |
-| *"Dalam praktik rekayasa perangkat lunak, REST API dan Microservices sering kali diperbandingkan seolah-olah keduanya merupakan dua alternatif arsitektur yang saling meniadakan (mutually exclusive). Kajian ini meluruskan miskonsepsi tersebut sekaligus membedah perbedaan fundamental, irisan fungsi, kelebihan, kekurangan, serta konteks penerapan keduanya."* | *"REST API dan arsitektur microservice bukanlah dua teknologi yang saling menggantikan, melainkan dua konsep pada lapisan sistem yang berbeda. REST API bekerja sebagai standar antarmuka komunikasi untuk pertukaran data antarkomponen, sedangkan microservice merupakan pola arsitektur yang memecah aplikasi menjadi sekumpulan layanan kecil yang berdiri sendiri."* | Tidak bertele-tele membuka dengan kalimat *"Kajian ini meluruskan..."* atau menyelipkan istilah asing yang tidak perlu (*mutually exclusive*). Pembaca langsung mendapat inti jawabannya sejak kalimat pertama. |
-| *"Microservices adalah pendekatan arsitektur perangkat lunak di mana sebuah sistem besar dibangun sebagai sekumpulan layanan kecil yang longgar keterikatannya (loosely coupled), kohesif tinggi, dan terorganisasi di sekitar kapabilitas bisnis (business capabilities)."* | *"Arsitektur microservice menjawab tantangan tersebut dengan memecah aplikasi menjadi layanan-layanan kecil yang masing-masing bertanggung jawab penuh atas satu domain bisnis, misalnya pesanan, pembayaran, atau pengiriman."* | Kalimatnya lebih ringan dan langsung memberi contoh nyata (pesanan, pembayaran, pengiriman), bukan terasa seperti terjemahan kaku yang penuh istilah asing di dalam tanda kurung. |
+| *"Monolit umumnya lebih hemat: lebih sedikit proses, lebih sedikit lalu lintas jaringan, dan tooling lebih sederhana. Microservice membutuhkan sumber daya tambahan untuk tiap layanan (overhead runtime), komponen pendukung seperti broker pesan, gateway, sistem observabilitas, dan lebih banyak database. Di sisi lain, penskalaan selektif dapat menekan biaya ketika beban sangat timpang antarbagian sistem."* | *"Perbandingan biaya bergantung pada tahap pertumbuhan. Pada tahap awal, monolit hampir selalu lebih murah; pada skala organisasi yang besar, microservice dapat lebih efisien karena mengurangi biaya koordinasi."* | Lugas, mengalir, dan jauh lebih ringkas. Pembaca langsung menangkap intinya tanpa dipusingkan kalimat panjang yang menjejalkan tumpukan istilah teknis di tengah paragraf (karena rinciannya dipisahkan rapi ke tabel). |
+| *"Ini adalah titik di mana banyak organisasi meremehkan microservice. Debugging yang dulu cukup dengan membaca satu stack trace kini menjadi penelusuran lintas layanan, antrean, dan log yang berbeda."* | *"Kompleksitas operasional merupakan biaya terbesar microservice yang sering diremehkan. Mengelola satu aplikasi berbeda jauh dengan mengelola puluhan layanan yang masing-masing memiliki siklus hidup sendiri."* | Tidak memakai pola terjemahan kaku (*"Ini adalah titik di mana..."*) atau melempar istilah pemrograman (*debugging*, *stack trace*). Bahasanya wajar dan enak dibaca siapa saja. |
 
-Bandingkan versi lengkapnya secara langsung pada [laporan tanpa Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/01-laporan-tanpa-gada.md) dan [laporan dengan Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/02-laporan-dengan-gada.md).
+Bandingkan versi lengkapnya secara langsung pada [laporan tanpa Gada Wisesa](example/1a-Monolitik-vs-Microservice-Tanpa-Gada-Wisesa.md) dan [laporan dengan Gada Wisesa](example/1b-Monolitik-vs-Microservice-Dengan-Gada-Wisesa.md).
 
 ### Lima Hal yang Dijaga
 
@@ -44,7 +44,7 @@ Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, 
 | Kelompok | Nama Skill | Kegunaan |
 | :--- | :--- | :--- |
 | **Utama** | **`gada-wisesa`** | Menulis dan menyunting dokumen formal Bahasa Indonesia (kajian, proposal, artikel pengetahuan, dan panduan kerja). |
-| **Visual (Opsional)** | **`gada-viz-diagram`** | Menggambar diagram alur, proses bisnis, dan diagram sistem agar rapi serta mudah dibaca. |
+| **Visual (Opsional)** | **`gada-viz-diagram`** | Memilih bentuk visualisasi yang paling tepat dan menggambar diagram proses bisnis, alur kerja, maupun sistem agar rapi serta mudah dibaca. |
 | **Visual (Opsional)** | **`gada-viz-annotate`** | Menambahkan kotak sorotan dan nomor panduan pada gambar *screenshot* secara otomatis. |
 | **Dokumentasi Produk (Opsional)** | **`gada-doc-knowledge`** | Menyusun dokumentasi pengenalan dan cara kerja sebuah aplikasi secara terstruktur. |
 | **Dokumentasi Produk (Opsional)** | **`gada-doc-manual`** | Menyusun panduan pengguna aplikasi langkah demi langkah lengkap dengan *screenshot*. |
@@ -54,14 +54,12 @@ Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, 
 
 ## 3. Contoh Hasil
 
-Empat contoh dokumen lintas bidang berikut dibuat memakai Gada Wisesa, termasuk satu pasangan komparasi langsung sebelum dan sesudah pemakaian skill. Anda dapat membukanya untuk melihat gaya bahasa, struktur heading, tabel, serta tampilan diagramnya.
+Dua contoh dokumen berikut dibuat memakai Gada Wisesa. Setiap halaman juga menyertakan tautan pembanding ke versi tanpa Gada Wisesa pada bagian atas dokumennya.
 
-| No | *File* Contoh | Jenis Dokumen | Gambaran Isi |
+| No | Jenis Dokumen | Contoh Topik | Gambaran Isi |
 | :---: | :--- | :--- | :--- |
-| 1 | [01-kajian-skema-kerja-hibrida.md](example/01-kajian-skema-kerja-hibrida.md) | Kajian dan Keputusan | Perbandingan tiga opsi kerja hibrida beserta perkiraan biaya kantor, diagram alur keputusan, dan rencana uji coba 90 hari. |
-| 2 | [02-usulan-program-magang-terstruktur.md](example/02-usulan-program-magang-terstruktur.md) | Usulan dan Kesepakatan | Usulan program magang industri lengkap dengan batasan ruang lingkup, rincian anggaran, dan keputusan yang diminta. |
-| 3 | [03-wiki-manajemen-risiko-operasional.md](example/03-wiki-manajemen-risiko-operasional.md) | Artikel Pengetahuan | Penjelasan kerangka manajemen risiko operasional, siklus empat tahap, matriks pemetaan risiko 2x2, dan pilihan penanganannya. |
-| 4 | [04-komparasi-rest-api-dan-microservice/](example/04-komparasi-rest-api-dan-microservice/) | Komparasi Sebelum dan Sesudah | Perbandingan dua kajian pada topik yang sama: [tanpa Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/01-laporan-tanpa-gada.md) dan [dengan Gada Wisesa](example/04-komparasi-rest-api-dan-microservice/02-laporan-dengan-gada.md). |
+| 1 | Kajian dan Keputusan | [Perbandingan Arsitektur Monolitik dan *Microservice*](example/1b-Monolitik-vs-Microservice-Dengan-Gada-Wisesa.md) | Evaluasi struktur, skalabilitas, pengelolaan data, dan biaya kedua arsitektur, lengkap dengan opsi jalan tengah *modular monolith* serta strategi migrasi bertahap. |
+| 2 | Usulan dan Kesepakatan | [Usulan Penggunaan AI dalam Penulisan Dokumen Kerja](example/2b-Usulan-AI-Penulisan-Dengan-Gada-Wisesa.md) | Rencana program percontohan tiga bulan di dua unit kerja beserta batasan ruang lingkup, tahapan pelaksanaan, mitigasi risiko, dan keputusan yang diminta. |
 
 ---
 
@@ -109,7 +107,7 @@ pub-gada-wisesa/
 │   ├── 00-Langkah-Instalasi.md      (panduan pemasangan lintas aplikasi)
 │   ├── 01-Claude-Desktop.md         (panduan bergambar Claude Desktop & Web)
 │   └── image/                       (screenshot beranotasi SVG)
-├── example/                         (4 contoh dokumen hasil)
+├── example/                         (2 pasang contoh dokumen sebelum & sesudah)
 ├── scripts/
 │   └── build-dist.mjs               (skrip pembuat dist/Gada-Wisesa.zip)
 └── skills/
