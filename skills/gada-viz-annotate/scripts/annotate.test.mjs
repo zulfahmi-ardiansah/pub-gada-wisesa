@@ -53,8 +53,8 @@ test('renders a standalone SVG with cropped, rounded screenshot and vector marke
     assert.ok(embedded);
     const cropped = decodePng(Buffer.from(embedded[1], 'base64'));
     assert.deepEqual([cropped.width, cropped.height], [98, 78]);
-    assert.deepEqual(cropped.pixels.subarray(0, 4), Buffer.from([255, 255, 255, 255]));
-    assert.deepEqual(cropped.pixels.subarray((1 * 98 + 1) * 4, (1 * 98 + 1) * 4 + 4), Buffer.from([255, 255, 255, 255]));
+    assert.equal(cropped.pixels[3], 0);
+    assert.equal(cropped.pixels[(1 * 98 + 1) * 4 + 3], 0);
     assert.deepEqual(cropped.pixels.subarray((0 * 98 + 49) * 4, (0 * 98 + 49) * 4 + 4), Buffer.from([255, 255, 255, 255]));
     assert.deepEqual(cropped.pixels.subarray((40 * 98) * 4, (40 * 98) * 4 + 4), Buffer.from([255, 255, 255, 255]));
     assert.doesNotMatch(svg, /clipPath|preserveAspectRatio="none"/);

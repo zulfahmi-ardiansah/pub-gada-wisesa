@@ -1,10 +1,10 @@
 # Gada Wisesa
 
-![Skills](https://img.shields.io/badge/skills-6%20paket-0D4372?style=flat-square) ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia%20(EYD)-205022?style=flat-square) ![Platform](https://img.shields.io/badge/platform-ChatGPT%20%E2%80%A2%20Claude%20%E2%80%A2%20Agen%20Coding-5E35B1?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-6%20paket-0D4372?style=flat-square) ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia%20(EYD)-205022?style=flat-square) ![Platform](https://img.shields.io/badge/platform-ChatGPT%20%E2%80%A2%20Claude%20%E2%80%A2%20Gemini%20%E2%80%A2%20Agen%20Coding-5E35B1?style=flat-square)
 
 > **Menulis dokumen yang mengalir dan enak dibaca, termasuk oleh Anda sendiri.**
 
-**Gada Wisesa** adalah kumpulan panduan penulisan (*skill*) untuk AI agar dokumen berbahasa Indonesia Anda rapi, lugas, dan mengalir. Anda dapat langsung memakainya di ChatGPT, Claude, maupun aplikasi agen coding tanpa perlu memahami istilah teknis pemrograman.
+**Gada Wisesa** adalah kumpulan panduan penulisan (*skill*) untuk AI agar dokumen berbahasa Indonesia Anda rapi, lugas, dan mengalir. Anda dapat langsung memakainya di ChatGPT, Claude, Gemini Web, maupun aplikasi agen coding tanpa perlu memahami istilah teknis pemrograman.
 
 Tulisan mentah dari AI sering terasa kaku seperti robot, bertele-tele, dan penuh istilah asing yang membingungkan. Kualitasnya pun kerap tidak konsisten: kadang terlalu singkat hingga maksudnya kurang jelas, kadang terlalu panjang tetapi bagian pentingnya justru terlewat. Gada Wisesa mengatasi hal tersebut dengan melatih AI menjaga kelengkapan isi, menyesuaikan gaya bahasa menurut pembacanya, memilih kata yang wajar, serta memeriksa ulang drafnya sebelum diserahkan kepada Anda.
 
@@ -67,7 +67,8 @@ Dua contoh dokumen berikut dibuat memakai Gada Wisesa. Setiap halaman juga menye
 
 Anda tidak memerlukan perangkat tambahan apa pun untuk mulai menulis dengan Gada Wisesa.
 
-* Bagi pengguna **Claude Desktop atau Claude.ai**, cukup unduh [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) lalu *upload* lewat menu **Plugins**. Ikuti panduan bergambar di [install/01-Claude-Desktop.md](install/01-Claude-Desktop.md) atau lihat panduan ChatGPT di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md).
+* Bagi pengguna **Claude Desktop atau Claude.ai**, cukup unduh [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) lalu *upload* lewat menu **Plugins**. Ikuti panduan bergambar di [install/01-Claude-Web-Desktop.md](install/01-Claude-Web-Desktop.md).
+* Bagi pengguna **Gemini Web** (`gemini.google.com`), unduh dan ekstrak [dist/Gada-Wisesa.zip](dist/Gada-Wisesa.zip) terlebih dahulu, lalu *upload* folder skill satu per satu lewat menu **Customize > Skills**. Ikuti panduan bergambar di [install/02-Gemini-Web.md](install/02-Gemini-Web.md) atau lihat panduan ChatGPT di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md).
 * Bagi pengguna **Agen Coding (Antigravity, Claude Code, atau Codex)**, jalankan satu perintah berikut di terminal Anda.
 
 ```bash
@@ -105,7 +106,8 @@ pub-gada-wisesa/
 │   └── Gada-Wisesa.zip              (paket ZIP seluruh skill siap upload)
 ├── install/
 │   ├── 00-Langkah-Instalasi.md      (panduan pemasangan lintas aplikasi)
-│   ├── 01-Claude-Desktop.md         (panduan bergambar Claude Desktop & Web)
+│   ├── 01-Claude-Web-Desktop.md     (panduan bergambar Claude Web & Desktop)
+│   ├── 02-Gemini-Web.md             (panduan bergambar Gemini Web)
 │   └── image/                       (screenshot beranotasi SVG)
 ├── example/                         (2 pasang contoh dokumen sebelum & sesudah)
 ├── scripts/
@@ -132,7 +134,7 @@ node --test skills/gada-viz-annotate/scripts/annotate.test.mjs
 
 | Kendala | Penyebab | Solusi |
 | :--- | :--- | :--- |
-| `library ... not found` saat menjalankan `render.js` | Paket global belum terpasang di `npm root -g`, atau versi Node.js berpindah lewat `nvm`/`fnm`. | Jalankan ulang perintah pemasangan global di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md#4-tambahan-render-gambar-diagram) pada versi Node.js yang aktif. |
+| `library ... not found` saat menjalankan `render.js` | Paket global belum terpasang di `npm root -g`, atau versi Node.js berpindah lewat `nvm`/`fnm`. | Jalankan ulang perintah pemasangan global di [install/00-Langkah-Instalasi.md](install/00-Langkah-Instalasi.md#5-tambahan-render-gambar-diagram) pada versi Node.js yang aktif. |
 | Puppeteer gagal meluncurkan Chromium | Versi npm terbaru memblokir skrip pasca-instalasi sehingga Chromium bawaan tidak terunduh. | Sertakan opsi `--allow-scripts=puppeteer` saat menjalankan `npm install -g`. |
 | `LINT` menolak label `quadrantChart` | Label kuadran melebihi 22 karakter atau memakai tanda kurung `()`, padahal Mermaid tidak memecah baris teks kuadran. | Ringkas label kuadran menjadi 2 hingga 3 kata tanpa tanda kurung `()`, lalu render ulang *preview* PNG. |
 | `annotate.mjs` gagal menulis atau menolak PNG masukan | Folder keluaran belum dibuat, `output` sama dengan `source`, atau gambar bukan PNG 8-bit non-interlaced. | Buat folder keluaran lebih dulu, bedakan nama `output` dari `source`, dan simpan ulang gambar sebagai PNG 8-bit standar. |

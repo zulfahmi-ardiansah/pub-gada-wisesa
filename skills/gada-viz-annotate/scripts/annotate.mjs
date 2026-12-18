@@ -321,8 +321,7 @@ function cropAndRoundImage(image, crop) {
         }
         const keep = inside / 16;
         const i = (y * width + x) * 4;
-        for (let c = 0; c < 3; c++) pixels[i + c] = Math.round(255 + (pixels[i + c] - 255) * keep);
-        pixels[i + 3] = 255;
+        pixels[i + 3] = Math.round(pixels[i + 3] * keep);
       }
     }
   }

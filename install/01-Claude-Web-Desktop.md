@@ -1,4 +1,4 @@
-# Claude Desktop
+# Claude Web dan Desktop
 
 Pemasangan paket skill Gada Wisesa pada **Claude Desktop** dan **Claude.ai** dilakukan sekaligus melalui menu **Plugins** menggunakan satu *file* ZIP. Unduh [Gada-Wisesa.zip](../dist/Gada-Wisesa.zip) terlebih dahulu sebelum memulai, atau buka [Langkah Instalasi](00-Langkah-Instalasi.md) untuk aplikasi lain.
 

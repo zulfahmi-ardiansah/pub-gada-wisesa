@@ -1,25 +1,32 @@
 # Panduan Pemasangan Gada Wisesa
 
-Anda tidak perlu menguasai pemrograman, membuka terminal, atau memasang perangkat tambahan di komputer untuk memakai **Gada Wisesa**. Cara termudah adalah langsung memakainya di aplikasi **Claude Desktop** atau **ChatGPT Desktop** (termasuk versi *browser*). Pemasangan untuk agen coding tersedia di bagian belakang bagi pengguna teknis.
+Anda tidak perlu menguasai pemrograman, membuka terminal, atau memasang perangkat tambahan di komputer untuk memakai **Gada Wisesa**. Cara termudah adalah langsung memakainya di aplikasi **Claude Desktop**, **Gemini Web**, atau **ChatGPT Desktop** (termasuk versi *browser*). Pemasangan untuk agen coding tersedia di bagian belakang bagi pengguna teknis.
 
 ## Daftar Metode Pemasangan
 
 | No | Metode | Cocok Untuk | Tingkat Kemudahan | Panduan |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **Claude (Desktop dan Web)** | Pengguna Claude Desktop atau Claude.ai | Paling mudah (cukup *upload* satu ZIP lewat **Plugins**) | [01-Claude-Desktop.md](01-Claude-Desktop.md) |
-| 2 | **ChatGPT (Desktop dan Web)** | Pengguna ChatGPT Desktop atau ChatGPT web | Mudah (*upload* ke Projects / Custom GPT) | [Bagian 2](#2-memakai-di-chatgpt-desktop-dan-web) |
-| 3 | **Agen Coding (Antigravity, Claude Code, Codex)** | Pengguna teknis yang memakai terminal | Perlu terminal atau salin folder | [Bagian 3](#3-memakai-di-agen-coding-pengguna-teknis) |
-| 4 | **Render Gambar Diagram (Opsional)** | Pengguna teknis yang perlu ekspor PNG/SVG | Perlu Node.js 18+ | [Bagian 4](#4-tambahan-render-gambar-diagram) |
+| 1 | **Claude (Desktop dan Web)** | Pengguna Claude Desktop atau Claude.ai | Paling mudah (cukup *upload* satu ZIP lewat **Plugins**) | [Bagian 1](#1-memakai-di-claude-desktop-dan-web) |
+| 2 | **Gemini Web** | Pengguna Gemini di *browser* (`gemini.google.com`) | Mudah (ekstrak ZIP lalu *upload* folder skill satu per satu) | [Bagian 2](#2-memakai-di-gemini-web) |
+| 3 | **ChatGPT (Desktop dan Web)** | Pengguna ChatGPT Desktop atau ChatGPT web | Mudah (*upload* ke Projects / Custom GPT) | [Bagian 3](#3-memakai-di-chatgpt-desktop-dan-web) |
+| 4 | **Agen Coding (Antigravity, Claude Code, Codex)** | Pengguna teknis yang memakai terminal | Perlu terminal atau salin folder | [Bagian 4](#4-memakai-di-agen-coding-pengguna-teknis) |
+| 5 | **Render Gambar Diagram (Opsional)** | Pengguna teknis yang perlu ekspor PNG/SVG | Perlu Node.js 18+ | [Bagian 5](#5-tambahan-render-gambar-diagram) |
 
 ---
 
 ## 1. Memakai di Claude (Desktop dan Web)
 
-Pengguna **Claude Desktop** maupun **Claude.ai** di *browser* cukup mengunduh [dist/Gada-Wisesa.zip](../dist/Gada-Wisesa.zip) lalu meng-*upload*-nya langsung lewat menu **Plugins** (tanpa perlu meng-*upload* file satu per satu). Ikuti panduan bergambar langkah demi langkah pada [Panduan Pemasangan Claude Desktop dan Web](01-Claude-Desktop.md).
+Pengguna **Claude Desktop** maupun **Claude.ai** di *browser* cukup mengunduh [dist/Gada-Wisesa.zip](../dist/Gada-Wisesa.zip) lalu meng-*upload*-nya langsung lewat menu **Plugins** (tanpa perlu meng-*upload* file satu per satu). Ikuti panduan bergambar langkah demi langkah pada [Panduan Pemasangan Claude Web dan Desktop](01-Claude-Web-Desktop.md).
 
 ---
 
-## 2. Memakai di ChatGPT (Desktop dan Web)
+## 2. Memakai di Gemini Web
+
+Pengguna **Gemini Web** (`gemini.google.com`) dapat memasang skill secara langsung lewat menu **Customize > Skills**. Karena Gemini belum mendukung *upload* arsip ZIP, unduh [dist/Gada-Wisesa.zip](../dist/Gada-Wisesa.zip), ekstrak isinya ke komputer terlebih dahulu, lalu *upload* folder skill yang dibutuhkan satu per satu (minimal folder `gada-wisesa`). Ikuti panduan bergambar langkah demi langkah pada [Panduan Pemasangan Gemini Web](02-Gemini-Web.md).
+
+---
+
+## 3. Memakai di ChatGPT (Desktop dan Web)
 
 Di **ChatGPT Desktop** maupun **ChatGPT** versi *browser*, Gada Wisesa dapat dipasang melalui fitur **Projects** atau **Custom GPT**.
 
@@ -36,11 +43,11 @@ Setiap kali diminta menulis atau menyunting dokumen berbahasa Indonesia, selalu 
 
 ---
 
-## 3. Memakai di Agen Coding (Pengguna Teknis)
+## 4. Memakai di Agen Coding (Pengguna Teknis)
 
-**Lewati bagian ini** jika Anda sudah cukup memakai aplikasi desktop atau *browser* pada Bagian 1 dan Bagian 2. Panduan berikut ditujukan bagi pengguna teknis yang menggunakan agen coding lokal seperti Antigravity, Claude Code, atau OpenAI Codex.
+**Lewati bagian ini** jika Anda sudah cukup memakai aplikasi desktop atau *browser* pada Bagian 1 hingga Bagian 3. Panduan berikut ditujukan bagi pengguna teknis yang menggunakan agen coding lokal seperti Antigravity, Claude Code, atau OpenAI Codex.
 
-### 3.1 Cara Cepat (Satu Perintah)
+### 4.1 Cara Cepat (Satu Perintah)
 
 Jalankan perintah berikut di terminal untuk memasang seluruh skill secara otomatis.
 
@@ -50,7 +57,7 @@ npx skills add zulfahmi-ardiansah/pub-gada-wisesa
 
 Setelah selesai, buka sesi percakapan baru agar agen membaca daftar skill terbaru.
 
-### 3.2 Salin Folder Manual
+### 4.2 Salin Folder Manual
 
 Jika hanya ingin memasang sebagian skill, ekstrak [dist/Gada-Wisesa.zip](../dist/Gada-Wisesa.zip) atau salin folder yang dibutuhkan dari `skills/` ke lokasi skill agen Anda. Untuk penulisan dokumen umum, cukup salin folder `skills/gada-wisesa/`.
 
@@ -64,7 +71,7 @@ Jika hanya ingin memasang sebagian skill, ekstrak [dist/Gada-Wisesa.zip](../dist
 
 ---
 
-## 4. Tambahan Render Gambar Diagram
+## 5. Tambahan Render Gambar Diagram
 
 **Lewati bagian ini** jika Anda hanya ingin menulis dokumen atau memakai diagram Mermaid bawaan di chat.
 
@@ -76,19 +83,19 @@ npm install -g --allow-scripts=puppeteer @mermaid-js/mermaid-cli@12.2.0 bpmn-to-
 
 ---
 
-## 5. Pertanyaan Umum
+## 6. Pertanyaan Umum
 
 ### Apakah perlu memasang Node.js?
 
-Tidak perlu. Menulis dokumen di Claude Desktop, ChatGPT Desktop, *browser*, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar lokal (`gada-viz-annotate` atau `gada-viz-diagram`).
+Tidak perlu. Menulis dokumen di Claude Desktop, Gemini Web, ChatGPT Desktop, *browser*, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar lokal (`gada-viz-annotate` atau `gada-viz-diagram`).
 
 ### Kenapa skill belum aktif setelah dipasang?
 
-Pada menu **Plugins** di Claude, pastikan plugin **Gada wisesa** sudah berstatus **Added** (atau aktif di daftar **Settings > Plugins**). Setelah itu, mulai sesi percakapan baru agar aplikasi membaca daftar skill terbaru. Anda juga dapat menyebut nama skill secara langsung di awal perintah, misalnya *"Gunakan skill `gada-wisesa`..."*.
+Pada menu **Plugins** di Claude, pastikan plugin **Gada wisesa** sudah berstatus **Added** (atau aktif di daftar **Settings > Plugins**). Pada **Gemini Web**, pastikan skill sudah muncul pada bagian **Installed** di tab **Customize > Skills**. Setelah itu, mulai sesi percakapan baru agar aplikasi membaca daftar skill terbaru. Anda juga dapat menyebut nama skill secara langsung di awal perintah, misalnya *"Gunakan skill `gada-wisesa`..."*.
 
 ### Bisakah aplikasi desktop atau web menjalankan skrip lokal?
 
-Tidak. Di Claude Desktop, ChatGPT Desktop, dan versi *browser*, pemakaian cukup mengandalkan `gada-wisesa` untuk menulis teks, tabel, dan diagram Mermaid biasa. Skrip lokal untuk merender gambar hanya berjalan di agen coding.
+Tidak. Di Claude Desktop, Gemini Web, ChatGPT Desktop, dan versi *browser*, pemakaian cukup mengandalkan `gada-wisesa` untuk menulis teks, tabel, dan diagram Mermaid biasa. Skrip lokal untuk merender gambar hanya berjalan di agen coding.
 
 ### Kenapa skill dokumentasi produk tidak aktif?
 
