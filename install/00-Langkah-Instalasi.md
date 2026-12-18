@@ -87,15 +87,24 @@ npm install -g --allow-scripts=puppeteer @mermaid-js/mermaid-cli@12.2.0 bpmn-to-
 
 ### Apakah perlu memasang Node.js?
 
-Tidak perlu. Menulis dokumen di Claude Desktop, Gemini Web, ChatGPT Desktop, *browser*, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar lokal (`gada-viz-annotate` atau `gada-viz-diagram`).
+Tidak perlu. Menulis dokumen di Claude Desktop, Gemini Web, ChatGPT Desktop, *browser*, maupun agen coding tidak membutuhkan Node.js sama sekali. Node.js 18+ hanya diperlukan apabila Anda menjalankan skrip gambar (`gada-viz-annotate` atau `gada-viz-diagram`) di komputer Anda sendiri.
 
 ### Kenapa skill belum aktif setelah dipasang?
 
 Pada menu **Plugins** di Claude, pastikan plugin **Gada wisesa** sudah berstatus **Added** (atau aktif di daftar **Settings > Plugins**). Pada **Gemini Web**, pastikan skill sudah muncul pada bagian **Installed** di tab **Customize > Skills**. Setelah itu, mulai sesi percakapan baru agar aplikasi membaca daftar skill terbaru. Anda juga dapat menyebut nama skill secara langsung di awal perintah, misalnya *"Gunakan skill `gada-wisesa`..."*.
 
-### Bisakah aplikasi desktop atau web menjalankan skrip lokal?
+### Bisakah skrip skill berjalan di aplikasi desktop atau web?
 
-Tidak. Di Claude Desktop, Gemini Web, ChatGPT Desktop, dan versi *browser*, pemakaian cukup mengandalkan `gada-wisesa` untuk menulis teks, tabel, dan diagram Mermaid biasa. Skrip lokal untuk merender gambar hanya berjalan di agen coding.
+Jawabannya bergantung pada aplikasi yang dipakai, karena tidak semua aplikasi menyediakan lingkungan untuk menjalankan kode.
+
+| Aplikasi | Menjalankan Skrip | Keterangan |
+| :--- | :--- | :--- |
+| **Claude (Web dan Desktop)** | Bisa | Skrip dijalankan di *sandbox* milik Claude, bukan di komputer Anda, selama fitur **Code execution and file creation** aktif di **Settings > Capabilities**. Skrip tanpa dependensi seperti `gada-viz-annotate` dapat langsung berjalan, sedangkan render BPMN dan *use case* pada `gada-viz-diagram` membutuhkan pustaka tambahan yang belum tentu tersedia di *sandbox*. |
+| **Gemini Web** | Tidak | Skill dibaca sebagai instruksi teks. Jendela *upload* hanya menerima *file* PDF, CSV, PY, TXT, dan MD, sehingga *file* skrip `.mjs` dan `.js` tidak ikut terpasang. |
+| **ChatGPT (Web dan Desktop)** | Tidak | Skill dipasang sebagai *file* referensi pada **Projects** atau **Custom GPT**, sehingga skrip Node.js di dalamnya tidak dijalankan. |
+| **Agen Coding** | Bisa | Skrip berjalan langsung di komputer Anda dan membutuhkan Node.js 18+ (lihat [Bagian 5](#5-tambahan-render-gambar-diagram) untuk render diagram). |
+
+Pada aplikasi yang tidak menjalankan skrip, `gada-wisesa` tetap dapat menulis teks, tabel, dan diagram Mermaid biasa tanpa hambatan.
 
 ### Kenapa skill dokumentasi produk tidak aktif?
 
