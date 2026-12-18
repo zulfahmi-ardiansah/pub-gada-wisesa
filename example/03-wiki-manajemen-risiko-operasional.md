@@ -41,7 +41,7 @@ Keempat sumber risiko tersebut memiliki tingkat kendali organisasi yang berbeda 
 
 ## Siklus Pengelolaan Risiko Operasional
 
-Setelah mengenali keempat sumber gangguan tersebut, pengelolaan risiko operasional dijalankan melalui empat tahapan siklus yang berulang secara berkala. Pola kerja yang berulang ini memastikan pengendalian selalu selaras dengan perubahan kondisi lapangan, bukan sekadar daftar statis yang disusun sekali setahun.
+Setelah mengenali keempat sumber gangguan tersebut, pengelolaan risiko operasional dijalankan melalui siklus berkala agar pengendalian selalu selaras dengan kondisi lapangan, bukan daftar statis sekali setahun. Siklus tersebut berjalan dalam empat tahapan berikut.
 
 1. **Identifikasi risiko** diawali dengan menghimpun seluruh potensi gangguan pada setiap alur kerja organisasi. Pelaksana dan pimpinan unit menelaah catatan insiden terdahulu, keluhan pelanggan, serta pengamatan lapangan agar tidak ada ancaman penting yang terlewat.
 2. **Penilaian kemungkinan dan dampak** mengolah daftar potensi gangguan tersebut untuk menentukan urutan prioritasnya. Setiap risiko diukur berdasarkan seberapa sering gangguan tersebut berpotensi terjadi serta seberapa besar kerugian biaya, layanan, atau reputasi yang dapat ditimbulkan.
@@ -119,8 +119,8 @@ Keempat pilihan respons tersebut hanya bekerja efektif apabila kerangka kerja ma
 
 ### Batasan Kerangka Kerja
 
-Di samping fleksibilitas skalanya, kerangka kerja manajemen risiko operasional memiliki tiga batasan yang perlu disadari sejak awal.
+Di samping fleksibilitas skalanya, kerangka kerja manajemen risiko operasional memiliki tiga batasan yang perlu disadari sejak awal, yakni sebagai berikut.
 
-* Penilaian kemungkinan dan dampak atas kejadian langka yang belum pernah dialami kerap bertumpu pada perkiraan ahli, sehingga tetap mengandung unsur subjektivitas.
-* Lapisan pengendalian yang terlalu ketat dan berbelit justru berisiko memperlambat pelayanan serta mendorong pelaksana mengambil jalan pintas di luar prosedur.
-* Efektivitas kerangka ini sangat bergantung pada budaya pelaporan insiden yang terbuka; jika pelaksana takut melaporkan kekeliruan kecil, titik rawan baru sulit terdeteksi sejak dini.
+* Penilaian kemungkinan dan dampak atas kejadian langka yang belum pernah dialami kerap bertumpu pada perkiraan ahli, sehingga tetap mengandung **unsur subjektivitas**.
+* Lapisan pengendalian yang terlalu ketat dan berbelit justru berisiko **memperlambat pelayanan** serta mendorong pelaksana mengambil jalan pintas di luar prosedur.
+* Efektivitas kerangka ini sangat bergantung pada **budaya pelaporan insiden yang terbuka**; jika pelaksana takut melaporkan kekeliruan kecil, titik rawan baru sulit terdeteksi sejak dini.

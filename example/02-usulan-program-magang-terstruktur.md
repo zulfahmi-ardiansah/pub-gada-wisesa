@@ -177,17 +177,17 @@ Kelima risiko tersebut ditinjau setiap bulan dalam rapat operasional pabrik. Jik
 
 ### Keputusan yang Dimohon
 
-Dengan rancangan tahapan, anggaran, dan mitigasi tersebut, Direksi dimohon menyetujui tiga keputusan pokok berikut paling lambat **29 Mei 2026** agar program mulai tepat waktu pada 1 Juli 2026.
+Dengan rancangan tahapan, anggaran, dan mitigasi tersebut, Direksi dimohon menyetujui tiga keputusan pokok paling lambat **29 Mei 2026**, yakni sebagai berikut.
 
 * Menyetujui penyelenggaraan angkatan percontohan **Program Magang Terstruktur 6 Bulan** bagi 24 peserta (15 di Cikarang dan 9 di Karawang) pada Juli hingga Desember 2026.
 * Menyetujui pagu anggaran maksimal **Rp745,80 juta** (termasuk cadangan 10% sebesar Rp67,80 juta) dengan pencairan bertahap sesuai realisasi bulanan dan verifikasi Bagian Keuangan.
-* Menetapkan tim pelaksana lintas unit yang dipimpin Departemen SDM bersama kedua kepala pabrik, termasuk penugasan delapan pembimbing lapangan beserta penyesuaian jam kerjanya.
+* Menetapkan **tim pelaksana lintas unit** yang dipimpin Departemen SDM bersama kedua kepala pabrik, termasuk penugasan delapan pembimbing lapangan beserta penyesuaian jam kerjanya.
 
 ### Langkah Persiapan Awal
 
-Segera setelah persetujuan diterima, tim pelaksana menuntaskan empat langkah persiapan berurutan sepanjang Juni 2026.
+Segera setelah persetujuan diterima, tim pelaksana menuntaskan empat langkah persiapan berurutan sepanjang Juni 2026 berikut.
 
-1. Menandatangani kerja sama dengan enam SMK teknik mesin dan politeknik mitra serta membuka seleksi peserta pada pekan pertama Juni 2026.
-2. Menuntaskan finalisasi modul K3, buku log kompetensi, dan daftar periksa penilaian bersama Tim Pengendalian Mutu pada pekan kedua Juni 2026.
-3. Melatih delapan pembimbing lapangan selama dua hari dan menyelesaikan pengadaan paket APD pada pekan ketiga Juni 2026.
-4. Menyelesaikan pemeriksaan kesehatan awal, pendaftaran jaminan sosial ketenagakerjaan, dan penandatanganan perjanjian pemagangan bagi 24 peserta terpilih pada pekan keempat Juni 2026.
+1. Menandatangani kerja sama dengan **enam SMK dan politeknik mitra** serta membuka seleksi peserta pada pekan pertama Juni 2026.
+2. Menuntaskan **finalisasi modul K3** beserta buku log kompetensi dan daftar periksa penilaian bersama Tim Pengendalian Mutu pada pekan kedua Juni 2026.
+3. Melatih **delapan pembimbing lapangan** selama dua hari dan menyelesaikan pengadaan paket APD pada pekan ketiga Juni 2026.
+4. Menyelesaikan **pemeriksaan kesehatan dan perjanjian pemagangan** beserta pendaftaran jaminan sosial ketenagakerjaan bagi 24 peserta terpilih pada pekan keempat Juni 2026.
