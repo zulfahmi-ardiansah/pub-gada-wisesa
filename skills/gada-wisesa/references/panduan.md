@@ -3,7 +3,7 @@
 Gunakan panduan ini bersama [SKILL.md](../SKILL.md) saat dokumen bertujuan menuntun pembaca menjalankan suatu tindakan dari awal hingga selesai secara aman dan akurat. Pertanyaan utama yang dijawab dokumen ini adalah **"Langkah apa yang harus saya jalankan agar tugas ini berhasil?"**.
 
 > [!NOTE]
-> ***Workflow* Lapis 2:** Apabila Anda menyusun **panduan pengguna aplikasi berbasis *screenshot***, gunakan skill mandiri **`gada-doc-manual`** (bersama **`gada-viz-annotate`**). Apabila Anda menyusun **spesifikasi *test script* QA (`UI`/`FT`/`E2E`)**, gunakan skill mandiri **`gada-doc-test`**.
+> ***Workflow* Lapis 2:** Apabila Anda menyusun **panduan pengguna aplikasi berbasis *screenshot***, gunakan skill mandiri **`gada-doc-manual`** (bersama **`gada-viz-annotate`**). Apabila Anda menyusun **spesifikasi *test script* QA (`UI`/`FT`/`E2E`)**, gunakan skill mandiri **`gada-doc-test-script`**.
 
 ---
 

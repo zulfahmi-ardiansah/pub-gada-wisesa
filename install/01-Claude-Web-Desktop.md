@@ -39,9 +39,9 @@ Setelah *file* dipilih, pastikan nama `Gada-Wisesa.zip` dan bagian **Preview** m
 
 ![Gambar 5 - Daftar Skill Terpasang](image/claude-5-terpasang.svg)
 
-Pemasangan selesai apabila halaman **Gada wisesa** menampilkan status **Added** beserta daftar enam skill aktif.
+Pemasangan selesai apabila halaman **Gada wisesa** menampilkan status **Added** beserta daftar tujuh skill aktif.
 
 | Kode | Bagian | Keterangan |
 | :---: | :--- | :--- |
-| A6 | Daftar **Skills** | Menampilkan enam skill yang terpasang (`gada-doc-knowledge`, `gada-doc-manual`, `gada-doc-test`, `gada-viz-annotate`, `gada-viz-diagram`, dan `gada-wisesa`) |
+| A6 | Daftar **Skills** | Menampilkan tujuh skill yang terpasang (`gada-doc-knowledge`, `gada-doc-manual`, `gada-doc-test-report`, `gada-doc-test-script`, `gada-viz-annotate`, `gada-viz-diagram`, dan `gada-wisesa`) |
 | A7 | **Try in chat** | Membuka percakapan baru untuk langsung menggunakan Gada Wisesa |

@@ -51,13 +51,14 @@ Muat panduan di `references/` **hanya ketika relevan** dengan tujuan dokumen yan
 | **Usulan dan Kesepakatan** | *"Mengapa perlu dijalankan, bagaimana rencananya, dan apa batasnya?"* | [references/usulan.md](references/usulan.md) | Usulan inisiatif/kebijakan internal, proposal penawaran proyek/jasa klien, proposal riset, hibah, atau kegiatan. |
 | **Prosedural dan Panduan** | *"Langkah apa yang harus dijalankan agar tugas berhasil?"* | [references/panduan.md](references/panduan.md) | Tutorial belajar, panduan cara kerja (*how-to*), SOP, dan instruksi kerja lintas peran. |
 
-Panggil skill *workflow* Lapis 2 berikut **hanya** apabila pengguna secara eksplisit meminta penyusunan set dokumentasi penuh (untuk dokumen lepas, selesaikan langsung dengan **`gada-wisesa`**):
+Panggil skill *workflow* Lapis 2 berikut **hanya** apabila pengguna secara eksplisit meminta penyusunan set dokumentasi penuh atau laporan hasil eksekusi *test case* QA (untuk dokumen lepas, selesaikan langsung dengan **`gada-wisesa`**):
 
 | Skill *Workflow* | Induk Tujuan | Kegunaan Utama |
 | :--- | :--- | :--- |
 | **`gada-doc-manual`** | Prosedural dan Panduan | Panduan pengguna aplikasi (*user manual*) berbasis *screenshot* dan `gada-viz-annotate`. |
 | **`gada-doc-knowledge`** | Pengetahuan dan Eksplanasi | Dokumentasi *product knowledge* enam pilar lengkap beserta validasi silang diagram. |
-| **`gada-doc-test`** | Prosedural dan Panduan | Spesifikasi *test script* QA (`UI`, `FT`, `E2E`) lengkap dengan skema kode, indeks, dan *open questions*. |
+| **`gada-doc-test-script`** | Prosedural dan Panduan | Spesifikasi *test script* QA (`UI`, `FT`, `E2E`) lengkap dengan skema kode, indeks, dan *open questions*. |
+| **`gada-doc-test-report`** | Analisis dan Keputusan | Laporan hasil eksekusi pengujian QA (`UI`, `FT`, `E2E`) mandiri per *test case* lengkap dengan status, temuan, dan bukti. |
 
 ---
 

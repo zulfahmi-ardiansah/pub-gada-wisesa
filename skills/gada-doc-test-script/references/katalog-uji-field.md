@@ -1,4 +1,4 @@
-# Katalog Teknik Uji *Field* dan Daftar Periksa Validasi (`gada-doc-test`)
+# Katalog Teknik Uji *Field* dan Daftar Periksa Validasi (`gada-doc-test-script`)
 
 Gunakan katalog berikut sebagai acuan saat menyusun `## Positive Case` dan `## Negative Case` pada User Interface Test. Tetap tuliskan nilai contoh *input* secara konkret di dalam langkah pengujian (bukan kode singkatan) agar dapat langsung dieksekusi oleh penguji.
 

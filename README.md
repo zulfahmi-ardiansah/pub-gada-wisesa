@@ -1,6 +1,6 @@
 # Gada Wisesa
 
-![Skills](https://img.shields.io/badge/skills-6%20paket-0D4372?style=flat-square) ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia%20(EYD)-205022?style=flat-square) ![Platform](https://img.shields.io/badge/platform-ChatGPT%20%E2%80%A2%20Claude%20%E2%80%A2%20Gemini%20%E2%80%A2%20Agen%20Coding-5E35B1?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-7%20paket-0D4372?style=flat-square) ![Bahasa](https://img.shields.io/badge/bahasa-Indonesia%20(EYD)-205022?style=flat-square) ![Platform](https://img.shields.io/badge/platform-ChatGPT%20%E2%80%A2%20Claude%20%E2%80%A2%20Gemini%20%E2%80%A2%20Agen%20Coding-5E35B1?style=flat-square)
 
 > **Menulis dokumen yang mengalir dan enak dibaca, termasuk oleh Anda sendiri.**
 
@@ -39,7 +39,7 @@ Secara keseluruhan, dokumen yang disusun memakai Gada Wisesa menjaga lima hal ut
 
 ## 2. Daftar Skill
 
-Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, atau panduan kerja, Anda cukup memakai satu skill utama yaitu **`gada-wisesa`**. Lima skill lainnya bersifat tambahan dan hanya perlu dipakai jika Anda membutuhkan bantuan gambar atau dokumentasi perangkat lunak.
+Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, atau panduan kerja, Anda cukup memakai satu skill utama yaitu **`gada-wisesa`**. Enam skill lainnya bersifat tambahan dan hanya perlu dipakai jika Anda membutuhkan bantuan gambar atau dokumentasi perangkat lunak.
 
 | Kelompok | Nama Skill | Kegunaan |
 | :--- | :--- | :--- |
@@ -48,7 +48,8 @@ Untuk kebutuhan menulis sehari-hari seperti kajian, proposal, artikel, laporan, 
 | **Visual (Opsional)** | **`gada-viz-annotate`** | Menambahkan kotak sorotan dan nomor panduan pada gambar *screenshot* secara otomatis. |
 | **Dokumentasi Produk (Opsional)** | **`gada-doc-knowledge`** | Menyusun dokumentasi pengenalan dan cara kerja sebuah aplikasi secara terstruktur. |
 | **Dokumentasi Produk (Opsional)** | **`gada-doc-manual`** | Menyusun panduan pengguna aplikasi langkah demi langkah lengkap dengan *screenshot*. |
-| **Dokumentasi Produk (Opsional)** | **`gada-doc-test`** | Menyusun skenario pengujian aplikasi (*test script*) untuk tim penjaminan mutu (QA). |
+| **Dokumentasi Produk (Opsional)** | **`gada-doc-test-script`** | Menyusun skenario pengujian aplikasi (*test script*) untuk tim penjaminan mutu (QA). |
+| **Dokumentasi Produk (Opsional)** | **`gada-doc-test-report`** | Menyusun laporan hasil pengujian aplikasi per *test case*, lengkap dengan status, temuan, dan bukti *screenshot*. |
 
 ---
 
@@ -118,7 +119,8 @@ pub-gada-wisesa/
     ├── gada-viz-annotate/           (anotasi screenshot SVG + scripts/annotate.mjs)
     ├── gada-doc-knowledge/          (workflow dokumentasi pengetahuan produk)
     ├── gada-doc-manual/             (workflow panduan pengguna aplikasi)
-    └── gada-doc-test/               (workflow test script QA)
+    ├── gada-doc-test-script/        (workflow test script QA)
+    └── gada-doc-test-report/        (workflow laporan hasil pengujian QA)
 ```
 
 ### 6.2 Pengujian Skrip Lokal

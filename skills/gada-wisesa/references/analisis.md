@@ -4,6 +4,9 @@ Gunakan panduan ini bersama [SKILL.md](../SKILL.md) saat dokumen bertujuan memba
 
 Pendekatan ini mengadopsi **Piramida Minto** dan prinsip ***Bottom Line Up Front* (BLUF)** sehingga pengambil keputusan langsung menangkap kesimpulan dan rekomendasi sebelum menyelami data pendukungnya.
 
+> [!NOTE]
+> ***Workflow* Lapis 2:** Apabila Anda menyusun **laporan hasil eksekusi pengujian QA per *test case* (`UI`/`FT`/`E2E`)**, gunakan skill mandiri **`gada-doc-test-report`**.
+
 ---
 
 ## 1. Pola Berpikir Inti

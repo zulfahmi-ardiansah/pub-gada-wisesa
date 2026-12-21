@@ -1,16 +1,17 @@
 ---
-name: gada-doc-test
+name: gada-doc-test-script
 description: >-
   Workflow khusus penyusunan, pembaruan, atau audit spesifikasi test script QA dalam format Markdown
   (User Interface Test, Functional Test, End-to-End Test) berpola User Story menuju Task, skema kode unik,
   indeks dua tingkat, dan 01-Open-Questions.md. Aktifkan HANYA ketika pengguna meminta membuat atau
   memperbarui dokumen test script QA manual/baseline; jangan gunakan untuk menulis unit test kode
-  (Jest, Pytest, Node test) atau laporan bug.
+  (Jest, Pytest, Node test) atau laporan bug; untuk laporan hasil eksekusi pengujian gunakan
+  gada-doc-test-report.
 ---
 
-# Gada Doc Test: *Workflow* Penyusunan Spesifikasi *Test Script* QA
+# Gada Doc Test Script: *Workflow* Penyusunan Spesifikasi *Test Script* QA
 
-Skill **`gada-doc-test`** membakukan alur kerja penyusunan spesifikasi pengujian (*baseline test script*) berformat Markdown untuk tim QA, Product/Analyst, dan agen AI. Skill ini merupakan *workflow* Lapis 2 yang berdiri di atas **`gada-wisesa`** untuk seluruh standar bahasa, kalimat pendek mengalir (10 hingga 18 kata), anti-*em-dash*, anti-daftar definisi kaku, label UI literal, serta hemat **bold** dan *backtick*.
+Skill **`gada-doc-test-script`** membakukan alur kerja penyusunan spesifikasi pengujian (*baseline test script*) berformat Markdown untuk tim QA, Product/Analyst, dan agen AI. Skill ini merupakan *workflow* Lapis 2 yang berdiri di atas **`gada-wisesa`** untuk seluruh standar bahasa, kalimat pendek mengalir (10 hingga 18 kata), anti-*em-dash*, anti-daftar definisi kaku, label UI literal, serta hemat **bold** dan *backtick*.
 
 ---
 
@@ -32,7 +33,7 @@ Setiap aturan, batas nilai, atau perilaku sistem yang tidak tertulis jelas di su
 
 ## 2. Prinsip Dasar Spesifikasi Pengujian
 
-1. **Spesifikasi murni, bukan laporan eksekusi.** *Test script* hanya memuat apa yang diuji, langkah, dan kriteria penerimaan. Biarkan seluruh *checklist* `- [ ]` tidak tercentang di Markdown; status *Pass/Fail* dicatat pada alat manajemen uji saat eksekusi.
+1. **Spesifikasi murni, bukan laporan eksekusi.** *Test script* hanya memuat apa yang diuji, langkah, dan kriteria penerimaan. Biarkan seluruh *checklist* `- [ ]` tidak tercentang di Markdown; status *Pass/Fail* dicatat pada alat manajemen uji saat eksekusi, atau pada laporan mandiri per *test case* memakai **`gada-doc-test-report`**.
 2. **Berdiri sendiri dan bebas data sensitif.** Salin fakta penting dari dokumen sumber tanpa merujuk *path* folder sumber mentah maupun kode anotasi gambar (`A1`, `B2`). Dilarang mencantumkan URL *staging*/produksi, alamat email asli, atau *password* (cukup tulis nama *environment* dan nama peran akun).
 3. **Hindari pengulangan berlebih (*anti-excessive*) tanpa mengurangi *coverage*.**
    * Layar sederhana (halaman Daftar beserta dialog konfirmasinya, atau formulir satu bagian) cukup disusun dalam 1 *Task* UI utuh; pemecahan beberapa *Task* UI hanya untuk layar multi-bagian kompleks.

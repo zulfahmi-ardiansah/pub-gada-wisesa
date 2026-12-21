@@ -1,4 +1,4 @@
-# Kerangka Dokumen UI, Functional, dan End-to-End Test (`gada-doc-test`)
+# Kerangka Dokumen UI, Functional, dan End-to-End Test (`gada-doc-test-script`)
 
 Panduan ini menetapkan urutan heading baku (`#` hingga `####`), skema tabel, granularitas subkasus, serta aturan *anchor link* untuk ketiga jenis *test script*.
 

@@ -69,4 +69,4 @@ Gemini akan mengisi kolom **Name**, **Description**, dan **Instructions** secara
 
 ![Gambar 8 - Daftar Skill Terpasang](image/gemini-8-terpasang.svg)
 
-Pemasangan berhasil apabila notifikasi **Skill created** tampil dan `gada-wisesa` muncul pada bagian **Installed** (**A11**). Apabila Anda memerlukan skill lain (`gada-doc-knowledge`, `gada-doc-manual`, `gada-doc-test`, `gada-viz-annotate`, atau `gada-viz-diagram`), ulangi **Langkah Ke-3** hingga **Langkah Ke-8** satu per satu untuk setiap folder skill tersebut.
+Pemasangan berhasil apabila notifikasi **Skill created** tampil dan `gada-wisesa` muncul pada bagian **Installed** (**A11**). Apabila Anda memerlukan skill lain (`gada-doc-knowledge`, `gada-doc-manual`, `gada-doc-test-report`, `gada-doc-test-script`, `gada-viz-annotate`, atau `gada-viz-diagram`), ulangi **Langkah Ke-3** hingga **Langkah Ke-8** satu per satu untuk setiap folder skill tersebut.
